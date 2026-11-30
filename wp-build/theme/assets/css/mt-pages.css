@@ -613,7 +613,10 @@ body.home #masthead .menu-item-home { display: none !important; }
 .mta .e-con.mta-row { display: flex; flex-direction: row; gap: 16px; padding: 22px 0; border-bottom: 1px solid #E1E5EC; }
 .mta .elementor-widget.mta-row-icon { flex: none; width: 42px; height: 42px; border-radius: 50%; background: #EEF0F8; display: flex; align-items: center; justify-content: center; }
 .mta .mta-row-icon img { width: 20px; height: 20px; }
-.mta .e-con.mta-row-text { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.mta .e-con.mta-row-text { display: flex; flex-direction: column; gap: 4px; min-width: 0; flex: 1 1 auto; width: auto; }
+/* Side-by-side rows stay on one line on phones too (Elementor lets row containers wrap there) */
+.mta :is(.e-con.mta-row, .e-con.mta-service-top, .e-con.mta-help-row, .e-con.mta-map-card) { flex-wrap: nowrap; }
+.mta :is(.mta-service-top, .mta-help-row) > .elementor-widget:not(.mta-service-icon):not(.mta-help-arrow) { width: auto; }
 .mta .mta-row-label .elementor-heading-title { font-size: 12px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: #5B6478; }
 .mta .elementor-widget.mta-row-value, .mta .mta-row-value > .elementor-widget-container { display: flex; flex-direction: column; gap: 4px; }
 .mta .mta-row-value p { font-size: 16px; line-height: 1.55; color: #1F2766; }

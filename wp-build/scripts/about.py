@@ -143,7 +143,7 @@ def details(ids):
         link=link('https://www.google.com/maps/search/?api=1&query=16+Maxwell+St+Dandenong+South+VIC+3175', True))
     mapbox = con(ids, 'mta-map', [
         w(ids, 'google_maps', 'mta-map-embed', address='16 Maxwell St, Dandenong South VIC 3175, Australia',
-          zoom={'unit': 'px', 'size': 15, 'sizes': []}, height={'unit': 'px', 'size': 420, 'sizes': []}),
+          zoom={'unit': 'px', 'size': 16, 'sizes': []}, height={'unit': 'px', 'size': 420, 'sizes': []}),
         card,
     ])
     grid = con(ids, 'mta-details-grid', [rows, mapbox], direction='row')
