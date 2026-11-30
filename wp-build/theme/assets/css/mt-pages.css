@@ -399,6 +399,11 @@ body.home #masthead .menu-item-home { display: none !important; }
 .mtp.mtp.mtp .m4e03da { max-width: 1280px; margin: 0px auto; padding: clamp(56px, 7vw, 96px) clamp(16px, 4vw, 48px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr)); gap: 48px; align-items: start }
 .mtp.mtp.mtp .m08e118 { display: flex; gap: 4px }
 .mtp.mtp.mtp .m97dc77 { width: 8px; height: 28px; border-radius: 4px; background: rgb(255, 255, 255) }
+/* Enquiry mark: client asked for it larger and tri-coloured like the hero eyebrow bars (10 Nov 2026). */
+.mtp.mtp.mtp .m08e118 { gap: 7px }
+.mtp.mtp.mtp .m08e118 .m97dc77 { width: 14px; height: 48px; border-radius: 7px }
+.mtp.mtp.mtp .m08e118 .m97dc77:nth-child(2) { background: rgb(163, 171, 219) }
+.mtp.mtp.mtp .m08e118 .m97dc77:nth-child(3) { background: rgb(85, 98, 184) }
 .mtp.mtp.mtp .m65553b { margin: 0px; font-family: "Barlow Semi Condensed", sans-serif; font-weight: 700; font-size: clamp(32px, 4vw, 48px); line-height: 1.04; text-wrap: balance }
 .mtp.mtp.mtp .mebc0cd { margin: 0px; max-width: 440px; font-size: 17px; line-height: 1.6; color: rgb(213, 219, 234) }
 .mtp.mtp.mtp .m71d7ac { display: flex; flex-direction: column; gap: 14px; margin-top: 8px; border-top: 1px solid rgba(255, 255, 255, 0.2); padding-top: 20px }
