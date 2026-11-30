@@ -2,7 +2,7 @@
  * Microtec Engineering — page behaviour for the sections built from the design handoff.
  * EWP Control Systems: the feature list highlights one item at a time (3s each, with a
  * progress bar), pausing while the pointer is over the list.
- * Homepage: hero slides (5s), component categories (arrows), services slider (5s, 2-up from
+ * Homepage: hero slides (5s), component categories (arrows + auto 5s), services slider (5s, 2-up from
  * 760px), "Why choose Microtec" highlight (3.5s) and industry tiles (3.5s), as in the design.
  */
 ( function () {
@@ -117,9 +117,20 @@
 			} );
 			activate( dots, Math.floor( start / step ) );
 		}
+		// dir: 1 = next, -1 = previous.
+		function go( dir ) {
+			start = ( start + dir * step + cats.length ) % cats.length;
+			render();
+		}
+		// Auto-advance every 5s like the services slider; wait while the pointer is over the
+		// section, and give a full 5s after an arrow click before moving on.
+		var hover = false, clicked = 0;
 		var prev = grid.querySelector( '.mtp-cat-prev' ), next = grid.querySelector( '.mtp-cat-next' );
-		if ( prev ) prev.addEventListener( 'click', function () { start = ( start - step + cats.length ) % cats.length; render(); } );
-		if ( next ) next.addEventListener( 'click', function () { start = ( start + step ) % cats.length; render(); } );
+		if ( prev ) prev.addEventListener( 'click', function () { clicked = Date.now(); go( -1 ); } );
+		if ( next ) next.addEventListener( 'click', function () { clicked = Date.now(); go( 1 ); } );
+		grid.addEventListener( 'mouseenter', function () { hover = true; } );
+		grid.addEventListener( 'mouseleave', function () { hover = false; } );
+		every( 5000, function () { go( 1 ); }, function () { return hover || Date.now() - clicked < 5000; } );
 	}
 
 	function initServices( view ) {
