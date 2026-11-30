@@ -101,6 +101,13 @@ add_filter( 'loop_shop_columns', function () {
 	return 3;
 } );
 
+// Product cards show the whole photo, as on the old site. WooCommerce's card image
+// (woocommerce_thumbnail) is cropped to a square, which cut off wide and tall photos; the
+// uncropped product image size is used instead and mt-shop.css fits it in the square card.
+add_filter( 'single_product_archive_thumbnail_size', function () {
+	return 'woocommerce_single';
+} );
+
 // 12 per page: four full rows of three, so no page ends on a lone card and the larger
 // categories (LCDs, Overlays, Misc Crane Parts, Tadano Parts) still get page numbers.
 add_filter( 'loop_shop_per_page', function () {
