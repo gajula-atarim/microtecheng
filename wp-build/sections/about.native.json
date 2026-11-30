@@ -1,0 +1,1532 @@
+[
+ {
+  "id": "8bf3160",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "flex_direction": "column",
+   "css_classes": "mta mta-hero mtp-hero",
+   "_title": "01 About Hero"
+  },
+  "elements": [
+   {
+    "id": "b63f9da",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+     "content_width": "full",
+     "flex_direction": "row",
+     "css_classes": "mta-hero-bars"
+    },
+    "elements": [
+     {
+      "id": "1d636c9",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mta-hero-bar"
+      },
+      "elements": []
+     },
+     {
+      "id": "b9cf525",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mta-hero-bar"
+      },
+      "elements": []
+     },
+     {
+      "id": "a56088b",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mta-hero-bar"
+      },
+      "elements": []
+     }
+    ]
+   },
+   {
+    "id": "76b8b05",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+     "content_width": "full",
+     "flex_direction": "row",
+     "css_classes": "mta-hero-inner"
+    },
+    "elements": [
+     {
+      "id": "4eec8e7",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mta-hero-text"
+      },
+      "elements": [
+       {
+        "id": "c555653",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+         "editor": "<p><a href=\"/\">Home</a><span>/</span><strong>About Us</strong></p>",
+         "_css_classes": "mta-crumbs"
+        },
+        "elements": []
+       },
+       {
+        "id": "8fb3d5d",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+         "title": "About our Company",
+         "header_size": "h1",
+         "_css_classes": "mta-title"
+        },
+        "elements": []
+       },
+       {
+        "id": "07e907b",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+         "editor": "<p>Since February 2000 Microtec Engineering has been assisting customers with plant and equipment by providing specialist electronic services and repairs to their machinery.</p>",
+         "_css_classes": "mta-intro"
+        },
+        "elements": []
+       }
+      ]
+     },
+     {
+      "id": "6e33326",
+      "elType": "widget",
+      "widgetType": "image",
+      "settings": {
+       "image": {
+        "id": 98,
+        "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/10/pexels-photo-38190066.jpeg",
+        "alt": "Microtec workshop or team photo"
+       },
+       "image_size": "full",
+       "_css_classes": "mta-hero-img"
+      },
+      "elements": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "8a98196",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "flex_direction": "column",
+   "css_classes": "mta mta-story",
+   "_title": "02 Our Story"
+  },
+  "elements": [
+   {
+    "id": "f711d05",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+     "content_width": "full",
+     "flex_direction": "column",
+     "css_classes": "mta-inner mta-story-inner"
+    },
+    "elements": [
+     {
+      "id": "e25f0b2",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mta-head"
+      },
+      "elements": [
+       {
+        "id": "017f644",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+         "title": "Our story",
+         "header_size": "div",
+         "_css_classes": "mta-kicker"
+        },
+        "elements": []
+       },
+       {
+        "id": "6cd5e4f",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+         "title": "Over two decades of specialist electronics",
+         "header_size": "h2",
+         "_css_classes": "mta-h2"
+        },
+        "elements": []
+       }
+      ]
+     },
+     {
+      "id": "011aa90",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "row",
+       "css_classes": "mta-years"
+      },
+      "elements": [
+       {
+        "id": "9ebb684",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mta-year"
+        },
+        "elements": [
+         {
+          "id": "e86af7e",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "2000",
+           "header_size": "div",
+           "_css_classes": "mta-year-num"
+          },
+          "elements": []
+         },
+         {
+          "id": "8b9d3f5",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+           "editor": "<p>Since February 2000 Microtec Engineering has been assisting customers with plant and equipment by providing specialist electronic services and repairs to their machinery.</p>",
+           "_css_classes": "mta-year-text"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "a1d8eba",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mta-year"
+        },
+        "elements": [
+         {
+          "id": "ee3e255",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "2007",
+           "header_size": "div",
+           "_css_classes": "mta-year-num"
+          },
+          "elements": []
+         },
+         {
+          "id": "ddbb0de",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+           "editor": "<p>In 2007 our company started designing custom electronic products and systems to assist customers with meeting changing safety standards.</p>",
+           "_css_classes": "mta-year-text"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "237a144",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mta-year mta-today"
+        },
+        "elements": [
+         {
+          "id": "61e022b",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Today",
+           "header_size": "div",
+           "_css_classes": "mta-year-num"
+          },
+          "elements": []
+         },
+         {
+          "id": "1ddc994",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+           "editor": "<p>Today we provide a full range of services for plant and equipment.</p>",
+           "_css_classes": "mta-year-text"
+          },
+          "elements": []
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "0dbdaf0",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "flex_direction": "column",
+   "css_classes": "mta mta-assist",
+   "_title": "03 We can assist"
+  },
+  "elements": [
+   {
+    "id": "82dafce",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+     "content_width": "full",
+     "flex_direction": "column",
+     "css_classes": "mta-assist-grid"
+    },
+    "elements": []
+   },
+   {
+    "id": "5697729",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+     "content_width": "full",
+     "flex_direction": "column",
+     "css_classes": "mta-inner mta-assist-inner"
+    },
+    "elements": [
+     {
+      "id": "09fcb90",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "row",
+       "css_classes": "mta-headrow"
+      },
+      "elements": [
+       {
+        "id": "c397246",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mta-head-col"
+        },
+        "elements": [
+         {
+          "id": "220ad8f",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "What we do",
+           "header_size": "div",
+           "_css_classes": "mta-kicker mta-kicker-light"
+          },
+          "elements": []
+         },
+         {
+          "id": "2cec481",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "We can assist you with:",
+           "header_size": "h2",
+           "_css_classes": "mta-h2 mta-h2-light"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "2205488",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+         "editor": "<p>Today we provide a full range of services for plant and equipment.</p>",
+         "_css_classes": "mta-lead"
+        },
+        "elements": []
+       }
+      ]
+     },
+     {
+      "id": "75742d2",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "row",
+       "css_classes": "mta-cards"
+      },
+      "elements": [
+       {
+        "id": "655309c",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mta-feature"
+        },
+        "elements": [
+         {
+          "id": "26bff38",
+          "elType": "widget",
+          "widgetType": "image",
+          "settings": {
+           "image": {
+            "id": 99,
+            "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/10/pexels-photo-14319099.jpeg",
+            "alt": "Technician working on machine electronics"
+           },
+           "image_size": "full",
+           "_css_classes": "mta-feature-img"
+          },
+          "elements": []
+         },
+         {
+          "id": "56e56b6",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mta-feature-shade"
+          },
+          "elements": []
+         },
+         {
+          "id": "cb96515",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mta-feature-text"
+          },
+          "elements": [
+           {
+            "id": "a7299e2",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "Since 2000",
+             "header_size": "div",
+             "_css_classes": "mta-feature-big"
+            },
+            "elements": []
+           },
+           {
+            "id": "d2fc588",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "Plant & equipment",
+             "header_size": "div",
+             "_css_classes": "mta-feature-sub"
+            },
+            "elements": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": "9fcbae5",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mta-service"
+        },
+        "elements": [
+         {
+          "id": "d20a854",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "row",
+           "css_classes": "mta-service-top"
+          },
+          "elements": [
+           {
+            "id": "6722d5b",
+            "elType": "widget",
+            "widgetType": "image",
+            "settings": {
+             "image": {
+              "id": 1239,
+              "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/11/about-breakdown.png",
+              "alt": ""
+             },
+             "image_size": "full",
+             "_css_classes": "mta-service-icon"
+            },
+            "elements": []
+           },
+           {
+            "id": "454672b",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "01",
+             "header_size": "div",
+             "_css_classes": "mta-service-num"
+            },
+            "elements": []
+           }
+          ]
+         },
+         {
+          "id": "0190f12",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Breakdown services",
+           "header_size": "div",
+           "_css_classes": "mta-service-title"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "438919b",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mta-service"
+        },
+        "elements": [
+         {
+          "id": "629e42c",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "row",
+           "css_classes": "mta-service-top"
+          },
+          "elements": [
+           {
+            "id": "ccab48a",
+            "elType": "widget",
+            "widgetType": "image",
+            "settings": {
+             "image": {
+              "id": 1240,
+              "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/11/about-maintenance.png",
+              "alt": ""
+             },
+             "image_size": "full",
+             "_css_classes": "mta-service-icon"
+            },
+            "elements": []
+           },
+           {
+            "id": "113ecc7",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "02",
+             "header_size": "div",
+             "_css_classes": "mta-service-num"
+            },
+            "elements": []
+           }
+          ]
+         },
+         {
+          "id": "8f4dd5b",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Maintenance contracts",
+           "header_size": "div",
+           "_css_classes": "mta-service-title"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "d4cb2ad",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mta-service"
+        },
+        "elements": [
+         {
+          "id": "74504ec",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "row",
+           "css_classes": "mta-service-top"
+          },
+          "elements": [
+           {
+            "id": "9a777f0",
+            "elType": "widget",
+            "widgetType": "image",
+            "settings": {
+             "image": {
+              "id": 1241,
+              "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/11/about-safety.png",
+              "alt": ""
+             },
+             "image_size": "full",
+             "_css_classes": "mta-service-icon"
+            },
+            "elements": []
+           },
+           {
+            "id": "234b990",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "03",
+             "header_size": "div",
+             "_css_classes": "mta-service-num"
+            },
+            "elements": []
+           }
+          ]
+         },
+         {
+          "id": "c70c994",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Retrofitting of safety systems",
+           "header_size": "div",
+           "_css_classes": "mta-service-title"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "50565b0",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mta-service"
+        },
+        "elements": [
+         {
+          "id": "ba3a6d8",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "row",
+           "css_classes": "mta-service-top"
+          },
+          "elements": [
+           {
+            "id": "ca6e03c",
+            "elType": "widget",
+            "widgetType": "image",
+            "settings": {
+             "image": {
+              "id": 1242,
+              "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/11/about-insurance.png",
+              "alt": ""
+             },
+             "image_size": "full",
+             "_css_classes": "mta-service-icon"
+            },
+            "elements": []
+           },
+           {
+            "id": "012a736",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "04",
+             "header_size": "div",
+             "_css_classes": "mta-service-num"
+            },
+            "elements": []
+           }
+          ]
+         },
+         {
+          "id": "cab0a33",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Insurance work",
+           "header_size": "div",
+           "_css_classes": "mta-service-title"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "b421ba3",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mta-service"
+        },
+        "elements": [
+         {
+          "id": "b8159c0",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "row",
+           "css_classes": "mta-service-top"
+          },
+          "elements": [
+           {
+            "id": "0311434",
+            "elType": "widget",
+            "widgetType": "image",
+            "settings": {
+             "image": {
+              "id": 1243,
+              "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/11/about-load.png",
+              "alt": ""
+             },
+             "image_size": "full",
+             "_css_classes": "mta-service-icon"
+            },
+            "elements": []
+           },
+           {
+            "id": "ba11240",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "05",
+             "header_size": "div",
+             "_css_classes": "mta-service-num"
+            },
+            "elements": []
+           }
+          ]
+         },
+         {
+          "id": "0d52e75",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Load systems",
+           "header_size": "div",
+           "_css_classes": "mta-service-title"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "f15141c",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mta-service"
+        },
+        "elements": [
+         {
+          "id": "c4422df",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "row",
+           "css_classes": "mta-service-top"
+          },
+          "elements": [
+           {
+            "id": "8599d06",
+            "elType": "widget",
+            "widgetType": "image",
+            "settings": {
+             "image": {
+              "id": 1244,
+              "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/11/about-radio.png",
+              "alt": ""
+             },
+             "image_size": "full",
+             "_css_classes": "mta-service-icon"
+            },
+            "elements": []
+           },
+           {
+            "id": "5878672",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "06",
+             "header_size": "div",
+             "_css_classes": "mta-service-num"
+            },
+            "elements": []
+           }
+          ]
+         },
+         {
+          "id": "8382ed5",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Radio control systems",
+           "header_size": "div",
+           "_css_classes": "mta-service-title"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "2334cbc",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mta-service"
+        },
+        "elements": [
+         {
+          "id": "e5dcaec",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "row",
+           "css_classes": "mta-service-top"
+          },
+          "elements": [
+           {
+            "id": "c5a388d",
+            "elType": "widget",
+            "widgetType": "image",
+            "settings": {
+             "image": {
+              "id": 1245,
+              "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/11/about-control.png",
+              "alt": ""
+             },
+             "image_size": "full",
+             "_css_classes": "mta-service-icon"
+            },
+            "elements": []
+           },
+           {
+            "id": "b15d0a4",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "07",
+             "header_size": "div",
+             "_css_classes": "mta-service-num"
+            },
+            "elements": []
+           }
+          ]
+         },
+         {
+          "id": "9ae3b8b",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Customised full machine control electronics.",
+           "header_size": "div",
+           "_css_classes": "mta-service-title"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "7ca04b3",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mta-help",
+         "html_tag": "a",
+         "link": {
+          "url": "/#services",
+          "is_external": "",
+          "nofollow": ""
+         }
+        },
+        "elements": [
+         {
+          "id": "a8adb3f",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Need help?",
+           "header_size": "div",
+           "_css_classes": "mta-help-kicker"
+          },
+          "elements": []
+         },
+         {
+          "id": "e030252",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "row",
+           "css_classes": "mta-help-row"
+          },
+          "elements": [
+           {
+            "id": "9c86ed4",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "View Our Services",
+             "header_size": "div",
+             "_css_classes": "mta-help-title"
+            },
+            "elements": []
+           },
+           {
+            "id": "74f93ea",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "→",
+             "header_size": "div",
+             "_css_classes": "mta-help-arrow"
+            },
+            "elements": []
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "0825602",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "flex_direction": "column",
+   "css_classes": "mta mta-details",
+   "_title": "04 Contact details",
+   "_element_id": "contact-details"
+  },
+  "elements": [
+   {
+    "id": "cf5b1cd",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+     "content_width": "full",
+     "flex_direction": "column",
+     "css_classes": "mta-inner mta-details-inner"
+    },
+    "elements": [
+     {
+      "id": "e311791",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "row",
+       "css_classes": "mta-headrow"
+      },
+      "elements": [
+       {
+        "id": "8479f02",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mta-head-col"
+        },
+        "elements": [
+         {
+          "id": "cdbd03a",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Get in touch",
+           "header_size": "div",
+           "_css_classes": "mta-kicker"
+          },
+          "elements": []
+         },
+         {
+          "id": "c0e6be2",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Company contact details",
+           "header_size": "h2",
+           "_css_classes": "mta-h2"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "097d148",
+        "elType": "widget",
+        "widgetType": "button",
+        "settings": {
+         "text": "Contact Us →",
+         "link": {
+          "url": "/contact/",
+          "is_external": "",
+          "nofollow": ""
+         },
+         "_css_classes": "mta-btn"
+        },
+        "elements": []
+       }
+      ]
+     },
+     {
+      "id": "72dc275",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "row",
+       "css_classes": "mta-details-grid"
+      },
+      "elements": [
+       {
+        "id": "6df6ba1",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "row",
+         "css_classes": "mta-rows"
+        },
+        "elements": [
+         {
+          "id": "3cfba12",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "row",
+           "css_classes": "mta-row"
+          },
+          "elements": [
+           {
+            "id": "e1286e9",
+            "elType": "widget",
+            "widgetType": "image",
+            "settings": {
+             "image": {
+              "id": 1246,
+              "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/11/about-address.png",
+              "alt": ""
+             },
+             "image_size": "full",
+             "_css_classes": "mta-row-icon"
+            },
+            "elements": []
+           },
+           {
+            "id": "27cd163",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+             "content_width": "full",
+             "flex_direction": "column",
+             "css_classes": "mta-row-text"
+            },
+            "elements": [
+             {
+              "id": "b9c4a99",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+               "title": "Physical Address",
+               "header_size": "div",
+               "_css_classes": "mta-row-label"
+              },
+              "elements": []
+             },
+             {
+              "id": "7765a6c",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+               "editor": "<p>16-18 Maxwell St<br>Dandenong South, Victoria, 3175</p>",
+               "_css_classes": "mta-row-value"
+              },
+              "elements": []
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "id": "7e407b2",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "row",
+           "css_classes": "mta-row"
+          },
+          "elements": [
+           {
+            "id": "e80a616",
+            "elType": "widget",
+            "widgetType": "image",
+            "settings": {
+             "image": {
+              "id": 1247,
+              "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/11/about-phone.png",
+              "alt": ""
+             },
+             "image_size": "full",
+             "_css_classes": "mta-row-icon"
+            },
+            "elements": []
+           },
+           {
+            "id": "0227f3a",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+             "content_width": "full",
+             "flex_direction": "column",
+             "css_classes": "mta-row-text"
+            },
+            "elements": [
+             {
+              "id": "baf4e36",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+               "title": "Phone",
+               "header_size": "div",
+               "_css_classes": "mta-row-label"
+              },
+              "elements": []
+             },
+             {
+              "id": "823735a",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+               "editor": "<p><a class=\"mta-strong\" href=\"tel:0397922243\">03 9792 2243</a></p><p>International: <a href=\"tel:+61397922243\" style=\"white-space:nowrap\">+61 3 9792 2243</a></p>",
+               "_css_classes": "mta-row-value"
+              },
+              "elements": []
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "id": "c1356da",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "row",
+           "css_classes": "mta-row"
+          },
+          "elements": [
+           {
+            "id": "392c36a",
+            "elType": "widget",
+            "widgetType": "image",
+            "settings": {
+             "image": {
+              "id": 1248,
+              "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/11/about-mail.png",
+              "alt": ""
+             },
+             "image_size": "full",
+             "_css_classes": "mta-row-icon"
+            },
+            "elements": []
+           },
+           {
+            "id": "a1bcb94",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+             "content_width": "full",
+             "flex_direction": "column",
+             "css_classes": "mta-row-text"
+            },
+            "elements": [
+             {
+              "id": "3cd9a68",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+               "title": "Mailing Address",
+               "header_size": "div",
+               "_css_classes": "mta-row-label"
+              },
+              "elements": []
+             },
+             {
+              "id": "2307186",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+               "editor": "<p>PO Box 4413<br>Dandenong Sth B.C., Victoria, Australia, 3164</p>",
+               "_css_classes": "mta-row-value"
+              },
+              "elements": []
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "id": "a7b8af1",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "row",
+           "css_classes": "mta-row"
+          },
+          "elements": [
+           {
+            "id": "05a314e",
+            "elType": "widget",
+            "widgetType": "image",
+            "settings": {
+             "image": {
+              "id": 1248,
+              "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/11/about-mail.png",
+              "alt": ""
+             },
+             "image_size": "full",
+             "_css_classes": "mta-row-icon"
+            },
+            "elements": []
+           },
+           {
+            "id": "ee6241b",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+             "content_width": "full",
+             "flex_direction": "column",
+             "css_classes": "mta-row-text"
+            },
+            "elements": [
+             {
+              "id": "6cd9eaa",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+               "title": "Email",
+               "header_size": "div",
+               "_css_classes": "mta-row-label"
+              },
+              "elements": []
+             },
+             {
+              "id": "852bc06",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+               "editor": "<p>Please fill in the form on the <a href=\"/contact/\">contact us page</a><br>or<br><a href=\"mailto:enquiries@microteceng.com.au\">enquiries@microteceng.com.au</a></p>",
+               "_css_classes": "mta-row-value"
+              },
+              "elements": []
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "id": "60b951d",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "row",
+           "css_classes": "mta-row"
+          },
+          "elements": [
+           {
+            "id": "91380b2",
+            "elType": "widget",
+            "widgetType": "image",
+            "settings": {
+             "image": {
+              "id": 1249,
+              "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/11/about-accounts.png",
+              "alt": ""
+             },
+             "image_size": "full",
+             "_css_classes": "mta-row-icon"
+            },
+            "elements": []
+           },
+           {
+            "id": "f8ca5cc",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+             "content_width": "full",
+             "flex_direction": "column",
+             "css_classes": "mta-row-text"
+            },
+            "elements": [
+             {
+              "id": "605ccda",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+               "title": "Accounts",
+               "header_size": "div",
+               "_css_classes": "mta-row-label"
+              },
+              "elements": []
+             },
+             {
+              "id": "2de5f59",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+               "editor": "<p><a class=\"mta-strong\" href=\"tel:0397922243\">03 9792 2243</a></p><p>International: <a href=\"tel:+61397922243\" style=\"white-space:nowrap\">+61 3 9792 2243</a></p>",
+               "_css_classes": "mta-row-value"
+              },
+              "elements": []
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "id": "eb2cb54",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "row",
+           "css_classes": "mta-row"
+          },
+          "elements": [
+           {
+            "id": "48f0178",
+            "elType": "widget",
+            "widgetType": "image",
+            "settings": {
+             "image": {
+              "id": 1250,
+              "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/11/about-company.png",
+              "alt": ""
+             },
+             "image_size": "full",
+             "_css_classes": "mta-row-icon"
+            },
+            "elements": []
+           },
+           {
+            "id": "cfd3ec4",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+             "content_width": "full",
+             "flex_direction": "column",
+             "css_classes": "mta-row-text"
+            },
+            "elements": [
+             {
+              "id": "9615b8d",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+               "title": "Company",
+               "header_size": "div",
+               "_css_classes": "mta-row-label"
+              },
+              "elements": []
+             },
+             {
+              "id": "7539dc2",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+               "editor": "<p>ACN: 103 309 253<br>ABN: 26 103 309 253</p>",
+               "_css_classes": "mta-row-value"
+              },
+              "elements": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": "5f0d984",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mta-map"
+        },
+        "elements": [
+         {
+          "id": "6ec909d",
+          "elType": "widget",
+          "widgetType": "google_maps",
+          "settings": {
+           "address": "16 Maxwell St, Dandenong South VIC 3175, Australia",
+           "zoom": {
+            "unit": "px",
+            "size": 15,
+            "sizes": []
+           },
+           "height": {
+            "unit": "px",
+            "size": 420,
+            "sizes": []
+           },
+           "_css_classes": "mta-map-embed"
+          },
+          "elements": []
+         },
+         {
+          "id": "6662d26",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "row",
+           "css_classes": "mta-map-card",
+           "html_tag": "a",
+           "link": {
+            "url": "https://www.google.com/maps/search/?api=1&query=16+Maxwell+St+Dandenong+South+VIC+3175",
+            "is_external": "on",
+            "nofollow": ""
+           }
+          },
+          "elements": [
+           {
+            "id": "1181e35",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+             "content_width": "full",
+             "flex_direction": "column",
+             "css_classes": "mta-map-dot"
+            },
+            "elements": []
+           },
+           {
+            "id": "13c3b40",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+             "content_width": "full",
+             "flex_direction": "column",
+             "css_classes": "mta-map-text"
+            },
+            "elements": [
+             {
+              "id": "ca9bd15",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+               "title": "16 Maxwell St",
+               "header_size": "div",
+               "_css_classes": "mta-map-title"
+              },
+              "elements": []
+             },
+             {
+              "id": "bd12943",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+               "title": "Dandenong South VIC 3175, Australia",
+               "header_size": "div",
+               "_css_classes": "mta-map-sub"
+              },
+              "elements": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]

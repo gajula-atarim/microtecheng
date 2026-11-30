@@ -489,3 +489,147 @@ body.home #masthead .menu-item-home { display: none !important; }
 .mtp.mtp.mtp .mh12:hover { border-color: rgb(59, 71, 156) !important; }
 .mtp.mtp.mtp .mh13:hover { background: rgb(225, 229, 236) !important; }
 .mtp.mtp.mtp .mh14:hover { border-color: rgb(205, 209, 236) !important; box-shadow: rgba(59, 71, 156, 0.08) 0px 10px 24px !important; transform: translateY(-2px) !important; text-decoration: none !important; }
+
+/* =====================================================================================
+   About Us, built from Elementor's own widgets (wp-build/scripts/about.py).
+   Same look as the design's About sections above (m75245e, ma2e621, md56f20 …), keyed on the
+   mta-* classes set on each container and widget, so text, photos, icons and links can be
+   edited in Elementor. Selectors start at the section (.mta) to sit above the Elementor kit.
+   ===================================================================================== */
+.e-con.mta {
+	--padding-top: 0px; --padding-right: 0px; --padding-bottom: 0px; --padding-left: 0px;
+	--gap: 0px; --row-gap: 0px; --column-gap: 0px;
+	padding: 0; font-family: 'Inter', sans-serif; font-size: 16px; line-height: normal; color: #1E2433;
+	-webkit-font-smoothing: antialiased;
+}
+.mta .e-con { --padding-top: 0px; --padding-right: 0px; --padding-bottom: 0px; --padding-left: 0px; --gap: 0px; --row-gap: 0px; --column-gap: 0px; padding: 0; min-width: 0; box-sizing: border-box; }
+.mta .elementor-element.elementor-widget { margin: 0; }
+.mta .elementor-widget-container { margin: 0; padding: 0; }
+.mta .elementor-heading-title { margin: 0; padding: 0; font-family: inherit; font-size: inherit; font-weight: inherit; line-height: normal; letter-spacing: normal; text-transform: none; color: inherit; }
+.mta .elementor-widget-text-editor { font-family: inherit; font-size: inherit; font-weight: 400; line-height: normal; color: inherit; }
+.mta .elementor-widget-text-editor p { margin: 0; }
+.mta a { color: #2E3880; text-decoration: none; }
+.mta a:hover { color: #3B479C; text-decoration: underline; }
+.mta .elementor-widget-image img { display: block; max-width: none; border: 0; border-radius: 0; box-shadow: none; }
+/* Photos and icons fill the box they sit in */
+.mta :is(.mta-hero-img, .mta-feature-img) :is(.elementor-widget-container, figure, a) { position: absolute; inset: 0; margin: 0; }
+.mta :is(.mta-hero-img, .mta-feature-img) img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.mta :is(.mta-service-icon, .mta-row-icon) :is(.elementor-widget-container, figure, a) { display: flex; margin: 0; }
+@media (prefers-reduced-motion: reduce) { .mta * { transition: none !important; animation: none !important; } }
+
+/* Shared section frame */
+.mta .e-con.mta-inner { position: relative; width: 100%; max-width: 1280px; margin: 0 auto; padding: clamp(64px, 8vw, 104px) clamp(16px, 4vw, 48px); display: flex; flex-direction: column; }
+.mta .e-con.mta-head { display: flex; flex-direction: column; gap: 10px; max-width: 640px; }
+.mta .e-con.mta-headrow { display: flex; flex-direction: row; flex-wrap: wrap; gap: 16px 40px; justify-content: space-between; align-items: flex-end; }
+.mta .e-con.mta-head-col { display: flex; flex-direction: column; gap: 10px; width: auto; flex: 0 1 auto; }
+.mta .mta-kicker .elementor-heading-title { font-size: 13px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #2E3880; }
+.mta .mta-kicker-light .elementor-heading-title { color: #A3ABDB; }
+.mta .mta-h2 .elementor-heading-title { font-family: 'Barlow Semi Condensed', sans-serif; font-weight: 700; font-size: clamp(32px, 3.6vw, 46px); line-height: 1.04; color: #3B479C; }
+.mta .mta-h2-light .elementor-heading-title { font-size: clamp(34px, 4vw, 52px); line-height: 1.02; color: #fff; }
+
+/* 01 Hero */
+.e-con.mta-hero { position: relative; overflow: hidden; color: #fff; background: linear-gradient(160deg, #3B479C 0%, #2E3880 55%, #1F2766 100%); }
+.mta .e-con.mta-hero-bars { position: absolute; right: -60px; top: -80px; display: flex; flex-direction: row; gap: 18px; width: auto; opacity: .07; pointer-events: none; }
+.mta .e-con.mta-hero-bar { flex: none; width: 90px; height: 420px; border-radius: 45px; background: #fff; }
+.mta .e-con.mta-hero-inner { position: relative; width: 100%; max-width: 1280px; margin: 0 auto; padding: 150px clamp(16px, 4vw, 48px) clamp(56px, 7vw, 88px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 48px; align-items: center; }
+.mta .e-con.mta-hero-text { display: flex; flex-direction: column; gap: 22px; }
+.mta .mta-crumbs p { display: flex; gap: 8px; font-size: 14px; color: #CDD1EC; }
+.mta .mta-crumbs a { color: #CDD1EC; }
+.mta .mta-crumbs strong { color: #fff; font-weight: 600; }
+.mta .mta-title .elementor-heading-title { font-family: 'Barlow Semi Condensed', sans-serif; font-weight: 700; font-size: clamp(44px, 5.6vw, 72px); line-height: .98; text-transform: uppercase; color: #fff; }
+.mta .mta-intro p { max-width: 540px; font-size: 19px; line-height: 1.6; color: #E6EAF3; text-wrap: pretty; }
+.mta .elementor-widget.mta-hero-img { position: relative; aspect-ratio: 4 / 3; border-radius: 18px; overflow: hidden; box-shadow: rgba(15, 20, 60, .45) 0 30px 60px; border: 1px solid rgba(255, 255, 255, .2); }
+
+/* 02 Our story */
+.e-con.mta-story { background: #fff; }
+.mta .e-con.mta-story-inner { gap: 48px; }
+.mta .e-con.mta-years { position: relative; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 24px; }
+.mta .e-con.mta-year { display: flex; flex-direction: column; gap: 16px; padding: 28px; border-radius: 16px; background: #F2F4F7; }
+.mta .mta-year-num .elementor-heading-title { font-family: 'Barlow Semi Condensed', sans-serif; font-weight: 700; font-size: 56px; line-height: 1; color: #3B479C; }
+.mta .mta-year-text p { font-size: 16px; line-height: 1.65; color: #4A5266; }
+.mta .e-con.mta-today { background: #3B479C; color: #fff; box-shadow: rgba(59, 71, 156, .25) 0 18px 36px; }
+.mta .mta-today .mta-year-num .elementor-heading-title { color: #fff; }
+.mta .mta-today .mta-year-text p { color: #E6EAF3; }
+
+/* 03 We can assist you with */
+.e-con.mta-assist { position: relative; overflow: hidden; background: #1F2766; color: #fff; }
+.mta .e-con.mta-assist-grid {
+	position: absolute; inset: 0; pointer-events: none; opacity: .12;
+	background-image: linear-gradient(rgba(163, 171, 219, .5) 1px, transparent 1px), linear-gradient(90deg, rgba(163, 171, 219, .5) 1px, transparent 1px);
+	background-size: 56px 56px;
+	-webkit-mask-image: radial-gradient(70% 60% at 20% 20%, #000 0%, transparent 70%); mask-image: radial-gradient(70% 60% at 20% 20%, #000 0%, transparent 70%);
+}
+.mta .e-con.mta-assist-inner { gap: 40px; }
+.mta .mta-lead { width: auto; flex: 0 1 auto; }
+.mta .mta-lead p { max-width: 440px; font-size: 17px; line-height: 1.6; color: #CDD1EC; text-wrap: pretty; }
+.mta .e-con.mta-cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.mta .e-con.mta-feature { position: relative; display: block; grid-area: span 2 / span 2; min-height: 320px; border-radius: 16px; overflow: hidden; }
+.mta .elementor-widget.mta-feature-img { position: absolute; inset: 0; }
+.mta .e-con.mta-feature-shade { position: absolute; inset: 0; pointer-events: none; background: linear-gradient(rgba(31, 39, 102, 0) 35%, rgba(31, 39, 102, .92) 100%); }
+.mta .e-con.mta-feature-text { position: absolute; left: 0; right: 0; bottom: 0; padding: 28px; display: flex; flex-direction: column; gap: 8px; pointer-events: none; }
+.mta .mta-feature-big .elementor-heading-title { font-family: 'Barlow Semi Condensed', sans-serif; font-weight: 700; font-size: 64px; line-height: .9; color: #fff; }
+.mta .mta-feature-sub .elementor-heading-title { font-size: 15px; color: #E6EAF3; }
+.mta .e-con.mta-service {
+	position: relative; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between; gap: 28px;
+	min-height: 190px; padding: 24px; border-radius: 16px; background: rgba(255, 255, 255, .06); border: 1px solid rgba(255, 255, 255, .14); color: #fff;
+	transition: background .35s, transform .35s, box-shadow .35s, border-color .35s;
+}
+.mta .e-con.mta-service:hover { background: #fff; color: #1F2766; transform: translateY(-4px); box-shadow: rgba(5, 8, 30, .35) 0 20px 40px; border-color: #fff; }
+.mta .e-con.mta-service-top { display: flex; flex-direction: row; justify-content: space-between; align-items: flex-start; }
+.mta .elementor-widget.mta-service-icon { flex: none; width: 50px; height: 50px; border-radius: 13px; background: linear-gradient(135deg, #5562B8 0%, #3B479C 100%); box-shadow: rgba(5, 8, 30, .3) 0 8px 18px; display: flex; align-items: center; justify-content: center; }
+.mta .mta-service-icon img { width: 24px; height: 24px; }
+.mta .mta-service-num .elementor-heading-title { font-family: 'Barlow Semi Condensed', sans-serif; font-weight: 700; font-size: 20px; color: #A3ABDB; }
+.mta .mta-service-title .elementor-heading-title { font-family: 'Barlow Semi Condensed', sans-serif; font-weight: 700; font-size: 24px; line-height: 1.1; }
+.mta .e-con.mta-help {
+	display: flex; flex-direction: column; justify-content: space-between; gap: 28px; min-height: 190px; padding: 24px;
+	border-radius: 16px; background: #fff; color: #3B479C; text-decoration: none; transition: transform .35s, box-shadow .35s;
+}
+.mta .e-con.mta-help:hover { color: #3B479C; transform: translateY(-4px); box-shadow: rgba(5, 8, 30, .35) 0 20px 40px; text-decoration: none; }
+.mta .mta-help-kicker .elementor-heading-title { font-size: 13px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: #5B6478; }
+.mta .e-con.mta-help-row { display: flex; flex-direction: row; justify-content: space-between; align-items: flex-end; gap: 12px; }
+.mta .mta-help-title .elementor-heading-title { font-family: 'Barlow Semi Condensed', sans-serif; font-weight: 700; font-size: 26px; line-height: 1.05; }
+.mta .mta-help-arrow { flex: none; }
+.mta .mta-help-arrow .elementor-heading-title { width: 46px; height: 46px; border-radius: 50%; background: #3B479C; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 20px; }
+@media (max-width: 1099px) {
+	.mta .e-con.mta-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+	.mta .e-con.mta-feature { grid-area: span 1 / span 2; }
+}
+@media (max-width: 639px) {
+	.mta .e-con.mta-cards { grid-template-columns: minmax(0, 1fr); }
+	.mta .e-con.mta-feature { grid-area: span 1 / span 1; }
+}
+
+/* 04 Company contact details */
+.e-con.mta-details { background: #fff; }
+.mta .e-con.mta-details-inner { gap: 40px; }
+.mta .mta-btn { flex: none; width: auto; }
+.mta .mta-btn .elementor-button {
+	display: inline-block; background: #3B479C; color: #fff; border: 0; border-radius: 999px; padding: 13px 24px; box-shadow: none;
+	font-family: 'Inter', sans-serif; font-weight: 600; font-size: 15px; line-height: normal; letter-spacing: normal; text-transform: none; text-decoration: none;
+}
+.mta .mta-btn .elementor-button:hover { background: #2E3880; color: #fff; text-decoration: none; }
+.mta .e-con.mta-details-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 40px; align-items: stretch; }
+.mta .e-con.mta-rows { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); column-gap: 32px; row-gap: 0; align-content: start; border-top: 1px solid #E1E5EC; }
+.mta .e-con.mta-row { display: flex; flex-direction: row; gap: 16px; padding: 22px 0; border-bottom: 1px solid #E1E5EC; }
+.mta .elementor-widget.mta-row-icon { flex: none; width: 42px; height: 42px; border-radius: 50%; background: #EEF0F8; display: flex; align-items: center; justify-content: center; }
+.mta .mta-row-icon img { width: 20px; height: 20px; }
+.mta .e-con.mta-row-text { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.mta .mta-row-label .elementor-heading-title { font-size: 12px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: #5B6478; }
+.mta .elementor-widget.mta-row-value, .mta .mta-row-value > .elementor-widget-container { display: flex; flex-direction: column; gap: 4px; }
+.mta .mta-row-value p { font-size: 16px; line-height: 1.55; color: #1F2766; }
+.mta .mta-row-value a { color: #3B479C; font-weight: 600; }
+.mta .mta-row-value a.mta-strong { color: #1F2766; }
+.mta .mta-row-value a:hover { color: #3B479C; }
+.mta .mta-row-value a.mta-strong:hover { color: #1F2766; }
+.mta .e-con.mta-map { position: relative; display: block; min-height: 420px; border-radius: 18px; overflow: hidden; border: 1px solid #E1E5EC; box-shadow: rgba(59, 71, 156, .12) 0 18px 40px; }
+.mta .elementor-widget.mta-map-embed, .mta .mta-map-embed :is(.elementor-widget-container, .elementor-custom-embed) { position: absolute; inset: 0; height: 100%; }
+.mta .mta-map-embed iframe { position: absolute; inset: 0; width: 100%; height: 100% !important; border: 0; }
+.mta .e-con.mta-map-card {
+	position: absolute; left: 16px; bottom: 16px; display: flex; flex-direction: row; align-items: center; gap: 10px; width: auto;
+	background: #fff; color: #1F2766; border-radius: 12px; padding: 12px 16px; box-shadow: rgba(15, 20, 60, .2) 0 10px 24px; text-decoration: none;
+}
+.mta .e-con.mta-map-card:hover { color: #1F2766; text-decoration: none; }
+.mta .e-con.mta-map-dot { flex: none; width: 10px; height: 10px; border-radius: 50%; background: #3B479C; box-shadow: rgba(59, 71, 156, .2) 0 0 0 4px; }
+.mta .e-con.mta-map-text { display: flex; flex-direction: column; }
+.mta .mta-map-title .elementor-heading-title { font-weight: 700; font-size: 14px; }
+.mta .mta-map-sub .elementor-heading-title { font-size: 13px; color: #5B6478; }
