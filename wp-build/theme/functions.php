@@ -42,6 +42,7 @@ add_action( 'wp_enqueue_scripts', function () {
 add_action( 'elementor/preview/enqueue_styles', function () {
 	wp_enqueue_style( 'microtec', get_stylesheet_directory_uri() . '/assets/css/microtec.css', [], filemtime( get_stylesheet_directory() . '/assets/css/microtec.css' ) );
 	wp_enqueue_style( 'microtec-pages', get_stylesheet_directory_uri() . '/assets/css/mt-pages.css', [ 'microtec' ], filemtime( get_stylesheet_directory() . '/assets/css/mt-pages.css' ) );
+	wp_enqueue_style( 'microtec-services', get_stylesheet_directory_uri() . '/assets/css/mt-services.css', [ 'microtec-pages' ], filemtime( get_stylesheet_directory() . '/assets/css/mt-services.css' ) );
 } );
 
 /**
