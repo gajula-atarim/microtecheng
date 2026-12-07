@@ -1,0 +1,856 @@
+[
+ {
+  "id": "e8fbf3c",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "flex_direction": "column",
+   "css_classes": "mts mts-hero mtp-hero",
+   "_title": "01 Services Hero"
+  },
+  "elements": [
+   {
+    "id": "c5108ca",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+     "content_width": "full",
+     "flex_direction": "row",
+     "css_classes": "mts-hero-bars"
+    },
+    "elements": [
+     {
+      "id": "6a87599",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mts-hero-bar"
+      },
+      "elements": []
+     },
+     {
+      "id": "1f2f558",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mts-hero-bar"
+      },
+      "elements": []
+     },
+     {
+      "id": "76d52bf",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mts-hero-bar"
+      },
+      "elements": []
+     }
+    ]
+   },
+   {
+    "id": "c1635d8",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+     "content_width": "full",
+     "flex_direction": "row",
+     "css_classes": "mts-hero-inner"
+    },
+    "elements": [
+     {
+      "id": "675b560",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mts-hero-text"
+      },
+      "elements": [
+       {
+        "id": "7b84d38",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+         "editor": "<p><a href=\"/\">Home</a><span>/</span><a href=\"/#services\">Our Services</a><span>/</span><strong>Design Services</strong></p>",
+         "_css_classes": "mts-crumbs"
+        },
+        "elements": []
+       },
+       {
+        "id": "51699e3",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+         "title": "Design Services",
+         "header_size": "h1",
+         "_css_classes": "mts-title"
+        },
+        "elements": []
+       },
+       {
+        "id": "c2b4197",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+         "editor": "<p>Since 2007 Microtec's engineers have been designing and manufacturing customised solutions for customer's machinery.</p>",
+         "_css_classes": "mts-intro"
+        },
+        "elements": []
+       }
+      ]
+     },
+     {
+      "id": "46f751c",
+      "elType": "widget",
+      "widgetType": "image",
+      "settings": {
+       "image": {
+        "id": 1034,
+        "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/10/design-services-hero-pcb.jpg",
+        "alt": "Technician working on a circuit board with a fine-tip probe"
+       },
+       "image_size": "full",
+       "_css_classes": "mts-hero-img"
+      },
+      "elements": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dbb8cba",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "flex_direction": "column",
+   "css_classes": "mts mts-features",
+   "_title": "02 Design projects"
+  },
+  "elements": [
+   {
+    "id": "166f8f1",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+     "content_width": "full",
+     "flex_direction": "row",
+     "css_classes": "mts-features-inner"
+    },
+    "elements": [
+     {
+      "id": "332f19a",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mts-features-head"
+      },
+      "elements": [
+       {
+        "id": "ef4a60b",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+         "title": "Design and manufacture",
+         "header_size": "div",
+         "_css_classes": "mts-kicker"
+        },
+        "elements": []
+       },
+       {
+        "id": "c25b6b2",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+         "title": "Some of the products we have designed and manufactured include:",
+         "header_size": "h2",
+         "_css_classes": "mts-h2"
+        },
+        "elements": []
+       },
+       {
+        "id": "3155ccf",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+         "editor": "<p>Our clients have ranged from small one man operations to large multinationals.  Designs are often requested to solve specific site requirements or safety issues.</p>",
+         "_css_classes": "mts-lead"
+        },
+        "elements": []
+       },
+       {
+        "id": "e8cf365",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mts-note"
+        },
+        "elements": [
+         {
+          "id": "71b014a",
+          "elType": "widget",
+          "widgetType": "image",
+          "settings": {
+           "image": {
+            "id": 1257,
+            "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/12/service-shield.png",
+            "alt": ""
+           },
+           "image_size": "full",
+           "_css_classes": "mts-note-icon"
+          },
+          "elements": []
+         },
+         {
+          "id": "092a9fd",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+           "editor": "<p>Our experience in working with electronics used in plant and equipment has given our engineers the expertise to ensure that all designs are robust, reliable and made to withstand harsh conditions.</p>",
+           "_css_classes": "mts-note-text"
+          },
+          "elements": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "07a005c",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mts-list"
+      },
+      "elements": [
+       {
+        "id": "f050e19",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "row",
+         "css_classes": "mts-item"
+        },
+        "elements": [
+         {
+          "id": "6c1e543",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "01",
+           "header_size": "div",
+           "_css_classes": "mts-num"
+          },
+          "elements": []
+         },
+         {
+          "id": "f238027",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-item-text"
+          },
+          "elements": [
+           {
+            "id": "6846ff6",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "GPS based geofence system",
+             "header_size": "h3",
+             "_css_classes": "mts-item-title"
+            },
+            "elements": []
+           },
+           {
+            "id": "0476065",
+            "elType": "widget",
+            "widgetType": "text-editor",
+            "settings": {
+             "editor": "<p>to prevent cranes from hitting power lines and other obstacles on a railway station construction site for McConnell Dowell.  The same system was also used in Sydney during construction works for their desalination plant.</p>",
+             "_css_classes": "mts-item-desc"
+            },
+            "elements": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": "66cffa8",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "row",
+         "css_classes": "mts-item"
+        },
+        "elements": [
+         {
+          "id": "ac0eca9",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "02",
+           "header_size": "div",
+           "_css_classes": "mts-num"
+          },
+          "elements": []
+         },
+         {
+          "id": "4cad8db",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-item-text"
+          },
+          "elements": [
+           {
+            "id": "9134d63",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "Light control modules",
+             "header_size": "h3",
+             "_css_classes": "mts-item-title"
+            },
+            "elements": []
+           },
+           {
+            "id": "0020151",
+            "elType": "widget",
+            "widgetType": "text-editor",
+            "settings": {
+             "editor": "<p>to allow customers to easily interface the crane safety computer to external warning lights to alert personnel on site when the crane is operating near capacity or in alarm situations.  These modules have been installed on thousands of machines to meet crane safe requirements.</p>",
+             "_css_classes": "mts-item-desc"
+            },
+            "elements": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": "3d98e90",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "row",
+         "css_classes": "mts-item"
+        },
+        "elements": [
+         {
+          "id": "666d2de",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "03",
+           "header_size": "div",
+           "_css_classes": "mts-num"
+          },
+          "elements": []
+         },
+         {
+          "id": "8e9c6e5",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-item-text"
+          },
+          "elements": [
+           {
+            "id": "614b61a",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "Jib stow detection systems",
+             "header_size": "h3",
+             "_css_classes": "mts-item-title"
+            },
+            "elements": []
+           },
+           {
+            "id": "0b3861f",
+            "elType": "widget",
+            "widgetType": "text-editor",
+            "settings": {
+             "editor": "<p>to alert operators of faults in storing a jib to the side of a crane to prevent jibs from accidentally falling off.  This was in response to a request from one of Boom Logistics' branches to solve a problem they had on a mining site.</p>",
+             "_css_classes": "mts-item-desc"
+            },
+            "elements": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": "13288b5",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "row",
+         "css_classes": "mts-item"
+        },
+        "elements": [
+         {
+          "id": "5e63ec4",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "04",
+           "header_size": "div",
+           "_css_classes": "mts-num"
+          },
+          "elements": []
+         },
+         {
+          "id": "7fe0912",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-item-text"
+          },
+          "elements": [
+           {
+            "id": "90ce5bf",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "External LED warning lights",
+             "header_size": "h3",
+             "_css_classes": "mts-item-title"
+            },
+            "elements": []
+           },
+           {
+            "id": "37e07f5",
+            "elType": "widget",
+            "widgetType": "text-editor",
+            "settings": {
+             "editor": "<p>for cranes to satisfy crane safe requirements.  Designed to be long lasting and maintenance free in our harsh Australian conditions.</p>",
+             "_css_classes": "mts-item-desc"
+            },
+            "elements": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": "3b99316",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "row",
+         "css_classes": "mts-item"
+        },
+        "elements": [
+         {
+          "id": "dac5f3f",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "05",
+           "header_size": "div",
+           "_css_classes": "mts-num"
+          },
+          "elements": []
+         },
+         {
+          "id": "8952622",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-item-text"
+          },
+          "elements": [
+           {
+            "id": "f255628",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "Height limiting systems",
+             "header_size": "h3",
+             "_css_classes": "mts-item-title"
+            },
+            "elements": []
+           },
+           {
+            "id": "6ad7f5a",
+            "elType": "widget",
+            "widgetType": "text-editor",
+            "settings": {
+             "editor": "<p>to prevent collision with overhead powerlines.</p>",
+             "_css_classes": "mts-item-desc"
+            },
+            "elements": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": "7a86793",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "row",
+         "css_classes": "mts-item"
+        },
+        "elements": [
+         {
+          "id": "62677ca",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "06",
+           "header_size": "div",
+           "_css_classes": "mts-num"
+          },
+          "elements": []
+         },
+         {
+          "id": "e016772",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-item-text"
+          },
+          "elements": [
+           {
+            "id": "e34d7b9",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "Crane alarm latching systems",
+             "header_size": "h3",
+             "_css_classes": "mts-item-title"
+            },
+            "elements": []
+           },
+           {
+            "id": "56319b3",
+            "elType": "widget",
+            "widgetType": "text-editor",
+            "settings": {
+             "editor": "<p>designed for Thiess to comply with their OH &amp; S requirements.</p>",
+             "_css_classes": "mts-item-desc"
+            },
+            "elements": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": "6ea8edc",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "row",
+         "css_classes": "mts-item"
+        },
+        "elements": [
+         {
+          "id": "32ad433",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "07",
+           "header_size": "div",
+           "_css_classes": "mts-num"
+          },
+          "elements": []
+         },
+         {
+          "id": "40c7ed4",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-item-text"
+          },
+          "elements": [
+           {
+            "id": "eec9212",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "Hi rail operating system",
+             "header_size": "h3",
+             "_css_classes": "mts-item-title"
+            },
+            "elements": []
+           },
+           {
+            "id": "f422de6",
+            "elType": "widget",
+            "widgetType": "text-editor",
+            "settings": {
+             "editor": "<p>designed for a client to allow operators to correctly set up and pack up a vehicle's railway track guidance system by automating the operations and monitoring pressures on the hi rail tracks.</p>",
+             "_css_classes": "mts-item-desc"
+            },
+            "elements": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": "8a3fe68",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "row",
+         "css_classes": "mts-item"
+        },
+        "elements": [
+         {
+          "id": "911585e",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "08",
+           "header_size": "div",
+           "_css_classes": "mts-num"
+          },
+          "elements": []
+         },
+         {
+          "id": "ee6aa00",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-item-text"
+          },
+          "elements": [
+           {
+            "id": "66f03d0",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "Design and fit Radio Remote Control Systems",
+             "header_size": "h3",
+             "_css_classes": "mts-item-title"
+            },
+            "elements": []
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "699e5b5",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "flex_direction": "column",
+   "css_classes": "mts mts-cta",
+   "_title": "CTA"
+  },
+  "elements": [
+   {
+    "id": "b1256a7",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+     "content_width": "full",
+     "flex_direction": "column",
+     "css_classes": "mts-cta-wrap"
+    },
+    "elements": [
+     {
+      "id": "5bbcd90",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "row",
+       "css_classes": "mts-cta-card"
+      },
+      "elements": [
+       {
+        "id": "976f77f",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "row",
+         "css_classes": "mts-cta-bars"
+        },
+        "elements": [
+         {
+          "id": "caddac4",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-cta-bar"
+          },
+          "elements": []
+         },
+         {
+          "id": "88bba9b",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-cta-bar"
+          },
+          "elements": []
+         },
+         {
+          "id": "ae2b1aa",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-cta-bar"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "16d1618",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mts-cta-text"
+        },
+        "elements": [
+         {
+          "id": "acecb46",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Have a site requirement or safety issue to solve?",
+           "header_size": "div",
+           "_css_classes": "mts-cta-title"
+          },
+          "elements": []
+         },
+         {
+          "id": "2f48096",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Feel free to contact our office for further information.",
+           "header_size": "div",
+           "_css_classes": "mts-cta-sub"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "cd0bc29",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "row",
+         "css_classes": "mts-cta-actions"
+        },
+        "elements": [
+         {
+          "id": "de00f9a",
+          "elType": "widget",
+          "widgetType": "button",
+          "settings": {
+           "text": "Contact Us →",
+           "link": {
+            "url": "/contact/",
+            "is_external": "",
+            "nofollow": ""
+           },
+           "_css_classes": "mts-cta-btn"
+          },
+          "elements": []
+         },
+         {
+          "id": "bd65194",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "or call",
+           "header_size": "div",
+           "_css_classes": "mts-cta-or"
+          },
+          "elements": []
+         },
+         {
+          "id": "b6ff660",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "03 9792 2243",
+           "header_size": "div",
+           "link": {
+            "url": "tel:0397922243",
+            "is_external": "",
+            "nofollow": ""
+           },
+           "_css_classes": "mts-cta-phone"
+          },
+          "elements": []
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]

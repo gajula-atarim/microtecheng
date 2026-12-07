@@ -1,0 +1,82 @@
+/*
+ * Microtec Engineering — service pages built from Elementor's own widgets
+ * (wp-build/scripts/services.py). Same look as the design's service sections in mt-pages.css
+ * (m75245e hero, m0787aa feature list, mc602d2 call to action), keyed on the mts-* classes set on
+ * each container and widget, so text, photos, icons, buttons and links can be edited in Elementor.
+ * Selectors start at the section (.mts) to sit above the Elementor kit.
+ */
+.e-con.mts {
+	--padding-top: 0px; --padding-right: 0px; --padding-bottom: 0px; --padding-left: 0px;
+	--gap: 0px; --row-gap: 0px; --column-gap: 0px;
+	padding: 0; font-family: 'Inter', sans-serif; font-size: 16px; line-height: normal; color: #1E2433;
+	-webkit-font-smoothing: antialiased;
+}
+.mts .e-con { --padding-top: 0px; --padding-right: 0px; --padding-bottom: 0px; --padding-left: 0px; --gap: 0px; --row-gap: 0px; --column-gap: 0px; padding: 0; min-width: 0; box-sizing: border-box; }
+.mts .elementor-element.elementor-widget { margin: 0; }
+.mts .elementor-widget-container { margin: 0; padding: 0; }
+.mts .elementor-heading-title { margin: 0; padding: 0; font-family: inherit; font-size: inherit; font-weight: inherit; line-height: normal; letter-spacing: normal; text-transform: none; color: inherit; }
+.mts .elementor-widget-text-editor { font-family: inherit; font-size: inherit; font-weight: 400; line-height: normal; color: inherit; }
+.mts .elementor-widget-text-editor p { margin: 0; }
+.mts a { color: #2E3880; text-decoration: none; }
+.mts a:hover { color: #3B479C; text-decoration: underline; }
+.mts .elementor-widget-image img { display: block; max-width: none; border: 0; border-radius: 0; box-shadow: none; }
+.mts .mts-hero-img :is(.elementor-widget-container, figure, a) { position: absolute; inset: 0; margin: 0; }
+.mts .mts-hero-img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.mts .mts-note-icon :is(.elementor-widget-container, figure, a) { display: block; margin: 0; }
+/* Side-by-side rows stay on one line on phones too (Elementor lets row containers wrap there) */
+.mts :is(.e-con.mts-item) { flex-wrap: nowrap; }
+@media (prefers-reduced-motion: reduce) { .mts * { transition: none !important; animation: none !important; } }
+
+/* Shared section heading */
+.mts .mts-kicker .elementor-heading-title { font-size: 13px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #2E3880; }
+.mts .mts-h2 .elementor-heading-title { font-family: 'Barlow Semi Condensed', sans-serif; font-weight: 700; font-size: clamp(32px, 3.6vw, 46px); line-height: 1.04; color: #3B479C; }
+
+/* Hero: breadcrumb, title, intro and photo; tucked under the floating header bar */
+.e-con.mts-hero { position: relative; overflow: hidden; color: #fff; background: linear-gradient(160deg, #3B479C 0%, #2E3880 55%, #1F2766 100%); }
+.mts .e-con.mts-hero-bars { position: absolute; right: -60px; top: -80px; display: flex; flex-direction: row; gap: 18px; width: auto; opacity: .07; pointer-events: none; }
+.mts .e-con.mts-hero-bar { flex: none; width: 90px; height: 420px; border-radius: 45px; background: #fff; }
+.mts .e-con.mts-hero-inner { position: relative; width: 100%; max-width: 1280px; margin: 0 auto; padding: 188px clamp(16px, 4vw, 48px) clamp(56px, 7vw, 88px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 48px; align-items: center; }
+@media (max-width: 480px) { .mts .e-con.mts-hero-inner { padding-top: 154px; } }
+.mts .e-con.mts-hero-text { display: flex; flex-direction: column; gap: 22px; }
+.mts .mts-crumbs p { display: flex; flex-wrap: wrap; gap: 8px; font-size: 14px; color: #CDD1EC; }
+.mts .mts-crumbs a { color: #CDD1EC; }
+.mts .mts-crumbs strong { color: #fff; font-weight: 600; }
+.mts .mts-title .elementor-heading-title { font-family: 'Barlow Semi Condensed', sans-serif; font-weight: 700; font-size: clamp(40px, 5vw, 66px); line-height: .98; text-transform: uppercase; text-wrap: balance; color: #fff; }
+.mts .mts-intro p { max-width: 560px; font-size: 18px; line-height: 1.65; color: #E6EAF3; text-wrap: pretty; }
+.mts .elementor-widget.mts-hero-img { position: relative; aspect-ratio: 4 / 3; border-radius: 18px; overflow: hidden; box-shadow: rgba(15, 20, 60, .45) 0 30px 60px; border: 1px solid rgba(255, 255, 255, .2); }
+
+/* Feature list: heading column (sticky on wide screens) beside a numbered list */
+.e-con.mts-features { background: #fff; }
+.mts .e-con.mts-features-inner { width: 100%; max-width: 1280px; margin: 0 auto; padding: clamp(64px, 8vw, 104px) clamp(16px, 4vw, 48px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 56px; align-items: start; }
+.mts .e-con.mts-features-head { display: flex; flex-direction: column; gap: 18px; position: sticky; top: 32px; }
+@media (max-width: 999px) { .mts .e-con.mts-features-head { position: static; } }
+.mts .mts-lead p { font-size: 17px; line-height: 1.65; color: #4A5266; }
+.mts .e-con.mts-note { margin-top: 8px; padding: 24px; border-radius: 16px; background: #F2F4F7; display: flex; flex-direction: column; gap: 10px; }
+.mts .mts-note-icon img { width: 28px; height: 28px; }
+.mts .mts-note-text p { font-size: 16px; line-height: 1.65; color: #1F2766; font-weight: 500; }
+.mts .e-con.mts-list { display: flex; flex-direction: column; border-top: 1px solid #E1E5EC; }
+.mts .e-con.mts-item { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 18px; padding: 26px 0; border-bottom: 1px solid #E1E5EC; }
+.mts .mts-num .elementor-heading-title { width: 44px; height: 44px; border-radius: 12px; background: linear-gradient(135deg, #5562B8 0%, #3B479C 100%); color: #fff; display: flex; align-items: center; justify-content: center; font-family: 'Barlow Semi Condensed', sans-serif; font-weight: 700; font-size: 18px; }
+.mts .e-con.mts-item-text { display: flex; flex-direction: column; gap: 6px; }
+.mts .mts-item-title .elementor-heading-title { font-family: 'Barlow Semi Condensed', sans-serif; font-weight: 700; font-size: 23px; line-height: 1.15; color: #1F2766; }
+.mts .mts-item-desc p { font-size: 16px; line-height: 1.65; color: #4A5266; }
+
+/* Call to action band */
+.e-con.mts-cta { background: #fff; }
+.mts .e-con.mts-cta-wrap { width: 100%; max-width: 1280px; margin: 0 auto; padding: clamp(64px, 8vw, 104px) clamp(16px, 4vw, 48px); }
+.mts .e-con.mts-cta-card { position: relative; overflow: hidden; border-radius: 20px; background: linear-gradient(140deg, #3B479C 0%, #2E3880 55%, #1F2766 100%); color: #fff; padding: clamp(32px, 5vw, 56px); display: flex; flex-direction: row; flex-wrap: wrap; gap: 24px 40px; align-items: center; justify-content: space-between; }
+.mts .e-con.mts-cta-bars { position: absolute; right: -30px; top: -50px; display: flex; flex-direction: row; gap: 12px; width: auto; opacity: .1; pointer-events: none; }
+.mts .e-con.mts-cta-bar { flex: none; width: 60px; height: 260px; border-radius: 30px; background: #fff; }
+.mts .e-con.mts-cta-text { position: relative; display: flex; flex-direction: column; gap: 10px; max-width: 620px; width: auto; flex: 0 1 auto; }
+.mts .mts-cta-title .elementor-heading-title { font-family: 'Barlow Semi Condensed', sans-serif; font-weight: 700; font-size: clamp(28px, 3vw, 38px); line-height: 1.08; }
+.mts .mts-cta-sub .elementor-heading-title { font-size: 16px; line-height: 1.6; color: #E6EAF3; }
+.mts .e-con.mts-cta-actions { position: relative; display: flex; flex-direction: row; flex-wrap: wrap; align-items: center; gap: 12px 18px; width: auto; flex: 0 1 auto; }
+.mts .mts-cta-actions > .elementor-widget { width: auto; }
+.mts .mts-cta-btn .elementor-button {
+	display: inline-block; background: #fff; color: #3B479C; border: 0; border-radius: 999px; padding: 15px 26px; box-shadow: none;
+	font-family: 'Inter', sans-serif; font-weight: 700; font-size: 16px; line-height: normal; letter-spacing: normal; text-transform: none; text-decoration: none;
+}
+.mts .mts-cta-btn .elementor-button:hover { background: #F2F4F7; color: #3B479C; text-decoration: none; }
+.mts .mts-cta-or .elementor-heading-title { font-size: 15px; color: #CDD1EC; }
+.mts .mts-cta-phone .elementor-heading-title, .mts .mts-cta-phone .elementor-heading-title a { color: #fff; font-weight: 700; font-size: 20px; text-decoration: none; }
+.mts .mts-cta-phone .elementor-heading-title a:hover { color: #fff; text-decoration: underline; }
