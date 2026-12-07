@@ -60,11 +60,17 @@
 .elementor-editor-active .mth .mtp-hero-tab-link { display: block !important; opacity: .6; }
 .elementor-editor-active .mth .mtp-cat-spare { display: flex !important; opacity: .6; }
 
+/* The slider arrows were <button>s, which centre their glyph */
+.mth.mth.mth.mth :is(.m68dd2b, .medfea7) { display: flex; align-items: center; justify-content: center; text-align: center; }
+
 /* Inline styles from the design markup */
 
 .mth.mth.mth.mth .mth-s1 { min-width:124px;margin-right:20px }
 .mth.mth.mth.mth .mth-s2 { border-top:0;padding-top:14px }
 .mth.mth.mth.mth .mth-s3 { margin-left:26px;margin-right:0 }
+
+/* Centred blocks keep their full width */
+.mth.mth.mth.mth .m31ba54, .mth.mth.mth.mth .m4e03da, .mth.mth.mth.mth .m5b65e1, .mth.mth.mth.mth .m83ac88, .mth.mth.mth.mth .m859e4b, .mth.mth.mth.mth .mb4e3ac, .mth.mth.mth.mth .mbf1537, .mth.mth.mth.mth .mda1ac6 { width: 100%; }
 
 /* Design rules (from mt-pages.css) */
 .mth.mth.mth.mth .mtp-form .mt-form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 16px; }
@@ -94,6 +100,7 @@
 .mth.mth.mth.mth .ma60859 { display: flex; justify-content: space-between; align-items: flex-start }
 .mth.mth.mth.mth .mc4771a { width: 24px; height: 24px }
 .mth.mth.mth.mth .m3b465c { font-family: "Barlow Semi Condensed", sans-serif; font-weight: 700; font-size: 24px; line-height: 1.1 }
+.mth.mth.mth.mth .mef7ec2, .mth.mth.mth.mth .b-mef7ec2 .elementor-button { background: rgb(59, 71, 156); color: rgb(255, 255, 255); border-radius: 999px; padding: 13px 24px; font-weight: 600; font-size: 15px; text-decoration: none }
 .mth.mth.mth.mth .m31a882 { font-size: 13px; color: rgb(91, 100, 120) }
 .mth.mth.mth.mth .mbdbf5b { background: rgb(242, 244, 247) }
 .mth.mth.mth.mth .mf56df2 { margin: 0px; font-family: "Barlow Semi Condensed", sans-serif; font-weight: 700; font-size: clamp(32px, 3.6vw, 46px); line-height: 1.04; color: rgb(255, 255, 255) }
@@ -114,6 +121,8 @@
 .mth.mth.mth.mth .m4bffa3 { color: rgb(163, 171, 219) }
 .mth.mth.mth.mth .ma224f0 { margin: 0px; max-width: 520px; font-size: 18px; line-height: 1.6; color: rgb(230, 234, 243); text-wrap: pretty }
 .mth.mth.mth.mth .m435c41 { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 20px }
+.mth.mth.mth.mth .m50cc45, .mth.mth.mth.mth .b-m50cc45 .elementor-button { display: flex; align-items: center; gap: 10px; background: rgb(255, 255, 255); color: rgb(59, 71, 156); border-radius: 999px; padding: 16px 28px; font-weight: 700; font-size: 16px; text-decoration: none; box-shadow: rgba(0, 0, 0, 0.25) 0px 14px 30px }
+.mth.mth.mth.mth .m12de03, .mth.mth.mth.mth .b-m12de03 .elementor-button { border: 1.5px solid rgba(255, 255, 255, 0.7); color: rgb(255, 255, 255); border-radius: 999px; padding: 15px 26px; font-weight: 600; font-size: 16px; text-decoration: none; backdrop-filter: blur(6px); background: rgba(255, 255, 255, 0.06) }
 .mth.mth.mth.mth .mb2a61b { display: flex; justify-content: flex-end }
 .mth.mth.mth.mth .mf68f3b { position: relative; width: min(100%, 400px); padding: 14px; border-radius: 22px; background: rgba(255, 255, 255, 0.1); border: 1px solid rgba(255, 255, 255, 0.22); backdrop-filter: blur(14px); box-shadow: rgba(10, 14, 45, 0.5) 0px 30px 70px }
 .mth.mth.mth.mth .mfce029 { position: relative; aspect-ratio: 4 / 3; border-radius: 14px; overflow: hidden; background: rgb(46, 56, 128) }
@@ -143,6 +152,7 @@
 .mth.mth.mth.mth .m0afef8 { display: flex; gap: 10px }
 .mth.mth.mth.mth .medfea7 { width: 44px; height: 44px; border: 1px solid rgb(213, 218, 227); background: rgb(255, 255, 255); border-radius: 4px; cursor: pointer; font-size: 18px; color: rgb(59, 71, 156); display: flex; align-items: center; justify-content: center; box-shadow: rgba(59, 71, 156, 0.08) 0px 1px 3px }
 .mth.mth.mth.mth .mf25f4c { display: flex; gap: 5px; align-items: center }
+.mth.mth.mth.mth .m92c0ec, .mth.mth.mth.mth .b-m92c0ec .elementor-button { background: rgb(59, 71, 156); color: rgb(255, 255, 255); border-radius: 4px; padding: 13px 22px; font-weight: 600; font-size: 14px; text-decoration: none; box-shadow: rgba(59, 71, 156, 0.28) 0px 8px 18px }
 .mth.mth.mth.mth .m5b65e1 { max-width: 1280px; margin: 0px auto; padding: clamp(56px, 7vw, 96px) clamp(16px, 4vw, 48px); display: flex; flex-direction: column; gap: 32px }
 .mth.mth.mth.mth .meea15f { margin: 0px; max-width: 520px; font-family: "Barlow Semi Condensed", sans-serif; font-weight: 700; font-size: clamp(32px, 3.6vw, 46px); line-height: 1.04; color: rgb(59, 71, 156) }
 .mth.mth.mth.mth .m597aa9 { margin: 0px; font-size: 17px; color: rgb(91, 100, 120) }
@@ -175,9 +185,12 @@
 .mth.mth.mth.mth .mc66f66 { font-weight: 700; font-size: 17px; line-height: 1.35; color: rgb(59, 71, 156); flex: 1 1 0% }
 .mth.mth.mth.mth .m3e28d5 { font-size: 13px; color: rgb(91, 100, 120); font-variant-numeric: tabular-nums }
 .mth.mth.mth.mth .m5344b4 { display: flex; gap: 8px; margin-top: 10px }
+.mth.mth.mth.mth .m3e427d, .mth.mth.mth.mth .b-m3e427d .elementor-button { flex: 1 1 0%; text-align: center; background: rgb(59, 71, 156); color: rgb(255, 255, 255); border-radius: 999px; padding: 10px 12px; font-weight: 600; font-size: 14px; text-decoration: none }
+.mth.mth.mth.mth .me1e012, .mth.mth.mth.mth .b-me1e012 .elementor-button { flex: 1 1 0%; text-align: center; border: 1.5px solid rgb(59, 71, 156); color: rgb(59, 71, 156); border-radius: 999px; padding: 9px 12px; font-weight: 600; font-size: 14px; text-decoration: none }
 .mth.mth.mth.mth .m3f4d7e { background: rgb(59, 71, 156); color: rgb(255, 255, 255); border-radius: 10px; padding: 24px 28px; display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: center; justify-content: space-between }
 .mth.mth.mth.mth .maa308d { font-family: "Barlow Semi Condensed", sans-serif; font-weight: 700; font-size: 26px }
 .mth.mth.mth.mth .me6da08 { font-size: 16px; color: rgb(213, 219, 234) }
+.mth.mth.mth.mth .m8478d2, .mth.mth.mth.mth .b-m8478d2 .elementor-button { background: rgb(255, 255, 255); color: rgb(59, 71, 156); border-radius: 999px; padding: 13px 24px; font-weight: 600; font-size: 15px; text-decoration: none }
 .mth.mth.mth.mth .m7e8449 { display: flex; flex-wrap: wrap; gap: 20px 40px; justify-content: space-between; align-items: flex-end }
 .mth.mth.mth.mth .m73c643 { display: flex; flex-direction: column; gap: 10px; max-width: 560px }
 .mth.mth.mth.mth .md8c192 { margin: 0px; font-family: "Barlow Semi Condensed", sans-serif; font-weight: 700; font-size: clamp(30px, 3.6vw, 44px); line-height: 1.05; color: rgb(59, 71, 156) }
@@ -225,6 +238,7 @@
 .mth.mth.mth.mth .m284504 { font-family: "Barlow Semi Condensed", sans-serif; font-weight: 700; font-size: 26px; line-height: 1; color: rgb(59, 71, 156); margin-top: 6px }
 .mth.mth.mth.mth .m88aee1 { font-size: 14px; line-height: 1.5; color: rgb(74, 82, 102) }
 .mth.mth.mth.mth .mc67738 { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 6px }
+.mth.mth.mth.mth .mb7aefd, .mth.mth.mth.mth .b-mb7aefd .elementor-button { border: 1.5px solid rgb(59, 71, 156); color: rgb(59, 71, 156); border-radius: 999px; padding: 12px 22px; font-weight: 600; font-size: 15px; text-decoration: none }
 .mth.mth.mth.mth .m7b4f67 { background: rgb(59, 71, 156); color: rgb(255, 255, 255) }
 .mth.mth.mth.mth .m4e03da { max-width: 1280px; margin: 0px auto; padding: clamp(56px, 7vw, 96px) clamp(16px, 4vw, 48px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr)); gap: 48px; align-items: start }
 .mth.mth.mth.mth .m08e118 { display: flex; gap: 4px }
@@ -275,7 +289,10 @@
 .mth.mth.mth.mth .is-active.mtp-c-home-235, .mth.mth.mth.mth .is-active .mtp-c-home-235 { position: relative; flex: 1.8 1 0px; min-width: 0px; height: clamp(360px, 36vw, 440px); border-radius: 16px; overflow: hidden; cursor: default; transition: flex 0.5s cubic-bezier(0.4, 0, 0.2, 1) }
 .mth.mth.mth.mth .mtp-c-home-242 { display: flex; flex-wrap: wrap; gap: 6px; opacity: 0; max-height: 0px; overflow: hidden; transition: opacity 0.4s, max-height 0.5s }
 .mth.mth.mth.mth .is-active.mtp-c-home-242, .mth.mth.mth.mth .is-active .mtp-c-home-242 { display: flex; flex-wrap: wrap; gap: 6px; opacity: 1; max-height: 120px; overflow: hidden; transition: opacity 0.4s, max-height 0.5s }
+.mth.mth.mth.mth .mh2:hover, .mth.mth.mth.mth .b-mh2 .elementor-button:hover { background: rgb(46, 56, 128) !important; text-decoration: none !important; }
 .mth.mth.mth.mth .mh5:hover { text-decoration: none !important; }
+.mth.mth.mth.mth .mh7:hover, .mth.mth.mth.mth .b-mh7 .elementor-button:hover { background: rgb(242, 244, 247) !important; text-decoration: none !important; }
+.mth.mth.mth.mth .mh10:hover, .mth.mth.mth.mth .b-mh10 .elementor-button:hover { background: rgba(255, 255, 255, 0.16) !important; text-decoration: none !important; }
 .mth.mth.mth.mth .mh11:hover { box-shadow: rgba(59, 71, 156, 0.12) 0px 10px 24px !important; text-decoration: none !important; }
 .mth.mth.mth.mth .mh12:hover { border-color: rgb(59, 71, 156) !important; }
 .mth.mth.mth.mth .mh13:hover { background: rgb(225, 229, 236) !important; }

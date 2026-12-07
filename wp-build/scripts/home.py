@@ -362,7 +362,8 @@ def all_classes(els, acc=None):
     acc = set() if acc is None else acc
     for e in els:
         s = e['settings']
-        acc.update((s.get('css_classes', '') + ' ' + s.get('_css_classes', '')).split())
+        cls = (s.get('css_classes', '') + ' ' + s.get('_css_classes', '')).split()
+        acc.update(c[2:] if c.startswith('b-') else c for c in cls)  # Button design classes are b-<class>
         for k in ('title', 'editor', 'text'):
             acc.update(c for m in re.findall(r'class="([^"]+)"', s.get(k, '')) for c in m.split())
         all_classes(e['elements'], acc)
@@ -452,6 +453,9 @@ GLUE = """/*
 .elementor-editor-active .mth .mtp-hero-tab-link { display: block !important; opacity: .6; }
 .elementor-editor-active .mth .mtp-cat-spare { display: flex !important; opacity: .6; }
 
+/* The slider arrows were <button>s, which centre their glyph */
+.mth.mth.mth.mth :is(.m68dd2b, .medfea7) { display: flex; align-items: center; justify-content: center; text-align: center; }
+
 /* Inline styles from the design markup */
 """
 
@@ -460,6 +464,12 @@ def css(els, b):
     used = all_classes(els)
     out = [GLUE]
     out += [f'.mth.mth.mth.mth .{name} {{ {style.strip().rstrip(";")} }}' for style, name in b.styles.items()]
+    # A block with max-width and margin:auto fills its parent in normal flow, but in Elementor's
+    # flex-column containers auto margins stop the stretch, so it would shrink to its content.
+    wide = sorted(c for c, p in BASE.items() if c in used and 'max-width' in p and 'auto' in p.get('margin', ''))
+    if wide:
+        out.append('\n/* Centred blocks keep their full width */')
+        out.append(', '.join(f'.mth.mth.mth.mth .{c}' for c in wide) + ' { width: 100%; }')
     out.append('\n/* Design rules (from mt-pages.css) */')
     media_groups = {}
     for media, sel, body in RULES:
