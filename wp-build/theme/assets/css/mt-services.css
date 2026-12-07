@@ -120,3 +120,6 @@
 .mts .mts-sendto-icon img { width: 22px; height: 22px; }
 .mts .e-con.mts-sendto-text { display: flex; flex-direction: column; gap: 6px; flex: 1 1 auto; width: auto; min-width: 0; }
 .mts .mts-sendto-addr .elementor-heading-title { font-family: 'Barlow Semi Condensed', sans-serif; font-weight: 700; font-size: 26px; line-height: 1.15; color: #1F2766; }
+/* Phones: Elementor makes containers wrap below 768px, which shrinks a card's photo to zero width */
+.mts .e-con.mts-card { flex-wrap: nowrap; }
+.mts .elementor-widget.mts-card-img { width: 100%; }

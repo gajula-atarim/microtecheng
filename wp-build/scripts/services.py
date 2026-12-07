@@ -3,7 +3,7 @@ Button), so every title, paragraph, photo, icon, button and link can be edited i
 or Shortcode widgets. It replaces the HTML widgets each page was first built with (one per design
 section) and keeps the same look: the styles are in theme/assets/css/mt-services.css, keyed on the
 mts-* classes set here, loaded on every page by one line in Appearance > Customize > Additional CSS:
-    @import url("/wp-content/themes/microtec-child/assets/css/mt-services.css?v=1");
+    @import url("/wp-content/themes/microtec-child/assets/css/mt-services.css?v=3");
 (bump ?v= after changing the file). Icons are transparent PNGs in the media library (SVG uploads are blocked).
 
     python3 services.py design   ->  sections/design.native.json  (the elements array for set-content)
