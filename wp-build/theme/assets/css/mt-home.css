@@ -60,6 +60,9 @@
 .elementor-editor-active .mth .mtp-hero-tab-link { display: block !important; opacity: .6; }
 .elementor-editor-active .mth .mtp-cat-spare { display: flex !important; opacity: .6; }
 
+/* The services slider clips its track, so the track's width must not widen the section (it would on phones) */
+.mth.mth.mth.mth .mtp-svc { contain: inline-size; width: 100%; }
+
 /* The slider arrows were <button>s, which centre their glyph */
 .mth.mth.mth.mth :is(.m68dd2b, .medfea7) { display: flex; align-items: center; justify-content: center; text-align: center; }
 
