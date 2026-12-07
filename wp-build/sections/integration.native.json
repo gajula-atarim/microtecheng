@@ -1,0 +1,1161 @@
+[
+ {
+  "id": "b12a168",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "flex_direction": "column",
+   "css_classes": "mts mts-hero mtp-hero",
+   "_title": "01 Services Hero"
+  },
+  "elements": [
+   {
+    "id": "801c777",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+     "content_width": "full",
+     "flex_direction": "row",
+     "css_classes": "mts-hero-bars"
+    },
+    "elements": [
+     {
+      "id": "b898cd9",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mts-hero-bar"
+      },
+      "elements": []
+     },
+     {
+      "id": "2c4c91a",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mts-hero-bar"
+      },
+      "elements": []
+     },
+     {
+      "id": "fab8e03",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mts-hero-bar"
+      },
+      "elements": []
+     }
+    ]
+   },
+   {
+    "id": "e145dea",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+     "content_width": "full",
+     "flex_direction": "row",
+     "css_classes": "mts-hero-inner"
+    },
+    "elements": [
+     {
+      "id": "29924a6",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mts-hero-text"
+      },
+      "elements": [
+       {
+        "id": "f049698",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+         "editor": "<p><a href=\"/\">Home</a><span>/</span><a href=\"/#services\">Our Services</a><span>/</span><strong>System Integration</strong></p>",
+         "_css_classes": "mts-crumbs"
+        },
+        "elements": []
+       },
+       {
+        "id": "87485c2",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+         "title": "System Integration",
+         "header_size": "h1",
+         "_css_classes": "mts-title"
+        },
+        "elements": []
+       },
+       {
+        "id": "b4e2eb4",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+         "editor": "<p>Design and fitting of machine control systems. We integrate electronics and safety systems across your machine, from custom control electronics to radio remotes, load systems and crane safety systems.</p>",
+         "_css_classes": "mts-intro"
+        },
+        "elements": []
+       }
+      ]
+     },
+     {
+      "id": "04e4e23",
+      "elType": "widget",
+      "widgetType": "image",
+      "settings": {
+       "image": {
+        "id": 30,
+        "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/10/pexels-photo-31580848-scaled.jpeg",
+        "alt": "Machine control system integration"
+       },
+       "image_size": "full",
+       "_css_classes": "mts-hero-img"
+      },
+      "elements": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "7f8fbbd",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "flex_direction": "column",
+   "css_classes": "mts mts-grey",
+   "_title": "02 Integration"
+  },
+  "elements": [
+   {
+    "id": "c60134a",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+     "content_width": "full",
+     "flex_direction": "column",
+     "css_classes": "mts-tiles-inner"
+    },
+    "elements": [
+     {
+      "id": "2a096db",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "row",
+       "css_classes": "mts-tiles-head"
+      },
+      "elements": [
+       {
+        "id": "c931f81",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mts-tiles-title"
+        },
+        "elements": [
+         {
+          "id": "f6598a5",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "What we design and fit",
+           "header_size": "div",
+           "_css_classes": "mts-kicker"
+          },
+          "elements": []
+         },
+         {
+          "id": "e3c5026",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Machine control systems, designed and fitted",
+           "header_size": "h2",
+           "_css_classes": "mts-h2"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "dcaf980",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+         "editor": "<p>We can assist you to customise a system to suit your needs.</p>",
+         "_css_classes": "mts-tiles-intro"
+        },
+        "elements": []
+       }
+      ]
+     },
+     {
+      "id": "69ced47",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "row",
+       "css_classes": "mts-tiles"
+      },
+      "elements": [
+       {
+        "id": "5ee5015",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mts-tile mts-lift mts-tile-hl"
+        },
+        "elements": [
+         {
+          "id": "648377b",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "row",
+           "css_classes": "mts-tile-top"
+          },
+          "elements": [
+           {
+            "id": "2aab311",
+            "elType": "widget",
+            "widgetType": "image",
+            "settings": {
+             "image": {
+              "id": 1272,
+              "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/12/svc-chip.png",
+              "alt": ""
+             },
+             "image_size": "full",
+             "_css_classes": "mts-ico mts-ico-light"
+            },
+            "elements": []
+           },
+           {
+            "id": "68b53f7",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "01",
+             "header_size": "div",
+             "_css_classes": "mts-tile-num"
+            },
+            "elements": []
+           }
+          ]
+         },
+         {
+          "id": "5d70836",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Customised machine control electronics",
+           "header_size": "h3",
+           "_css_classes": "mts-tile-title"
+          },
+          "elements": []
+         },
+         {
+          "id": "3dd8e3f",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+           "editor": "<p>Custom electronic products and systems designed and manufactured for your machinery since 2007.</p>",
+           "_css_classes": "mts-tile-desc"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "e6dd9e2",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mts-tile mts-lift"
+        },
+        "elements": [
+         {
+          "id": "ea81b0f",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "row",
+           "css_classes": "mts-tile-top"
+          },
+          "elements": [
+           {
+            "id": "ca6005d",
+            "elType": "widget",
+            "widgetType": "image",
+            "settings": {
+             "image": {
+              "id": 1291,
+              "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/12/svc-shield2.png",
+              "alt": ""
+             },
+             "image_size": "full",
+             "_css_classes": "mts-ico"
+            },
+            "elements": []
+           },
+           {
+            "id": "d32b975",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "02",
+             "header_size": "div",
+             "_css_classes": "mts-tile-num"
+            },
+            "elements": []
+           }
+          ]
+         },
+         {
+          "id": "70b5d21",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Safety systems",
+           "header_size": "h3",
+           "_css_classes": "mts-tile-title"
+          },
+          "elements": []
+         },
+         {
+          "id": "24d7a7c",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+           "editor": "<p>Load monitoring, light control modules, warning lights, height limiting and alarm latching systems.</p>",
+           "_css_classes": "mts-tile-desc"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "eef5601",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mts-tile mts-lift"
+        },
+        "elements": [
+         {
+          "id": "e16665c",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "row",
+           "css_classes": "mts-tile-top"
+          },
+          "elements": [
+           {
+            "id": "99e2666",
+            "elType": "widget",
+            "widgetType": "image",
+            "settings": {
+             "image": {
+              "id": 1290,
+              "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/12/svc-radio2.png",
+              "alt": ""
+             },
+             "image_size": "full",
+             "_css_classes": "mts-ico"
+            },
+            "elements": []
+           },
+           {
+            "id": "f4fe7bf",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "03",
+             "header_size": "div",
+             "_css_classes": "mts-tile-num"
+            },
+            "elements": []
+           }
+          ]
+         },
+         {
+          "id": "7e0d765",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Radio remote control",
+           "header_size": "h3",
+           "_css_classes": "mts-tile-title"
+          },
+          "elements": []
+         },
+         {
+          "id": "deb6837",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+           "editor": "<p>Radio control to complement your existing safety systems and controls, or to replace them.</p>",
+           "_css_classes": "mts-tile-desc"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "ea7376c",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mts-tile mts-lift"
+        },
+        "elements": [
+         {
+          "id": "7e073a3",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "row",
+           "css_classes": "mts-tile-top"
+          },
+          "elements": [
+           {
+            "id": "76ca8f7",
+            "elType": "widget",
+            "widgetType": "image",
+            "settings": {
+             "image": {
+              "id": 1268,
+              "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/12/svc-bars.png",
+              "alt": ""
+             },
+             "image_size": "full",
+             "_css_classes": "mts-ico"
+            },
+            "elements": []
+           },
+           {
+            "id": "bc5e665",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "04",
+             "header_size": "div",
+             "_css_classes": "mts-tile-num"
+            },
+            "elements": []
+           }
+          ]
+         },
+         {
+          "id": "43278ba",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Load systems",
+           "header_size": "h3",
+           "_css_classes": "mts-tile-title"
+          },
+          "elements": []
+         },
+         {
+          "id": "e8446a2",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+           "editor": "<p>Weighing systems for front end loaders, excavators, forklifts and telescopic handlers.</p>",
+           "_css_classes": "mts-tile-desc"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "86c7b52",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mts-tile mts-lift"
+        },
+        "elements": [
+         {
+          "id": "f583feb",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "row",
+           "css_classes": "mts-tile-top"
+          },
+          "elements": [
+           {
+            "id": "17528df",
+            "elType": "widget",
+            "widgetType": "image",
+            "settings": {
+             "image": {
+              "id": 1271,
+              "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/12/svc-canbus.png",
+              "alt": ""
+             },
+             "image_size": "full",
+             "_css_classes": "mts-ico"
+            },
+            "elements": []
+           },
+           {
+            "id": "19d99f3",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "05",
+             "header_size": "div",
+             "_css_classes": "mts-tile-num"
+            },
+            "elements": []
+           }
+          ]
+         },
+         {
+          "id": "2dd1595",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "CanBus control systems",
+           "header_size": "h3",
+           "_css_classes": "mts-tile-title"
+          },
+          "elements": []
+         },
+         {
+          "id": "f760d1b",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+           "editor": "<p>CanBus technology minimises wiring, increases reliability and makes troubleshooting simpler.</p>",
+           "_css_classes": "mts-tile-desc"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "71f7b4d",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mts-tile mts-lift"
+        },
+        "elements": [
+         {
+          "id": "012ef78",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "row",
+           "css_classes": "mts-tile-top"
+          },
+          "elements": [
+           {
+            "id": "b5ba06a",
+            "elType": "widget",
+            "widgetType": "image",
+            "settings": {
+             "image": {
+              "id": 1289,
+              "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/12/svc-wrench2.png",
+              "alt": ""
+             },
+             "image_size": "full",
+             "_css_classes": "mts-ico"
+            },
+            "elements": []
+           },
+           {
+            "id": "1085764",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "06",
+             "header_size": "div",
+             "_css_classes": "mts-tile-num"
+            },
+            "elements": []
+           }
+          ]
+         },
+         {
+          "id": "0b79391",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Complete installation",
+           "header_size": "h3",
+           "_css_classes": "mts-tile-title"
+          },
+          "elements": []
+         },
+         {
+          "id": "31dae6a",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+           "editor": "<p>The full scope of work, including electronics, hydraulics, pneumatics and mechanical installation.</p>",
+           "_css_classes": "mts-tile-desc"
+          },
+          "elements": []
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "052c07a",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "flex_direction": "column",
+   "css_classes": "mts mts-features",
+   "_title": "03 How we work"
+  },
+  "elements": [
+   {
+    "id": "74b7688",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+     "content_width": "full",
+     "flex_direction": "row",
+     "css_classes": "mts-features-inner"
+    },
+    "elements": [
+     {
+      "id": "7a5d458",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mts-features-head"
+      },
+      "elements": [
+       {
+        "id": "4fa2498",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+         "title": "How we work",
+         "header_size": "div",
+         "_css_classes": "mts-kicker"
+        },
+        "elements": []
+       },
+       {
+        "id": "d4c8cf9",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+         "title": "From your requirements to a fitted, working system",
+         "header_size": "h2",
+         "_css_classes": "mts-h2"
+        },
+        "elements": []
+       },
+       {
+        "id": "7cb620e",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+         "editor": "<p>Every system is specified, fitted and calibrated by our engineers to suit your machine and your site.</p>",
+         "_css_classes": "mts-lead"
+        },
+        "elements": []
+       },
+       {
+        "id": "1976d83",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mts-note"
+        },
+        "elements": [
+         {
+          "id": "9867f91",
+          "elType": "widget",
+          "widgetType": "image",
+          "settings": {
+           "image": {
+            "id": 1257,
+            "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/12/service-shield.png",
+            "alt": ""
+           },
+           "image_size": "full",
+           "_css_classes": "mts-note-icon"
+          },
+          "elements": []
+         },
+         {
+          "id": "47125f3",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+           "editor": "<p>Robust, reliable and made to withstand harsh conditions. Our experience with electronics used in plant and equipment goes into every design.</p>",
+           "_css_classes": "mts-note-text"
+          },
+          "elements": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "1581a1d",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mts-list"
+      },
+      "elements": [
+       {
+        "id": "1d08072",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "row",
+         "css_classes": "mts-item"
+        },
+        "elements": [
+         {
+          "id": "caf06d2",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "01",
+           "header_size": "div",
+           "_css_classes": "mts-num"
+          },
+          "elements": []
+         },
+         {
+          "id": "7724243",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-item-text"
+          },
+          "elements": [
+           {
+            "id": "c86945d",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "Discuss your requirements",
+             "header_size": "h3",
+             "_css_classes": "mts-item-title"
+            },
+            "elements": []
+           },
+           {
+            "id": "8c78cf4",
+            "elType": "widget",
+            "widgetType": "text-editor",
+            "settings": {
+             "editor": "<p>Call us to arrange an appointment so we can understand your machine, your site and what the system needs to do.</p>",
+             "_css_classes": "mts-item-desc"
+            },
+            "elements": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": "0bd7dd4",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "row",
+         "css_classes": "mts-item"
+        },
+        "elements": [
+         {
+          "id": "8fe4c16",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "02",
+           "header_size": "div",
+           "_css_classes": "mts-num"
+          },
+          "elements": []
+         },
+         {
+          "id": "e0c2027",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-item-text"
+          },
+          "elements": [
+           {
+            "id": "cadabfa",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "Design",
+             "header_size": "h3",
+             "_css_classes": "mts-item-title"
+            },
+            "elements": []
+           },
+           {
+            "id": "e3556e8",
+            "elType": "widget",
+            "widgetType": "text-editor",
+            "settings": {
+             "editor": "<p>Custom electronics and control systems designed and manufactured for your machinery.</p>",
+             "_css_classes": "mts-item-desc"
+            },
+            "elements": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": "988b47c",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "row",
+         "css_classes": "mts-item"
+        },
+        "elements": [
+         {
+          "id": "61c3089",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "03",
+           "header_size": "div",
+           "_css_classes": "mts-num"
+          },
+          "elements": []
+         },
+         {
+          "id": "917a3b1",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-item-text"
+          },
+          "elements": [
+           {
+            "id": "01091b3",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "Supply and fit",
+             "header_size": "h3",
+             "_css_classes": "mts-item-title"
+            },
+            "elements": []
+           },
+           {
+            "id": "1e24f0b",
+            "elType": "widget",
+            "widgetType": "text-editor",
+            "settings": {
+             "editor": "<p>The complete supply and installation, covering electronics, hydraulics, pneumatics and mechanical installation.</p>",
+             "_css_classes": "mts-item-desc"
+            },
+            "elements": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": "101d166",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "row",
+         "css_classes": "mts-item"
+        },
+        "elements": [
+         {
+          "id": "6b30d7b",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "04",
+           "header_size": "div",
+           "_css_classes": "mts-num"
+          },
+          "elements": []
+         },
+         {
+          "id": "260de16",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-item-text"
+          },
+          "elements": [
+           {
+            "id": "9ec8067",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "Calibrate",
+             "header_size": "h3",
+             "_css_classes": "mts-item-title"
+            },
+            "elements": []
+           },
+           {
+            "id": "f13a6ba",
+            "elType": "widget",
+            "widgetType": "text-editor",
+            "settings": {
+             "editor": "<p>Systems are calibrated by our engineers to suit your machine and your site.</p>",
+             "_css_classes": "mts-item-desc"
+            },
+            "elements": []
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "07c5458",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "flex_direction": "column",
+   "css_classes": "mts mts-cta",
+   "_title": "CTA"
+  },
+  "elements": [
+   {
+    "id": "501d37a",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+     "content_width": "full",
+     "flex_direction": "column",
+     "css_classes": "mts-cta-wrap"
+    },
+    "elements": [
+     {
+      "id": "1ed3f4d",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "row",
+       "css_classes": "mts-cta-card"
+      },
+      "elements": [
+       {
+        "id": "0572f6a",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "row",
+         "css_classes": "mts-cta-bars"
+        },
+        "elements": [
+         {
+          "id": "95eb46e",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-cta-bar"
+          },
+          "elements": []
+         },
+         {
+          "id": "092396c",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-cta-bar"
+          },
+          "elements": []
+         },
+         {
+          "id": "38de2e0",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-cta-bar"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "b82a066",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mts-cta-text"
+        },
+        "elements": [
+         {
+          "id": "7c0f137",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Need a machine control system designed and fitted?",
+           "header_size": "div",
+           "_css_classes": "mts-cta-title"
+          },
+          "elements": []
+         },
+         {
+          "id": "3ced580",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Call us to arrange an appointment to discuss your requirements.",
+           "header_size": "div",
+           "_css_classes": "mts-cta-sub"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "c4f30cb",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "row",
+         "css_classes": "mts-cta-actions"
+        },
+        "elements": [
+         {
+          "id": "c919c44",
+          "elType": "widget",
+          "widgetType": "button",
+          "settings": {
+           "text": "Contact Us →",
+           "link": {
+            "url": "/contact/",
+            "is_external": "",
+            "nofollow": ""
+           },
+           "_css_classes": "mts-cta-btn"
+          },
+          "elements": []
+         },
+         {
+          "id": "0e3fdc0",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "or call",
+           "header_size": "div",
+           "_css_classes": "mts-cta-or"
+          },
+          "elements": []
+         },
+         {
+          "id": "c8d3945",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "03 9792 2243",
+           "header_size": "div",
+           "link": {
+            "url": "tel:0397922243",
+            "is_external": "",
+            "nofollow": ""
+           },
+           "_css_classes": "mts-cta-phone"
+          },
+          "elements": []
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]

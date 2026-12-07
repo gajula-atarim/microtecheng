@@ -1,0 +1,617 @@
+[
+ {
+  "id": "de73ead",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "flex_direction": "column",
+   "css_classes": "mts mts-hero mtp-hero",
+   "_title": "01 Services Hero"
+  },
+  "elements": [
+   {
+    "id": "418099b",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+     "content_width": "full",
+     "flex_direction": "row",
+     "css_classes": "mts-hero-bars"
+    },
+    "elements": [
+     {
+      "id": "993808d",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mts-hero-bar"
+      },
+      "elements": []
+     },
+     {
+      "id": "4a81cce",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mts-hero-bar"
+      },
+      "elements": []
+     },
+     {
+      "id": "ee7e3dd",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mts-hero-bar"
+      },
+      "elements": []
+     }
+    ]
+   },
+   {
+    "id": "a384d4b",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+     "content_width": "full",
+     "flex_direction": "column",
+     "css_classes": "mts-hero-inner mts-hero-stack"
+    },
+    "elements": [
+     {
+      "id": "8835ba0",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mts-hero-text"
+      },
+      "elements": [
+       {
+        "id": "6c70d9f",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+         "editor": "<p><a href=\"/\">Home</a><span>/</span><a href=\"/#services\">Our Services</a><span>/</span><a href=\"/services/load-systems/\">Load Systems</a><span>/</span><strong>Front End Loader and Excavator Weighing Systems</strong></p>",
+         "_css_classes": "mts-crumbs"
+        },
+        "elements": []
+       },
+       {
+        "id": "0a8bc0a",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+         "title": "Front End Loader and Excavator Weighing Systems",
+         "header_size": "h1",
+         "_css_classes": "mts-title"
+        },
+        "elements": []
+       },
+       {
+        "id": "9bf347b",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+         "editor": "<p>This product is the result of many years of experience in the front end loader weighing field.</p>",
+         "_css_classes": "mts-intro"
+        },
+        "elements": []
+       }
+      ]
+     },
+     {
+      "id": "d212edf",
+      "elType": "widget",
+      "widgetType": "image",
+      "settings": {
+       "image": {
+        "id": 109,
+        "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/10/loader-weighing-diagram.jpg",
+        "alt": "Wheel loader weighing system: colour graphic display, junction box, angle sensors and pressure sensors"
+       },
+       "image_size": "full",
+       "_css_classes": "mts-hero-card mts-hero-card-wide"
+      },
+      "elements": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1fed5d1",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "flex_direction": "column",
+   "css_classes": "mts mts-white",
+   "_title": "02 Loader weighing"
+  },
+  "elements": [
+   {
+    "id": "c36e1c6",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+     "content_width": "full",
+     "flex_direction": "row",
+     "css_classes": "mts-stat"
+    },
+    "elements": [
+     {
+      "id": "d8a5b49",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mts-stat-text"
+      },
+      "elements": [
+       {
+        "id": "4910d8c",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+         "title": "Why it matters",
+         "header_size": "div",
+         "_css_classes": "mts-kicker"
+        },
+        "elements": []
+       },
+       {
+        "id": "6d0787e",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+         "editor": "<p>It is essential for quarries and mines without weigh bridges or is ideal as a backup when the loading area is far from the weigh bridge.</p>",
+         "_css_classes": "mts-stat-lead"
+        },
+        "elements": []
+       },
+       {
+        "id": "325a0ef",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+         "editor": "<p>The front end loader weighing systems speed up the loading operation and achieve maximum filling capacity of the truck and avoid truck over loads and under loads as well as reducing laps to weigh bridges.</p>",
+         "_css_classes": "mts-stat-body"
+        },
+        "elements": []
+       }
+      ]
+     },
+     {
+      "id": "4f5edf8",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mts-stat-card"
+      },
+      "elements": [
+       {
+        "id": "302ef14",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "row",
+         "css_classes": "mts-bars"
+        },
+        "elements": [
+         {
+          "id": "1c1ae01",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-bar"
+          },
+          "elements": []
+         },
+         {
+          "id": "8895e3d",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-bar"
+          },
+          "elements": []
+         },
+         {
+          "id": "c529967",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-bar"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "2e8b214",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+         "title": "Weighing accuracy",
+         "header_size": "div",
+         "_css_classes": "mts-stat-label"
+        },
+        "elements": []
+       },
+       {
+        "id": "a712894",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+         "title": "1%",
+         "header_size": "div",
+         "_css_classes": "mts-stat-num"
+        },
+        "elements": []
+       },
+       {
+        "id": "fc6390a",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+         "title": "Weighing accuracy can be within 1%.",
+         "header_size": "div",
+         "_css_classes": "mts-stat-caption"
+        },
+        "elements": []
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "14c1ef6",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "flex_direction": "column",
+   "css_classes": "mts mts-grey",
+   "_title": "03 Features"
+  },
+  "elements": [
+   {
+    "id": "a776b8d",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+     "content_width": "full",
+     "flex_direction": "column",
+     "css_classes": "mts-feat-inner"
+    },
+    "elements": [
+     {
+      "id": "a93a47c",
+      "elType": "widget",
+      "widgetType": "heading",
+      "settings": {
+       "title": "Features &amp; options",
+       "header_size": "div",
+       "_css_classes": "mts-kicker"
+      },
+      "elements": []
+     },
+     {
+      "id": "6af30df",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "row",
+       "css_classes": "mts-feat-grid"
+      },
+      "elements": [
+       {
+        "id": "4ba060a",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mts-tile mts-tile-hl"
+        },
+        "elements": [
+         {
+          "id": "fb1d6f1",
+          "elType": "widget",
+          "widgetType": "image",
+          "settings": {
+           "image": {
+            "id": 1268,
+            "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/12/svc-bars.png",
+            "alt": ""
+           },
+           "image_size": "full",
+           "_css_classes": "mts-ico mts-ico-light"
+          },
+          "elements": []
+         },
+         {
+          "id": "1ce2159",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+           "editor": "<p>The system stores and manages daily totals and can track different materials on the same truck.</p>",
+           "_css_classes": "mts-feat-text"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "93488ee",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mts-tile"
+        },
+        "elements": [
+         {
+          "id": "20ad1b7",
+          "elType": "widget",
+          "widgetType": "image",
+          "settings": {
+           "image": {
+            "id": 1278,
+            "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/12/svc-pulse.png",
+            "alt": ""
+           },
+           "image_size": "full",
+           "_css_classes": "mts-ico"
+          },
+          "elements": []
+         },
+         {
+          "id": "aeba66d",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+           "editor": "<p>Dynamic and static systems are available.</p>",
+           "_css_classes": "mts-feat-text"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "ace8f79",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mts-tile"
+        },
+        "elements": [
+         {
+          "id": "90aa315",
+          "elType": "widget",
+          "widgetType": "image",
+          "settings": {
+           "image": {
+            "id": 1277,
+            "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/12/svc-printer.png",
+            "alt": ""
+           },
+           "image_size": "full",
+           "_css_classes": "mts-ico"
+          },
+          "elements": []
+         },
+         {
+          "id": "372427e",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+           "editor": "<p>Options such as printers and data management software are also available.</p>",
+           "_css_classes": "mts-feat-text"
+          },
+          "elements": []
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "45117a0",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "flex_direction": "column",
+   "css_classes": "mts mts-cta",
+   "_title": "CTA"
+  },
+  "elements": [
+   {
+    "id": "cbd8bbf",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+     "content_width": "full",
+     "flex_direction": "column",
+     "css_classes": "mts-cta-wrap"
+    },
+    "elements": [
+     {
+      "id": "c403721",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "row",
+       "css_classes": "mts-cta-card"
+      },
+      "elements": [
+       {
+        "id": "fefe794",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "row",
+         "css_classes": "mts-cta-bars"
+        },
+        "elements": [
+         {
+          "id": "7445ff0",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-cta-bar"
+          },
+          "elements": []
+         },
+         {
+          "id": "6de58b8",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-cta-bar"
+          },
+          "elements": []
+         },
+         {
+          "id": "24e641c",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-cta-bar"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "5f9e0c2",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mts-cta-text"
+        },
+        "elements": [
+         {
+          "id": "6cb3e07",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Talk to us about loader weighing",
+           "header_size": "div",
+           "_css_classes": "mts-cta-title"
+          },
+          "elements": []
+         },
+         {
+          "id": "55a0373",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Feel free to contact our office for further information.",
+           "header_size": "div",
+           "_css_classes": "mts-cta-sub"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "e930624",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "row",
+         "css_classes": "mts-cta-actions"
+        },
+        "elements": [
+         {
+          "id": "8f0d8e3",
+          "elType": "widget",
+          "widgetType": "button",
+          "settings": {
+           "text": "Contact Us →",
+           "link": {
+            "url": "/contact/",
+            "is_external": "",
+            "nofollow": ""
+           },
+           "_css_classes": "mts-cta-btn"
+          },
+          "elements": []
+         },
+         {
+          "id": "6548e25",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "or call",
+           "header_size": "div",
+           "_css_classes": "mts-cta-or"
+          },
+          "elements": []
+         },
+         {
+          "id": "b8fe8af",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "03 9792 2243",
+           "header_size": "div",
+           "link": {
+            "url": "tel:0397922243",
+            "is_external": "",
+            "nofollow": ""
+           },
+           "_css_classes": "mts-cta-phone"
+          },
+          "elements": []
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]

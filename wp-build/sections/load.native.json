@@ -1,0 +1,752 @@
+[
+ {
+  "id": "dbe0f7a",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "flex_direction": "column",
+   "css_classes": "mts mts-hero mtp-hero",
+   "_title": "01 Services Hero"
+  },
+  "elements": [
+   {
+    "id": "d08f1bd",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+     "content_width": "full",
+     "flex_direction": "row",
+     "css_classes": "mts-hero-bars"
+    },
+    "elements": [
+     {
+      "id": "d76bb19",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mts-hero-bar"
+      },
+      "elements": []
+     },
+     {
+      "id": "3b673a5",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mts-hero-bar"
+      },
+      "elements": []
+     },
+     {
+      "id": "1b52935",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mts-hero-bar"
+      },
+      "elements": []
+     }
+    ]
+   },
+   {
+    "id": "aabcf79",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+     "content_width": "full",
+     "flex_direction": "row",
+     "css_classes": "mts-hero-inner"
+    },
+    "elements": [
+     {
+      "id": "17d36f6",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mts-hero-text"
+      },
+      "elements": [
+       {
+        "id": "9d3fe0a",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+         "editor": "<p><a href=\"/\">Home</a><span>/</span><a href=\"/#services\">Our Services</a><span>/</span><strong>Load Systems</strong></p>",
+         "_css_classes": "mts-crumbs"
+        },
+        "elements": []
+       },
+       {
+        "id": "12c73bc",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+         "title": "Load Systems",
+         "header_size": "h1",
+         "_css_classes": "mts-title"
+        },
+        "elements": []
+       },
+       {
+        "id": "dab14c4",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+         "editor": "<p></p>",
+         "_css_classes": "mts-intro"
+        },
+        "elements": []
+       }
+      ]
+     },
+     {
+      "id": "1c4af2f",
+      "elType": "widget",
+      "widgetType": "image",
+      "settings": {
+       "image": {
+        "id": 33,
+        "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/10/pexels-photo-4705088.jpeg",
+        "alt": "Load Systems photo"
+       },
+       "image_size": "full",
+       "_css_classes": "mts-hero-img"
+      },
+      "elements": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ee6aee6",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "flex_direction": "column",
+   "css_classes": "mts mts-white",
+   "_title": "02 Load systems"
+  },
+  "elements": [
+   {
+    "id": "c4b30e9",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+     "content_width": "full",
+     "flex_direction": "column",
+     "css_classes": "mts-lc-inner"
+    },
+    "elements": [
+     {
+      "id": "e7b3153",
+      "elType": "widget",
+      "widgetType": "heading",
+      "settings": {
+       "title": "Load Systems",
+       "header_size": "div",
+       "_css_classes": "mts-kicker"
+      },
+      "elements": []
+     },
+     {
+      "id": "6ebcc55",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "row",
+       "css_classes": "mts-lc-grid"
+      },
+      "elements": [
+       {
+        "id": "d1d3490",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mts-lc",
+         "html_tag": "a",
+         "link": {
+          "url": "/services/load-systems/loader-excavator-weighing/",
+          "is_external": "",
+          "nofollow": ""
+         }
+        },
+        "elements": [
+         {
+          "id": "01bf693",
+          "elType": "widget",
+          "widgetType": "image",
+          "settings": {
+           "image": {
+            "id": 104,
+            "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/10/pexels-photo-28442180.jpeg",
+            "alt": "Front End Loader and Excavator Weighing Systems photo"
+           },
+           "image_size": "large",
+           "_css_classes": "mts-lc-img"
+          },
+          "elements": []
+         },
+         {
+          "id": "af78489",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-lc-body"
+          },
+          "elements": [
+           {
+            "id": "f7c034d",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "01",
+             "header_size": "div",
+             "_css_classes": "mts-tile-num"
+            },
+            "elements": []
+           },
+           {
+            "id": "5371dac",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "Front End Loader and Excavator Weighing Systems",
+             "header_size": "h3",
+             "_css_classes": "mts-lc-title"
+            },
+            "elements": []
+           },
+           {
+            "id": "3bd8670",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+             "content_width": "full",
+             "flex_direction": "row",
+             "css_classes": "mts-lc-foot"
+            },
+            "elements": [
+             {
+              "id": "7b4f115",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+               "title": "View more",
+               "header_size": "div",
+               "_css_classes": "mts-lc-more"
+              },
+              "elements": []
+             },
+             {
+              "id": "97c535c",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+               "title": "→",
+               "header_size": "div",
+               "_css_classes": "mts-lc-arrow"
+              },
+              "elements": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": "5b5fcef",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mts-lc",
+         "html_tag": "a",
+         "link": {
+          "url": "/services/load-systems/forklift-weighing/",
+          "is_external": "",
+          "nofollow": ""
+         }
+        },
+        "elements": [
+         {
+          "id": "05eb029",
+          "elType": "widget",
+          "widgetType": "image",
+          "settings": {
+           "image": {
+            "id": 107,
+            "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/10/forklift-weighing-diagram.jpg",
+            "alt": "Forklift Weighing Systems photo"
+           },
+           "image_size": "large",
+           "_css_classes": "mts-lc-img mts-lc-img-white"
+          },
+          "elements": []
+         },
+         {
+          "id": "ee757fe",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-lc-body"
+          },
+          "elements": [
+           {
+            "id": "b704994",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "02",
+             "header_size": "div",
+             "_css_classes": "mts-tile-num"
+            },
+            "elements": []
+           },
+           {
+            "id": "7a24250",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "Forklift Weighing Systems",
+             "header_size": "h3",
+             "_css_classes": "mts-lc-title"
+            },
+            "elements": []
+           },
+           {
+            "id": "ad768bf",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+             "content_width": "full",
+             "flex_direction": "row",
+             "css_classes": "mts-lc-foot"
+            },
+            "elements": [
+             {
+              "id": "794c2db",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+               "title": "View more",
+               "header_size": "div",
+               "_css_classes": "mts-lc-more"
+              },
+              "elements": []
+             },
+             {
+              "id": "dfddfa3",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+               "title": "→",
+               "header_size": "div",
+               "_css_classes": "mts-lc-arrow"
+              },
+              "elements": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": "8f2597a",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mts-lc",
+         "html_tag": "a",
+         "link": {
+          "url": "/services/load-systems/telescopic-handler/",
+          "is_external": "",
+          "nofollow": ""
+         }
+        },
+        "elements": [
+         {
+          "id": "109108d",
+          "elType": "widget",
+          "widgetType": "image",
+          "settings": {
+           "image": {
+            "id": 108,
+            "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/10/telehandler-diagram.jpg",
+            "alt": "Telescopic Handler photo"
+           },
+           "image_size": "large",
+           "_css_classes": "mts-lc-img mts-lc-img-white"
+          },
+          "elements": []
+         },
+         {
+          "id": "9256630",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-lc-body"
+          },
+          "elements": [
+           {
+            "id": "1d2fd72",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "03",
+             "header_size": "div",
+             "_css_classes": "mts-tile-num"
+            },
+            "elements": []
+           },
+           {
+            "id": "05e5467",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "Telescopic Handler",
+             "header_size": "h3",
+             "_css_classes": "mts-lc-title"
+            },
+            "elements": []
+           },
+           {
+            "id": "b2b4631",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+             "content_width": "full",
+             "flex_direction": "row",
+             "css_classes": "mts-lc-foot"
+            },
+            "elements": [
+             {
+              "id": "a0a6d2d",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+               "title": "View more",
+               "header_size": "div",
+               "_css_classes": "mts-lc-more"
+              },
+              "elements": []
+             },
+             {
+              "id": "622e457",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+               "title": "→",
+               "header_size": "div",
+               "_css_classes": "mts-lc-arrow"
+              },
+              "elements": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": "5e0c61f",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mts-lc",
+         "html_tag": "a",
+         "link": {
+          "url": "/services/load-systems/crane-safety-systems/",
+          "is_external": "",
+          "nofollow": ""
+         }
+        },
+        "elements": [
+         {
+          "id": "fa3b7e8",
+          "elType": "widget",
+          "widgetType": "image",
+          "settings": {
+           "image": {
+            "id": 102,
+            "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/10/pexels-photo-33488902.jpeg",
+            "alt": "Crane Safety Systems photo"
+           },
+           "image_size": "large",
+           "_css_classes": "mts-lc-img"
+          },
+          "elements": []
+         },
+         {
+          "id": "a11b6cc",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-lc-body"
+          },
+          "elements": [
+           {
+            "id": "3fa0312",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "04",
+             "header_size": "div",
+             "_css_classes": "mts-tile-num"
+            },
+            "elements": []
+           },
+           {
+            "id": "0a2227b",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "Crane Safety Systems",
+             "header_size": "h3",
+             "_css_classes": "mts-lc-title"
+            },
+            "elements": []
+           },
+           {
+            "id": "ef38dcd",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+             "content_width": "full",
+             "flex_direction": "row",
+             "css_classes": "mts-lc-foot"
+            },
+            "elements": [
+             {
+              "id": "c5f13fb",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+               "title": "View more",
+               "header_size": "div",
+               "_css_classes": "mts-lc-more"
+              },
+              "elements": []
+             },
+             {
+              "id": "182c7d2",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+               "title": "→",
+               "header_size": "div",
+               "_css_classes": "mts-lc-arrow"
+              },
+              "elements": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dec9db8",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "flex_direction": "column",
+   "css_classes": "mts mts-cta",
+   "_title": "CTA"
+  },
+  "elements": [
+   {
+    "id": "8d9b890",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+     "content_width": "full",
+     "flex_direction": "column",
+     "css_classes": "mts-cta-wrap"
+    },
+    "elements": [
+     {
+      "id": "97e43b1",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "row",
+       "css_classes": "mts-cta-card"
+      },
+      "elements": [
+       {
+        "id": "9740264",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "row",
+         "css_classes": "mts-cta-bars"
+        },
+        "elements": [
+         {
+          "id": "603c3e5",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-cta-bar"
+          },
+          "elements": []
+         },
+         {
+          "id": "56753fe",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-cta-bar"
+          },
+          "elements": []
+         },
+         {
+          "id": "b1b095f",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-cta-bar"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "6febabe",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mts-cta-text"
+        },
+        "elements": [
+         {
+          "id": "86705f1",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Need a load system for your machine?",
+           "header_size": "div",
+           "_css_classes": "mts-cta-title"
+          },
+          "elements": []
+         },
+         {
+          "id": "977b41d",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Feel free to contact our office for further information.",
+           "header_size": "div",
+           "_css_classes": "mts-cta-sub"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "c9c68db",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "row",
+         "css_classes": "mts-cta-actions"
+        },
+        "elements": [
+         {
+          "id": "d17dd94",
+          "elType": "widget",
+          "widgetType": "button",
+          "settings": {
+           "text": "Contact Us →",
+           "link": {
+            "url": "/contact/",
+            "is_external": "",
+            "nofollow": ""
+           },
+           "_css_classes": "mts-cta-btn"
+          },
+          "elements": []
+         },
+         {
+          "id": "0ad6c47",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "or call",
+           "header_size": "div",
+           "_css_classes": "mts-cta-or"
+          },
+          "elements": []
+         },
+         {
+          "id": "45fada4",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "03 9792 2243",
+           "header_size": "div",
+           "link": {
+            "url": "tel:0397922243",
+            "is_external": "",
+            "nofollow": ""
+           },
+           "_css_classes": "mts-cta-phone"
+          },
+          "elements": []
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,121 @@
+/*
+ * Microtec Engineering: styles for the Load Systems, loader, forklift, telehandler, crane, EWP, system
+ * integration and radio pages built from Elementor's own widgets (wp-build/scripts/services.py).
+ * Extends mt-services.css (same mts-* naming, same design values as mt-pages.css). Loaded by a second
+ * @import line in Appearance > Customize > Additional CSS.
+ */
+.e-con.mts-white { background: #fff; }
+.e-con.mts-grey { background: #F2F4F7; }
+/* These containers keep one line on phones too (Elementor makes containers wrap below 768px) */
+.mts :is(.e-con.mts-hero-stack, .e-con.mts-lc, .e-con.mts-lc-body, .e-con.mts-lc-foot, .e-con.mts-tile, .e-con.mts-tile-top, .e-con.mts-stat-card, .e-con.mts-chip-card, .e-con.mts-dark-media, .e-con.mts-badge, .e-con.mts-ewp-item, .e-con.mts-ewp-text, .e-con.mts-bars) { flex-wrap: nowrap; }
+.mts :is(.mts-lc-foot, .mts-tile-top, .mts-chips, .mts-badge, .mts-ewp-item, .mts-tiles-head) > .elementor-widget { width: auto; }
+.mts .elementor-widget:is(.mts-lc-img, .mts-dark-img) { width: 100%; }
+.mts :is(.mts-lc-img, .mts-dark-img) :is(.elementor-widget-container, figure, a) { position: absolute; inset: 0; margin: 0; }
+.mts :is(.mts-lc-img, .mts-dark-img) img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.mts :is(.mts-ico, .mts-badge-ico, .mts-ewp-ico) :is(.elementor-widget-container, figure, a) { display: flex; margin: 0; }
+
+/* Hero variants: the diagram on a white card, and the card under the text */
+.mts .e-con.mts-hero-inner.mts-hero-stack { display: flex; flex-direction: column; gap: 40px; }
+.mts .mts-hero-stack > .e-con.mts-hero-text { max-width: 860px; }
+.mts .elementor-widget.mts-hero-card { width: 100%; background: #fff; border-radius: 20px; padding: clamp(16px, 2.5vw, 32px); box-shadow: rgba(10, 14, 45, .45) 0 30px 60px; }
+.mts .mts-hero-card img { display: block; width: 100%; height: auto; }
+.mts .mts-hero-card-wide img { max-width: 1100px; margin: 0 auto; }
+
+/* Decorative bars in the top right of a blue card */
+.mts .e-con.mts-bars { position: absolute; right: -24px; top: -40px; display: flex; flex-direction: row; gap: 10px; width: auto; opacity: .1; pointer-events: none; }
+.mts .e-con.mts-bar { flex: none; width: 50px; height: 220px; border-radius: 25px; background: #fff; }
+
+/* Icon tile: blue gradient with a white icon, or white with the blue icon (mts-ico-light) */
+.mts .elementor-widget.mts-ico { flex: none; width: 50px; height: 50px; border-radius: 13px; background: linear-gradient(135deg, #5562B8 0%, #3B479C 100%); display: flex; align-items: center; justify-content: center; }
+.mts .elementor-widget.mts-ico.mts-ico-light { background: #fff; }
+.mts .mts-ico img { width: 24px; height: 24px; filter: brightness(0) invert(1); }
+.mts .mts-ico-light img { filter: none; }
+
+/* Cards linking to the sub pages (Load Systems) */
+.mts .e-con.mts-lc-inner { width: 100%; max-width: 1280px; margin: 0 auto; padding: clamp(64px, 8vw, 104px) clamp(16px, 4vw, 48px) 0; display: flex; flex-direction: column; gap: 36px; }
+.mts .e-con.mts-lc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 18px; }
+.mts .e-con.mts-lc { display: flex; flex-direction: column; border-radius: 16px; overflow: hidden; background: #fff; border: 1px solid #E1E5EC; color: #1F2766; text-decoration: none; transition: transform .3s, box-shadow .3s; }
+.mts a.e-con.mts-lc:hover { color: #1F2766; text-decoration: none; transform: translateY(-4px); box-shadow: rgba(59, 71, 156, .14) 0 18px 36px; }
+.mts .elementor-widget.mts-lc-img { position: relative; aspect-ratio: 4 / 3; background: #EBEDF1; }
+.mts .elementor-widget.mts-lc-img.mts-lc-img-white { background: #fff; }
+.mts .e-con.mts-lc-body { display: flex; flex-direction: column; gap: 14px; flex: 1 1 0%; padding: 22px; }
+.mts .mts-tile-num .elementor-heading-title { font-family: 'Barlow Semi Condensed', sans-serif; font-weight: 700; font-size: 18px; color: #A3ABDB; }
+.mts :is(.mts-lc-title, .mts-tile-title) .elementor-heading-title { font-family: 'Barlow Semi Condensed', sans-serif; font-weight: 700; font-size: 24px; line-height: 1.12; }
+.mts .e-con.mts-lc-foot { margin-top: auto; display: flex; flex-direction: row; justify-content: space-between; align-items: center; border-top: 1px solid #E1E5EC; padding-top: 14px; font-size: 14px; font-weight: 700; color: #3B479C; }
+.mts .mts-lc-arrow .elementor-heading-title { width: 32px; height: 32px; border-radius: 50%; background: #F2F4F7; display: flex; align-items: center; justify-content: center; }
+
+/* Text beside a blue card with one big figure (Loader weighing: 1%) */
+.mts .e-con.mts-stat { width: 100%; max-width: 1280px; margin: 0 auto; padding: clamp(64px, 8vw, 104px) clamp(16px, 4vw, 48px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: clamp(40px, 5vw, 72px); align-items: center; }
+.mts .e-con.mts-stat-text { display: flex; flex-direction: column; gap: 20px; }
+.mts :is(.mts-stat-lead, .mts-chip-lead) p { font-family: 'Barlow Semi Condensed', sans-serif; font-weight: 700; font-size: clamp(26px, 2.8vw, 36px); line-height: 1.15; color: #1F2766; text-wrap: pretty; }
+.mts .mts-chip-lead p { font-size: clamp(28px, 3vw, 40px); line-height: 1.12; }
+.mts .mts-stat-body p { font-size: 17px; line-height: 1.65; color: #4A5266; text-wrap: pretty; }
+.mts .e-con:is(.mts-stat-card, .mts-chip-card, .mts-quote-card) { position: relative; overflow: hidden; border-radius: 20px; background: linear-gradient(150deg, #3B479C 0%, #2E3880 55%, #1F2766 100%); color: #fff; box-shadow: rgba(59, 71, 156, .25) 0 24px 50px; }
+.mts .e-con.mts-stat-card { padding: clamp(32px, 4vw, 48px); display: flex; flex-direction: column; gap: 12px; }
+.mts :is(.mts-stat-card, .mts-chip-card, .mts-quote-card) > .elementor-widget { position: relative; }
+.mts .mts-stat-label .elementor-heading-title { font-size: 13px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #A3ABDB; }
+.mts .mts-stat-num .elementor-heading-title { font-family: 'Barlow Semi Condensed', sans-serif; font-weight: 700; font-size: clamp(84px, 10vw, 140px); line-height: .9; }
+.mts .mts-stat-caption .elementor-heading-title { font-size: 18px; line-height: 1.5; color: #E6EAF3; }
+
+/* Tiles (feature tiles with an icon; numbered tiles with icon, title and text). The first one is blue */
+.mts .e-con.mts-feat-inner { width: 100%; max-width: 1280px; margin: 0 auto; padding: clamp(64px, 8vw, 104px) clamp(16px, 4vw, 48px); display: flex; flex-direction: column; gap: 32px; }
+.mts .e-con.mts-feat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 16px; }
+.mts .e-con.mts-tile { display: flex; flex-direction: column; gap: 16px; padding: 26px; border-radius: 16px; background: #fff; border: 1px solid #E1E5EC; color: #1F2766; }
+.mts .e-con.mts-tile.mts-tile-hl { background: #3B479C; border-color: #3B479C; color: #fff; }
+.mts .e-con.mts-lift { transition: transform .3s, box-shadow .3s; }
+.mts .e-con.mts-lift:hover { transform: translateY(-4px); box-shadow: rgba(59, 71, 156, .14) 0 18px 36px; }
+.mts .mts-feat-text p { font-size: 17px; line-height: 1.55; font-weight: 600; }
+.mts .e-con.mts-tiles-inner { width: 100%; max-width: 1280px; margin: 0 auto; padding: clamp(64px, 8vw, 104px) clamp(16px, 4vw, 48px); display: flex; flex-direction: column; gap: 36px; }
+.mts .e-con.mts-tiles-head { display: flex; flex-direction: row; flex-wrap: wrap; gap: 16px 40px; justify-content: space-between; align-items: flex-end; }
+.mts .e-con.mts-tiles-title { display: flex; flex-direction: column; gap: 10px; max-width: 640px; width: auto; }
+.mts .mts-tiles-intro { max-width: 440px; }
+.mts .mts-tiles-intro p { font-size: 16px; line-height: 1.65; color: #4A5266; text-wrap: pretty; }
+.mts .e-con.mts-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 16px; }
+.mts .e-con.mts-tile-top { display: flex; flex-direction: row; justify-content: space-between; align-items: flex-start; }
+.mts .mts-tile-desc p { font-size: 15px; line-height: 1.6; color: #4A5266; }
+.mts .mts-tile-hl .mts-tile-desc p { color: #E6EAF3; }
+
+/* Statement beside a blue card with option chips (forklift, telehandler) */
+.mts .e-con.mts-chip-split { width: 100%; max-width: 1280px; margin: 0 auto; padding: clamp(64px, 8vw, 104px) clamp(16px, 4vw, 48px) 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: clamp(32px, 4vw, 56px); align-items: stretch; }
+.mts .e-con.mts-chip-text { display: flex; flex-direction: column; justify-content: center; gap: 20px; }
+.mts .e-con.mts-chip-card { padding: clamp(32px, 4vw, 48px); display: flex; flex-direction: column; justify-content: space-between; gap: 28px; }
+.mts .e-con.mts-chips { position: relative; display: flex; flex-direction: row; flex-wrap: wrap; gap: 10px; }
+.mts .mts-chip .elementor-heading-title { display: block; background: rgba(255, 255, 255, .14); border: 1px solid rgba(255, 255, 255, .3); border-radius: 999px; padding: 8px 16px; font-weight: 700; font-size: 14px; color: #fff; }
+.mts .mts-chip.mts-chip-on .elementor-heading-title { background: #fff; color: #3B479C; border: 0; }
+.mts .mts-chip.mts-chip-on.mts-chip-bd .elementor-heading-title { border: 1px solid #fff; }
+.mts .mts-chip-caption .elementor-heading-title { font-family: 'Barlow Semi Condensed', sans-serif; font-weight: 700; font-size: clamp(24px, 2.6vw, 32px); line-height: 1.15; }
+
+/* Blue quote band (crane, radio) */
+.mts .e-con.mts-quote { width: 100%; max-width: 1280px; margin: 0 auto; padding: clamp(64px, 8vw, 104px) clamp(16px, 4vw, 48px) 0; }
+.mts .e-con.mts-quote-card { padding: clamp(32px, 5vw, 56px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)); gap: 32px 56px; align-items: center; }
+.mts .mts-quote-title .elementor-heading-title { font-family: 'Barlow Semi Condensed', sans-serif; font-weight: 700; font-size: clamp(28px, 3vw, 40px); line-height: 1.1; }
+.mts .mts-quote-text p { font-size: 17px; line-height: 1.65; color: #E6EAF3; }
+
+/* Dark section: photo with a badge beside a list that highlights one item at a time (mt-pages.js adds is-active) */
+.e-con.mts-dark { position: relative; overflow: hidden; background: #1F2766; color: #fff; }
+.mts .e-con.mts-dark-grid { position: absolute; inset: 0; pointer-events: none; opacity: .12; background-image: linear-gradient(rgba(163, 171, 219, .5) 1px, transparent 1px), linear-gradient(90deg, rgba(163, 171, 219, .5) 1px, transparent 1px); background-size: 56px 56px; -webkit-mask-image: radial-gradient(60% 70% at 85% 30%, #000 0%, transparent 70%); mask-image: radial-gradient(60% 70% at 85% 30%, #000 0%, transparent 70%); }
+.mts .e-con.mts-dark-inner { position: relative; width: 100%; max-width: 1280px; margin: 0 auto; padding: clamp(64px, 8vw, 104px) clamp(16px, 4vw, 48px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: clamp(40px, 5vw, 72px); align-items: center; }
+.mts .e-con.mts-dark-media { position: relative; display: flex; flex-direction: column; padding: 0 24px 24px 0; }
+.mts .e-con.mts-dark-accent { position: absolute; right: 0; bottom: 0; width: 70%; height: 70%; border-radius: 18px; background: linear-gradient(135deg, #5562B8 0%, #3B479C 100%); }
+.mts .elementor-widget.mts-dark-img { position: relative; aspect-ratio: 4 / 5; border-radius: 18px; overflow: hidden; box-shadow: rgba(5, 8, 30, .45) 0 30px 60px; }
+.mts .e-con.mts-badge { position: absolute; left: -12px; top: 28px; display: flex; flex-direction: row; align-items: center; gap: 12px; width: auto; background: #fff; color: #1F2766; border-radius: 14px; padding: 14px 18px; box-shadow: rgba(5, 8, 30, .35) 0 18px 36px; }
+.mts .elementor-widget.mts-badge-ico { flex: none; width: 38px; height: 38px; border-radius: 10px; background: #3B479C; display: flex; align-items: center; justify-content: center; }
+.mts .mts-badge-ico img { width: 20px; height: 20px; filter: brightness(0) invert(1); }
+.mts .mts-badge-text .elementor-heading-title { font-family: 'Barlow Semi Condensed', sans-serif; font-weight: 700; font-size: 22px; line-height: 1; }
+.mts .e-con.mts-dark-text { display: flex; flex-direction: column; gap: 28px; }
+.mts .mts-kicker-light .elementor-heading-title { color: #A3ABDB; }
+.mts .mts-h2-light .elementor-heading-title { color: #fff; }
+.mts .e-con.mts-ewp { display: flex; flex-direction: column; gap: 10px; }
+.mts .e-con.mts-ewp-item { position: relative; overflow: hidden; display: flex; flex-direction: row; align-items: center; gap: 18px; padding: 18px 20px; border-radius: 14px; background: rgba(255, 255, 255, .06); border: 1px solid rgba(255, 255, 255, .14); color: #fff; transform: translateX(0); box-shadow: none; transition: background .4s, color .4s, transform .4s, box-shadow .4s, border-color .4s; cursor: default; }
+.mts .e-con.mts-ewp-item.is-active { background: #fff; border-color: #fff; color: #1F2766; transform: translateX(8px); box-shadow: rgba(5, 8, 30, .35) 0 18px 36px; }
+.mts .e-con.mts-ewp-bar { position: absolute; left: 0; bottom: 0; height: 3px; width: 0; background: #3B479C; transition: none; }
+.mts .is-active > .e-con.mts-ewp-bar { width: 100%; transition: width 3s linear; }
+.mts .elementor-widget.mts-ewp-ico { flex: none; width: 48px; height: 48px; border-radius: 12px; background: rgba(255, 255, 255, .1); display: flex; align-items: center; justify-content: center; transition: background .4s; }
+.mts .is-active > .elementor-widget.mts-ewp-ico { background: linear-gradient(135deg, #5562B8 0%, #3B479C 100%); }
+.mts .mts-ewp-ico img { width: 22px; height: 22px; filter: brightness(0) invert(1); }
+.mts .e-con.mts-ewp-text { display: flex; flex-direction: column; gap: 4px; width: auto; flex: 0 1 auto; min-width: 0; }
+.mts .mts-ewp-title .elementor-heading-title { font-family: 'Barlow Semi Condensed', sans-serif; font-weight: 700; font-size: 22px; line-height: 1.15; }
+.mts .mts-ewp-desc .elementor-heading-title { font-size: 14px; line-height: 1.5; color: #CDD1EC; }
+.mts .elementor-widget.mts-ewp-num { margin-left: auto; }
+.mts .mts-ewp-num .elementor-heading-title { font-family: 'Barlow Semi Condensed', sans-serif; font-weight: 700; font-size: 16px; color: rgba(255, 255, 255, .35); }
+.mts .is-active .mts-ewp-num .elementor-heading-title { color: #3B479C; }

@@ -1,0 +1,1524 @@
+[
+ {
+  "id": "a0b5173",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "flex_direction": "column",
+   "css_classes": "mts mts-hero mtp-hero",
+   "_title": "01 Services Hero"
+  },
+  "elements": [
+   {
+    "id": "5c2605f",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+     "content_width": "full",
+     "flex_direction": "row",
+     "css_classes": "mts-hero-bars"
+    },
+    "elements": [
+     {
+      "id": "bb5798c",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mts-hero-bar"
+      },
+      "elements": []
+     },
+     {
+      "id": "8c719d8",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mts-hero-bar"
+      },
+      "elements": []
+     },
+     {
+      "id": "ef1627e",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mts-hero-bar"
+      },
+      "elements": []
+     }
+    ]
+   },
+   {
+    "id": "ec9c926",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+     "content_width": "full",
+     "flex_direction": "row",
+     "css_classes": "mts-hero-inner"
+    },
+    "elements": [
+     {
+      "id": "72cbe3e",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mts-hero-text"
+      },
+      "elements": [
+       {
+        "id": "02d6eb5",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+         "editor": "<p><a href=\"/\">Home</a><span>/</span><a href=\"/#services\">Our Services</a><span>/</span><strong>Radio Control Systems</strong></p>",
+         "_css_classes": "mts-crumbs"
+        },
+        "elements": []
+       },
+       {
+        "id": "c475fb2",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+         "title": "Radio Control Systems",
+         "header_size": "h1",
+         "_css_classes": "mts-title"
+        },
+        "elements": []
+       },
+       {
+        "id": "af2dca6",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+         "editor": "<p>We supply and fit radio control systems to all types of machinery. From simple on/off functions to full proportional and digital control of machines, radio remote systems can save time and money by increasing your efficiency.</p>",
+         "_css_classes": "mts-intro"
+        },
+        "elements": []
+       }
+      ]
+     },
+     {
+      "id": "5c6015b",
+      "elType": "widget",
+      "widgetType": "image",
+      "settings": {
+       "image": {
+        "id": 417,
+        "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/10/radio-remote-systems.jpg",
+        "alt": "Radio remote control systems and the industries they are used in"
+       },
+       "image_size": "full",
+       "_css_classes": "mts-hero-img"
+      },
+      "elements": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "3848e5a",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "flex_direction": "column",
+   "css_classes": "mts mts-grey",
+   "_title": "02 Radio control"
+  },
+  "elements": [
+   {
+    "id": "55a35cc",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+     "content_width": "full",
+     "flex_direction": "column",
+     "css_classes": "mts-tiles-inner"
+    },
+    "elements": [
+     {
+      "id": "8f42bff",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "row",
+       "css_classes": "mts-tiles-head"
+      },
+      "elements": [
+       {
+        "id": "13c5358",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mts-tiles-title"
+        },
+        "elements": [
+         {
+          "id": "332355b",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "What we supply and fit",
+           "header_size": "div",
+           "_css_classes": "mts-kicker"
+          },
+          "elements": []
+         },
+         {
+          "id": "5675898",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Radio control for all types of machinery",
+           "header_size": "h2",
+           "_css_classes": "mts-h2"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "1a9e144",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+         "editor": "<p>Every system is customised to suit your machine and your needs.</p>",
+         "_css_classes": "mts-tiles-intro"
+        },
+        "elements": []
+       }
+      ]
+     },
+     {
+      "id": "4550741",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "row",
+       "css_classes": "mts-tiles"
+      },
+      "elements": [
+       {
+        "id": "ca5dc86",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mts-tile mts-lift mts-tile-hl"
+        },
+        "elements": [
+         {
+          "id": "96ca577",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "row",
+           "css_classes": "mts-tile-top"
+          },
+          "elements": [
+           {
+            "id": "9609abd",
+            "elType": "widget",
+            "widgetType": "image",
+            "settings": {
+             "image": {
+              "id": 1290,
+              "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/12/svc-radio2.png",
+              "alt": ""
+             },
+             "image_size": "full",
+             "_css_classes": "mts-ico mts-ico-light"
+            },
+            "elements": []
+           },
+           {
+            "id": "c242081",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "01",
+             "header_size": "div",
+             "_css_classes": "mts-tile-num"
+            },
+            "elements": []
+           }
+          ]
+         },
+         {
+          "id": "24d9d6a",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Supply and fit",
+           "header_size": "h3",
+           "_css_classes": "mts-tile-title"
+          },
+          "elements": []
+         },
+         {
+          "id": "22b338c",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+           "editor": "<p>Radio control systems supplied and fitted to all types of machinery.</p>",
+           "_css_classes": "mts-tile-desc"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "a13c32c",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mts-tile mts-lift"
+        },
+        "elements": [
+         {
+          "id": "7f94885",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "row",
+           "css_classes": "mts-tile-top"
+          },
+          "elements": [
+           {
+            "id": "21827c4",
+            "elType": "widget",
+            "widgetType": "image",
+            "settings": {
+             "image": {
+              "id": 1282,
+              "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/12/svc-sliders.png",
+              "alt": ""
+             },
+             "image_size": "full",
+             "_css_classes": "mts-ico"
+            },
+            "elements": []
+           },
+           {
+            "id": "2aecdb3",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "02",
+             "header_size": "div",
+             "_css_classes": "mts-tile-num"
+            },
+            "elements": []
+           }
+          ]
+         },
+         {
+          "id": "4cd8456",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "On/off to full proportional control",
+           "header_size": "h3",
+           "_css_classes": "mts-tile-title"
+          },
+          "elements": []
+         },
+         {
+          "id": "10806a3",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+           "editor": "<p>From simple on/off functions to full proportional and digital control of machines.</p>",
+           "_css_classes": "mts-tile-desc"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "69d07f6",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mts-tile mts-lift"
+        },
+        "elements": [
+         {
+          "id": "dbfce67",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "row",
+           "css_classes": "mts-tile-top"
+          },
+          "elements": [
+           {
+            "id": "4f5997e",
+            "elType": "widget",
+            "widgetType": "image",
+            "settings": {
+             "image": {
+              "id": 1271,
+              "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/12/svc-canbus.png",
+              "alt": ""
+             },
+             "image_size": "full",
+             "_css_classes": "mts-ico"
+            },
+            "elements": []
+           },
+           {
+            "id": "ac7d8f5",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "03",
+             "header_size": "div",
+             "_css_classes": "mts-tile-num"
+            },
+            "elements": []
+           }
+          ]
+         },
+         {
+          "id": "74e8333",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Go wireless",
+           "header_size": "h3",
+           "_css_classes": "mts-tile-title"
+          },
+          "elements": []
+         },
+         {
+          "id": "23c1f08",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+           "editor": "<p>Have an existing wired control system? We can design systems to complement your existing safety systems and controls.</p>",
+           "_css_classes": "mts-tile-desc"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "ab506a5",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mts-tile mts-lift"
+        },
+        "elements": [
+         {
+          "id": "9acb27f",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "row",
+           "css_classes": "mts-tile-top"
+          },
+          "elements": [
+           {
+            "id": "ba90c6b",
+            "elType": "widget",
+            "widgetType": "image",
+            "settings": {
+             "image": {
+              "id": 1283,
+              "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/12/svc-swap.png",
+              "alt": ""
+             },
+             "image_size": "full",
+             "_css_classes": "mts-ico"
+            },
+            "elements": []
+           },
+           {
+            "id": "73564ad",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "04",
+             "header_size": "div",
+             "_css_classes": "mts-tile-num"
+            },
+            "elements": []
+           }
+          ]
+         },
+         {
+          "id": "8dfbb75",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Replacement systems",
+           "header_size": "h3",
+           "_css_classes": "mts-tile-title"
+          },
+          "elements": []
+         },
+         {
+          "id": "da022e3",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+           "editor": "<p>Radio control systems designed to replace your existing control systems.</p>",
+           "_css_classes": "mts-tile-desc"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "58bb2cb",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mts-tile mts-lift"
+        },
+        "elements": [
+         {
+          "id": "188d4e3",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "row",
+           "css_classes": "mts-tile-top"
+          },
+          "elements": [
+           {
+            "id": "318e7d8",
+            "elType": "widget",
+            "widgetType": "image",
+            "settings": {
+             "image": {
+              "id": 1291,
+              "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/12/svc-shield2.png",
+              "alt": ""
+             },
+             "image_size": "full",
+             "_css_classes": "mts-ico"
+            },
+            "elements": []
+           },
+           {
+            "id": "3fd27f3",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "05",
+             "header_size": "div",
+             "_css_classes": "mts-tile-num"
+            },
+            "elements": []
+           }
+          ]
+         },
+         {
+          "id": "61d1e4c",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Safety upgrades",
+           "header_size": "h3",
+           "_css_classes": "mts-tile-title"
+          },
+          "elements": []
+         },
+         {
+          "id": "259e336",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+           "editor": "<p>Systems designed to upgrade your machine to meet current safety standards.</p>",
+           "_css_classes": "mts-tile-desc"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "e41bd6b",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mts-tile mts-lift"
+        },
+        "elements": [
+         {
+          "id": "fcb2670",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "row",
+           "css_classes": "mts-tile-top"
+          },
+          "elements": [
+           {
+            "id": "83699b8",
+            "elType": "widget",
+            "widgetType": "image",
+            "settings": {
+             "image": {
+              "id": 1289,
+              "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/12/svc-wrench2.png",
+              "alt": ""
+             },
+             "image_size": "full",
+             "_css_classes": "mts-ico"
+            },
+            "elements": []
+           },
+           {
+            "id": "92f44cb",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "06",
+             "header_size": "div",
+             "_css_classes": "mts-tile-num"
+            },
+            "elements": []
+           }
+          ]
+         },
+         {
+          "id": "7eb620b",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Complete installation",
+           "header_size": "h3",
+           "_css_classes": "mts-tile-title"
+          },
+          "elements": []
+         },
+         {
+          "id": "3524296",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+           "editor": "<p>The full scope of work, including electronics, hydraulics, pneumatics and mechanical installation.</p>",
+           "_css_classes": "mts-tile-desc"
+          },
+          "elements": []
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c2b333b",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "flex_direction": "column",
+   "css_classes": "mts mts-dark",
+   "_title": "03 Installations"
+  },
+  "elements": [
+   {
+    "id": "2168eaf",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+     "content_width": "full",
+     "flex_direction": "column",
+     "css_classes": "mts-dark-grid"
+    },
+    "elements": []
+   },
+   {
+    "id": "e97e0ef",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+     "content_width": "full",
+     "flex_direction": "row",
+     "css_classes": "mts-dark-inner"
+    },
+    "elements": [
+     {
+      "id": "0f03cb8",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mts-dark-media"
+      },
+      "elements": [
+       {
+        "id": "6496022",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mts-dark-accent"
+        },
+        "elements": []
+       },
+       {
+        "id": "d6f20c1",
+        "elType": "widget",
+        "widgetType": "image",
+        "settings": {
+         "image": {
+          "id": 153,
+          "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/10/pexels-photo-35693092.jpeg",
+          "alt": "Mobile crane fitted with radio remote control"
+         },
+         "image_size": "large",
+         "_css_classes": "mts-dark-img"
+        },
+        "elements": []
+       },
+       {
+        "id": "8fe8753",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "row",
+         "css_classes": "mts-badge"
+        },
+        "elements": [
+         {
+          "id": "3a133fb",
+          "elType": "widget",
+          "widgetType": "image",
+          "settings": {
+           "image": {
+            "id": 1291,
+            "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/12/svc-shield2.png",
+            "alt": ""
+           },
+           "image_size": "full",
+           "_css_classes": "mts-badge-ico"
+          },
+          "elements": []
+         },
+         {
+          "id": "e2fb807",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Radio remote systems",
+           "header_size": "div",
+           "_css_classes": "mts-badge-text"
+          },
+          "elements": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "ed004f4",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mts-dark-text"
+      },
+      "elements": [
+       {
+        "id": "1492232",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mts-head"
+        },
+        "elements": [
+         {
+          "id": "46a9601",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Our installations",
+           "header_size": "div",
+           "_css_classes": "mts-kicker mts-kicker-light"
+          },
+          "elements": []
+         },
+         {
+          "id": "46454ef",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Our installations have included radio remote systems for:",
+           "header_size": "h2",
+           "_css_classes": "mts-h2 mts-h2-light"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "8e607cd",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mts-ewp mtp-ewp-list"
+        },
+        "elements": [
+         {
+          "id": "3cd0e73",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "row",
+           "css_classes": "mts-ewp-item mtp-ewp-item"
+          },
+          "elements": [
+           {
+            "id": "944f7aa",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+             "content_width": "full",
+             "flex_direction": "column",
+             "css_classes": "mts-ewp-bar"
+            },
+            "elements": []
+           },
+           {
+            "id": "7d43222",
+            "elType": "widget",
+            "widgetType": "image",
+            "settings": {
+             "image": {
+              "id": 1287,
+              "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/12/svc-winch.png",
+              "alt": ""
+             },
+             "image_size": "full",
+             "_css_classes": "mts-ewp-ico"
+            },
+            "elements": []
+           },
+           {
+            "id": "f306a4e",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+             "content_width": "full",
+             "flex_direction": "column",
+             "css_classes": "mts-ewp-text"
+            },
+            "elements": [
+             {
+              "id": "51e3c80",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+               "title": "Winches on tow trucks",
+               "header_size": "h3",
+               "_css_classes": "mts-ewp-title"
+              },
+              "elements": []
+             }
+            ]
+           },
+           {
+            "id": "7408710",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "01",
+             "header_size": "div",
+             "_css_classes": "mts-ewp-num"
+            },
+            "elements": []
+           }
+          ]
+         },
+         {
+          "id": "710155e",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "row",
+           "css_classes": "mts-ewp-item mtp-ewp-item"
+          },
+          "elements": [
+           {
+            "id": "b12bc81",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+             "content_width": "full",
+             "flex_direction": "column",
+             "css_classes": "mts-ewp-bar"
+            },
+            "elements": []
+           },
+           {
+            "id": "c71723e",
+            "elType": "widget",
+            "widgetType": "image",
+            "settings": {
+             "image": {
+              "id": 1273,
+              "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/12/svc-conveyor.png",
+              "alt": ""
+             },
+             "image_size": "full",
+             "_css_classes": "mts-ewp-ico"
+            },
+            "elements": []
+           },
+           {
+            "id": "b12e1bd",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+             "content_width": "full",
+             "flex_direction": "column",
+             "css_classes": "mts-ewp-text"
+            },
+            "elements": [
+             {
+              "id": "36c34e5",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+               "title": "Conveyor belts",
+               "header_size": "h3",
+               "_css_classes": "mts-ewp-title"
+              },
+              "elements": []
+             }
+            ]
+           },
+           {
+            "id": "f728faa",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "02",
+             "header_size": "div",
+             "_css_classes": "mts-ewp-num"
+            },
+            "elements": []
+           }
+          ]
+         },
+         {
+          "id": "c76681b",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "row",
+           "css_classes": "mts-ewp-item mtp-ewp-item"
+          },
+          "elements": [
+           {
+            "id": "ab813f5",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+             "content_width": "full",
+             "flex_direction": "column",
+             "css_classes": "mts-ewp-bar"
+            },
+            "elements": []
+           },
+           {
+            "id": "c25e3f1",
+            "elType": "widget",
+            "widgetType": "image",
+            "settings": {
+             "image": {
+              "id": 1285,
+              "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/12/svc-tree.png",
+              "alt": ""
+             },
+             "image_size": "full",
+             "_css_classes": "mts-ewp-ico"
+            },
+            "elements": []
+           },
+           {
+            "id": "ddb6874",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+             "content_width": "full",
+             "flex_direction": "column",
+             "css_classes": "mts-ewp-text"
+            },
+            "elements": [
+             {
+              "id": "fd2dc75",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+               "title": "Chippers",
+               "header_size": "h3",
+               "_css_classes": "mts-ewp-title"
+              },
+              "elements": []
+             }
+            ]
+           },
+           {
+            "id": "c37802e",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "03",
+             "header_size": "div",
+             "_css_classes": "mts-ewp-num"
+            },
+            "elements": []
+           }
+          ]
+         },
+         {
+          "id": "97cbcb9",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "row",
+           "css_classes": "mts-ewp-item mtp-ewp-item"
+          },
+          "elements": [
+           {
+            "id": "d1d1bb8",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+             "content_width": "full",
+             "flex_direction": "column",
+             "css_classes": "mts-ewp-bar"
+            },
+            "elements": []
+           },
+           {
+            "id": "26122b9",
+            "elType": "widget",
+            "widgetType": "image",
+            "settings": {
+             "image": {
+              "id": 1274,
+              "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/12/svc-crane.png",
+              "alt": ""
+             },
+             "image_size": "full",
+             "_css_classes": "mts-ewp-ico"
+            },
+            "elements": []
+           },
+           {
+            "id": "21be382",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+             "content_width": "full",
+             "flex_direction": "column",
+             "css_classes": "mts-ewp-text"
+            },
+            "elements": [
+             {
+              "id": "e721f7f",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+               "title": "Mobile rough terrain cranes",
+               "header_size": "h3",
+               "_css_classes": "mts-ewp-title"
+              },
+              "elements": []
+             }
+            ]
+           },
+           {
+            "id": "ea5366a",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "04",
+             "header_size": "div",
+             "_css_classes": "mts-ewp-num"
+            },
+            "elements": []
+           }
+          ]
+         },
+         {
+          "id": "a428b78",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "row",
+           "css_classes": "mts-ewp-item mtp-ewp-item"
+          },
+          "elements": [
+           {
+            "id": "5ac4a28",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+             "content_width": "full",
+             "flex_direction": "column",
+             "css_classes": "mts-ewp-bar"
+            },
+            "elements": []
+           },
+           {
+            "id": "15db3b9",
+            "elType": "widget",
+            "widgetType": "image",
+            "settings": {
+             "image": {
+              "id": 1292,
+              "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/12/svc-truck2.png",
+              "alt": ""
+             },
+             "image_size": "full",
+             "_css_classes": "mts-ewp-ico"
+            },
+            "elements": []
+           },
+           {
+            "id": "52a612e",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+             "content_width": "full",
+             "flex_direction": "column",
+             "css_classes": "mts-ewp-text"
+            },
+            "elements": [
+             {
+              "id": "9c3d82c",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+               "title": "Crane trucks",
+               "header_size": "h3",
+               "_css_classes": "mts-ewp-title"
+              },
+              "elements": []
+             }
+            ]
+           },
+           {
+            "id": "356b5a0",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "05",
+             "header_size": "div",
+             "_css_classes": "mts-ewp-num"
+            },
+            "elements": []
+           }
+          ]
+         },
+         {
+          "id": "5c2fd7d",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "row",
+           "css_classes": "mts-ewp-item mtp-ewp-item"
+          },
+          "elements": [
+           {
+            "id": "1c6d712",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+             "content_width": "full",
+             "flex_direction": "column",
+             "css_classes": "mts-ewp-bar"
+            },
+            "elements": []
+           },
+           {
+            "id": "97f148c",
+            "elType": "widget",
+            "widgetType": "image",
+            "settings": {
+             "image": {
+              "id": 1284,
+              "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/12/svc-tower.png",
+              "alt": ""
+             },
+             "image_size": "full",
+             "_css_classes": "mts-ewp-ico"
+            },
+            "elements": []
+           },
+           {
+            "id": "8a082e9",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+             "content_width": "full",
+             "flex_direction": "column",
+             "css_classes": "mts-ewp-text"
+            },
+            "elements": [
+             {
+              "id": "3cb2dc7",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+               "title": "40 metre travel towers",
+               "header_size": "h3",
+               "_css_classes": "mts-ewp-title"
+              },
+              "elements": []
+             }
+            ]
+           },
+           {
+            "id": "cae6c4e",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "06",
+             "header_size": "div",
+             "_css_classes": "mts-ewp-num"
+            },
+            "elements": []
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "b6547f9",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "flex_direction": "column",
+   "css_classes": "mts mts-white",
+   "_title": "04 Customised"
+  },
+  "elements": [
+   {
+    "id": "3d18b72",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+     "content_width": "full",
+     "flex_direction": "column",
+     "css_classes": "mts-quote"
+    },
+    "elements": [
+     {
+      "id": "cb1f99c",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "row",
+       "css_classes": "mts-quote-card"
+      },
+      "elements": [
+       {
+        "id": "9b2cbc7",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "row",
+         "css_classes": "mts-bars"
+        },
+        "elements": [
+         {
+          "id": "1033563",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-bar"
+          },
+          "elements": []
+         },
+         {
+          "id": "a9b7dae",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-bar"
+          },
+          "elements": []
+         },
+         {
+          "id": "e8c55ce",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-bar"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "757eb92",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+         "title": "Customised to suit your needs.",
+         "header_size": "div",
+         "_css_classes": "mts-quote-title"
+        },
+        "elements": []
+       },
+       {
+        "id": "7581eb0",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+         "editor": "<p>Call us to arrange an appointment to discuss your requirements so that we can assist you to customise a system to suit your needs. We can handle the complete supply and installation of systems covering the full scope of work including electronics, hydraulics, pneumatics and mechanical installation.</p>",
+         "_css_classes": "mts-quote-text"
+        },
+        "elements": []
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "4252754",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "flex_direction": "column",
+   "css_classes": "mts mts-cta",
+   "_title": "CTA"
+  },
+  "elements": [
+   {
+    "id": "8ec5dd5",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+     "content_width": "full",
+     "flex_direction": "column",
+     "css_classes": "mts-cta-wrap"
+    },
+    "elements": [
+     {
+      "id": "31e721c",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "row",
+       "css_classes": "mts-cta-card"
+      },
+      "elements": [
+       {
+        "id": "4b5921f",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "row",
+         "css_classes": "mts-cta-bars"
+        },
+        "elements": [
+         {
+          "id": "41a042a",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-cta-bar"
+          },
+          "elements": []
+         },
+         {
+          "id": "7b89eca",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-cta-bar"
+          },
+          "elements": []
+         },
+         {
+          "id": "9ba6ab1",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-cta-bar"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "45053ff",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mts-cta-text"
+        },
+        "elements": [
+         {
+          "id": "f729673",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Talk to us about a radio control system",
+           "header_size": "div",
+           "_css_classes": "mts-cta-title"
+          },
+          "elements": []
+         },
+         {
+          "id": "27b716b",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Call us to arrange an appointment to discuss your requirements.",
+           "header_size": "div",
+           "_css_classes": "mts-cta-sub"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "04f0cfe",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "row",
+         "css_classes": "mts-cta-actions"
+        },
+        "elements": [
+         {
+          "id": "7699935",
+          "elType": "widget",
+          "widgetType": "button",
+          "settings": {
+           "text": "Contact Us →",
+           "link": {
+            "url": "/contact/",
+            "is_external": "",
+            "nofollow": ""
+           },
+           "_css_classes": "mts-cta-btn"
+          },
+          "elements": []
+         },
+         {
+          "id": "e6e31aa",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "or call",
+           "header_size": "div",
+           "_css_classes": "mts-cta-or"
+          },
+          "elements": []
+         },
+         {
+          "id": "22f2e2e",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "03 9792 2243",
+           "header_size": "div",
+           "link": {
+            "url": "tel:0397922243",
+            "is_external": "",
+            "nofollow": ""
+           },
+           "_css_classes": "mts-cta-phone"
+          },
+          "elements": []
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,922 @@
+[
+ {
+  "id": "79e1445",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "flex_direction": "column",
+   "css_classes": "mts mts-hero mtp-hero",
+   "_title": "01 Services Hero"
+  },
+  "elements": [
+   {
+    "id": "daa7950",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+     "content_width": "full",
+     "flex_direction": "row",
+     "css_classes": "mts-hero-bars"
+    },
+    "elements": [
+     {
+      "id": "0cb3311",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mts-hero-bar"
+      },
+      "elements": []
+     },
+     {
+      "id": "7626235",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mts-hero-bar"
+      },
+      "elements": []
+     },
+     {
+      "id": "c0ea33b",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mts-hero-bar"
+      },
+      "elements": []
+     }
+    ]
+   },
+   {
+    "id": "c68a9b7",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+     "content_width": "full",
+     "flex_direction": "row",
+     "css_classes": "mts-hero-inner"
+    },
+    "elements": [
+     {
+      "id": "cf13cdc",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mts-hero-text"
+      },
+      "elements": [
+       {
+        "id": "4930fa9",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+         "editor": "<p><a href=\"/\">Home</a><span>/</span><a href=\"/#services\">Our Services</a><span>/</span><a href=\"/services/load-systems/\">Load Systems</a><span>/</span><strong>Crane Safety Systems</strong></p>",
+         "_css_classes": "mts-crumbs"
+        },
+        "elements": []
+       },
+       {
+        "id": "d934fbd",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+         "title": "Crane Safety Systems",
+         "header_size": "h1",
+         "_css_classes": "mts-title"
+        },
+        "elements": []
+       },
+       {
+        "id": "8d2645d",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+         "editor": "<p>Specialist design and fitting of machine controlled systems. From load monitoring to warning lights and powerline protection, we help keep cranes, operators and sites safe.</p>",
+         "_css_classes": "mts-intro"
+        },
+        "elements": []
+       }
+      ]
+     },
+     {
+      "id": "65eb2aa",
+      "elType": "widget",
+      "widgetType": "image",
+      "settings": {
+       "image": {
+        "id": 102,
+        "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/10/pexels-photo-33488902.jpeg",
+        "alt": "Crane fitted with Microtec safety system"
+       },
+       "image_size": "full",
+       "_css_classes": "mts-hero-img"
+      },
+      "elements": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "b4548e8",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "flex_direction": "column",
+   "css_classes": "mts mts-grey",
+   "_title": "02 Crane safety"
+  },
+  "elements": [
+   {
+    "id": "8759068",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+     "content_width": "full",
+     "flex_direction": "column",
+     "css_classes": "mts-tiles-inner"
+    },
+    "elements": [
+     {
+      "id": "be36297",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "row",
+       "css_classes": "mts-tiles-head"
+      },
+      "elements": [
+       {
+        "id": "da4a370",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mts-tiles-title"
+        },
+        "elements": [
+         {
+          "id": "79056b7",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "What we design and fit",
+           "header_size": "div",
+           "_css_classes": "mts-kicker"
+          },
+          "elements": []
+         },
+         {
+          "id": "2c529d8",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Safety systems built around your crane",
+           "header_size": "h2",
+           "_css_classes": "mts-h2"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "a9dffbe",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+         "editor": "<p>Every system is specified, fitted and calibrated by our engineers to suit your machine and your site.</p>",
+         "_css_classes": "mts-tiles-intro"
+        },
+        "elements": []
+       }
+      ]
+     },
+     {
+      "id": "dfa7cb8",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "row",
+       "css_classes": "mts-tiles"
+      },
+      "elements": [
+       {
+        "id": "6c1b3f5",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mts-tile mts-lift mts-tile-hl"
+        },
+        "elements": [
+         {
+          "id": "41575b1",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "row",
+           "css_classes": "mts-tile-top"
+          },
+          "elements": [
+           {
+            "id": "fb6512f",
+            "elType": "widget",
+            "widgetType": "image",
+            "settings": {
+             "image": {
+              "id": 1274,
+              "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/12/svc-crane.png",
+              "alt": ""
+             },
+             "image_size": "full",
+             "_css_classes": "mts-ico mts-ico-light"
+            },
+            "elements": []
+           },
+           {
+            "id": "c500233",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "01",
+             "header_size": "div",
+             "_css_classes": "mts-tile-num"
+            },
+            "elements": []
+           }
+          ]
+         },
+         {
+          "id": "31ea5ca",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Load monitoring systems",
+           "header_size": "h3",
+           "_css_classes": "mts-tile-title"
+          },
+          "elements": []
+         },
+         {
+          "id": "e52ef02",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+           "editor": "<p>Rated capacity and load monitoring so operators know exactly what the crane is lifting.</p>",
+           "_css_classes": "mts-tile-desc"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "2ae2d33",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mts-tile mts-lift"
+        },
+        "elements": [
+         {
+          "id": "4219068",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "row",
+           "css_classes": "mts-tile-top"
+          },
+          "elements": [
+           {
+            "id": "7265d4d",
+            "elType": "widget",
+            "widgetType": "image",
+            "settings": {
+             "image": {
+              "id": 1279,
+              "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/12/svc-bulb.png",
+              "alt": ""
+             },
+             "image_size": "full",
+             "_css_classes": "mts-ico"
+            },
+            "elements": []
+           },
+           {
+            "id": "7f6f5e1",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "02",
+             "header_size": "div",
+             "_css_classes": "mts-tile-num"
+            },
+            "elements": []
+           }
+          ]
+         },
+         {
+          "id": "f1b6770",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Light control modules",
+           "header_size": "h3",
+           "_css_classes": "mts-tile-title"
+          },
+          "elements": []
+         },
+         {
+          "id": "b836286",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+           "editor": "<p>Interface the crane safety computer to external warning lights to alert personnel when the crane is near capacity or in alarm.</p>",
+           "_css_classes": "mts-tile-desc"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "6ccaeec",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mts-tile mts-lift"
+        },
+        "elements": [
+         {
+          "id": "fdc8476",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "row",
+           "css_classes": "mts-tile-top"
+          },
+          "elements": [
+           {
+            "id": "99bea66",
+            "elType": "widget",
+            "widgetType": "image",
+            "settings": {
+             "image": {
+              "id": 1269,
+              "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/12/svc-beacon.png",
+              "alt": ""
+             },
+             "image_size": "full",
+             "_css_classes": "mts-ico"
+            },
+            "elements": []
+           },
+           {
+            "id": "04fd552",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "03",
+             "header_size": "div",
+             "_css_classes": "mts-tile-num"
+            },
+            "elements": []
+           }
+          ]
+         },
+         {
+          "id": "afd0088",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "External LED warning lights",
+           "header_size": "h3",
+           "_css_classes": "mts-tile-title"
+          },
+          "elements": []
+         },
+         {
+          "id": "d1a8f7e",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+           "editor": "<p>Long lasting, maintenance free lights built for harsh Australian conditions.</p>",
+           "_css_classes": "mts-tile-desc"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "42b39ae",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mts-tile mts-lift"
+        },
+        "elements": [
+         {
+          "id": "7326456",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "row",
+           "css_classes": "mts-tile-top"
+          },
+          "elements": [
+           {
+            "id": "26074ab",
+            "elType": "widget",
+            "widgetType": "image",
+            "settings": {
+             "image": {
+              "id": 1275,
+              "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/12/svc-height.png",
+              "alt": ""
+             },
+             "image_size": "full",
+             "_css_classes": "mts-ico"
+            },
+            "elements": []
+           },
+           {
+            "id": "5fd13bd",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "04",
+             "header_size": "div",
+             "_css_classes": "mts-tile-num"
+            },
+            "elements": []
+           }
+          ]
+         },
+         {
+          "id": "8464df9",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Height limiting systems",
+           "header_size": "h3",
+           "_css_classes": "mts-tile-title"
+          },
+          "elements": []
+         },
+         {
+          "id": "6903fc9",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+           "editor": "<p>Prevent collision with overhead powerlines.</p>",
+           "_css_classes": "mts-tile-desc"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "12b11dd",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mts-tile mts-lift"
+        },
+        "elements": [
+         {
+          "id": "b705de9",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "row",
+           "css_classes": "mts-tile-top"
+          },
+          "elements": [
+           {
+            "id": "2eb1edb",
+            "elType": "widget",
+            "widgetType": "image",
+            "settings": {
+             "image": {
+              "id": 1276,
+              "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/12/svc-jib.png",
+              "alt": ""
+             },
+             "image_size": "full",
+             "_css_classes": "mts-ico"
+            },
+            "elements": []
+           },
+           {
+            "id": "5e4e8aa",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "05",
+             "header_size": "div",
+             "_css_classes": "mts-tile-num"
+            },
+            "elements": []
+           }
+          ]
+         },
+         {
+          "id": "bbef279",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Jib stow detection",
+           "header_size": "h3",
+           "_css_classes": "mts-tile-title"
+          },
+          "elements": []
+         },
+         {
+          "id": "836907e",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+           "editor": "<p>Alert operators to faults when stowing a jib, preventing it from accidentally falling off.</p>",
+           "_css_classes": "mts-tile-desc"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "62e57fa",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mts-tile mts-lift"
+        },
+        "elements": [
+         {
+          "id": "465d4ba",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "row",
+           "css_classes": "mts-tile-top"
+          },
+          "elements": [
+           {
+            "id": "7e68c46",
+            "elType": "widget",
+            "widgetType": "image",
+            "settings": {
+             "image": {
+              "id": 1270,
+              "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/12/svc-bell.png",
+              "alt": ""
+             },
+             "image_size": "full",
+             "_css_classes": "mts-ico"
+            },
+            "elements": []
+           },
+           {
+            "id": "6ba2f5a",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "06",
+             "header_size": "div",
+             "_css_classes": "mts-tile-num"
+            },
+            "elements": []
+           }
+          ]
+         },
+         {
+          "id": "33dc7f1",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Alarm latching systems",
+           "header_size": "h3",
+           "_css_classes": "mts-tile-title"
+          },
+          "elements": []
+         },
+         {
+          "id": "69e01ad",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+           "editor": "<p>Latch alarm events so they are acknowledged, supporting site OH&amp;S requirements.</p>",
+           "_css_classes": "mts-tile-desc"
+          },
+          "elements": []
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "f566c57",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "flex_direction": "column",
+   "css_classes": "mts mts-white",
+   "_title": "03 Built for site"
+  },
+  "elements": [
+   {
+    "id": "4bf6b60",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+     "content_width": "full",
+     "flex_direction": "column",
+     "css_classes": "mts-quote"
+    },
+    "elements": [
+     {
+      "id": "fe052d0",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "row",
+       "css_classes": "mts-quote-card"
+      },
+      "elements": [
+       {
+        "id": "9b31329",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "row",
+         "css_classes": "mts-bars"
+        },
+        "elements": [
+         {
+          "id": "a63ebad",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-bar"
+          },
+          "elements": []
+         },
+         {
+          "id": "ec324ea",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-bar"
+          },
+          "elements": []
+         },
+         {
+          "id": "cc8b87d",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-bar"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "a77ed13",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+         "title": "Robust, reliable and made to withstand harsh conditions.",
+         "header_size": "div",
+         "_css_classes": "mts-quote-title"
+        },
+        "elements": []
+       },
+       {
+        "id": "9f6aea2",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+         "editor": "<p>Our experience in working with electronics used in plant and equipment has given our engineers the expertise to ensure that all designs are robust, reliable and made to withstand harsh conditions.</p>",
+         "_css_classes": "mts-quote-text"
+        },
+        "elements": []
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1a34424",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "flex_direction": "column",
+   "css_classes": "mts mts-cta",
+   "_title": "CTA"
+  },
+  "elements": [
+   {
+    "id": "dc8c00d",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+     "content_width": "full",
+     "flex_direction": "column",
+     "css_classes": "mts-cta-wrap"
+    },
+    "elements": [
+     {
+      "id": "75856dd",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "row",
+       "css_classes": "mts-cta-card"
+      },
+      "elements": [
+       {
+        "id": "f2b1861",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "row",
+         "css_classes": "mts-cta-bars"
+        },
+        "elements": [
+         {
+          "id": "a063106",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-cta-bar"
+          },
+          "elements": []
+         },
+         {
+          "id": "888d222",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-cta-bar"
+          },
+          "elements": []
+         },
+         {
+          "id": "158a450",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-cta-bar"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "5514e7d",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mts-cta-text"
+        },
+        "elements": [
+         {
+          "id": "a87088b",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Need a safety system designed or fitted to your crane?",
+           "header_size": "div",
+           "_css_classes": "mts-cta-title"
+          },
+          "elements": []
+         },
+         {
+          "id": "0eaa27e",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Feel free to contact our office for further information.",
+           "header_size": "div",
+           "_css_classes": "mts-cta-sub"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "e633453",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "row",
+         "css_classes": "mts-cta-actions"
+        },
+        "elements": [
+         {
+          "id": "8f4bec5",
+          "elType": "widget",
+          "widgetType": "button",
+          "settings": {
+           "text": "Contact Us →",
+           "link": {
+            "url": "/contact/",
+            "is_external": "",
+            "nofollow": ""
+           },
+           "_css_classes": "mts-cta-btn"
+          },
+          "elements": []
+         },
+         {
+          "id": "c3d89ed",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "or call",
+           "header_size": "div",
+           "_css_classes": "mts-cta-or"
+          },
+          "elements": []
+         },
+         {
+          "id": "f92815d",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "03 9792 2243",
+           "header_size": "div",
+           "link": {
+            "url": "tel:0397922243",
+            "is_external": "",
+            "nofollow": ""
+           },
+           "_css_classes": "mts-cta-phone"
+          },
+          "elements": []
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]

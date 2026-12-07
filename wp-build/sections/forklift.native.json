@@ -1,0 +1,471 @@
+[
+ {
+  "id": "c7946ef",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "flex_direction": "column",
+   "css_classes": "mts mts-hero mtp-hero",
+   "_title": "01 Services Hero"
+  },
+  "elements": [
+   {
+    "id": "ef231ac",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+     "content_width": "full",
+     "flex_direction": "row",
+     "css_classes": "mts-hero-bars"
+    },
+    "elements": [
+     {
+      "id": "6d94455",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mts-hero-bar"
+      },
+      "elements": []
+     },
+     {
+      "id": "773622e",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mts-hero-bar"
+      },
+      "elements": []
+     },
+     {
+      "id": "76972eb",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mts-hero-bar"
+      },
+      "elements": []
+     }
+    ]
+   },
+   {
+    "id": "6d554e4",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+     "content_width": "full",
+     "flex_direction": "row",
+     "css_classes": "mts-hero-inner"
+    },
+    "elements": [
+     {
+      "id": "f2c5ad9",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mts-hero-text"
+      },
+      "elements": [
+       {
+        "id": "29554a4",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+         "editor": "<p><a href=\"/\">Home</a><span>/</span><a href=\"/#services\">Our Services</a><span>/</span><a href=\"/services/load-systems/\">Load Systems</a><span>/</span><strong>Forklift Weighing System</strong></p>",
+         "_css_classes": "mts-crumbs"
+        },
+        "elements": []
+       },
+       {
+        "id": "80b2667",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+         "title": "Forklift Weighing System",
+         "header_size": "h1",
+         "_css_classes": "mts-title"
+        },
+        "elements": []
+       },
+       {
+        "id": "eeacfa0",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+         "editor": "<p>The forklift weighing systems are the result of over 20 years of experience in weighing systems for fork lifts, front end loaders and excavators.</p>",
+         "_css_classes": "mts-intro"
+        },
+        "elements": []
+       }
+      ]
+     },
+     {
+      "id": "fd94629",
+      "elType": "widget",
+      "widgetType": "image",
+      "settings": {
+       "image": {
+        "id": 107,
+        "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/10/forklift-weighing-diagram.jpg",
+        "alt": "Fork lift weighing system: weighing indicator / display, printer / reader, hydraulic pressure sensors and sensor / transducer"
+       },
+       "image_size": "full",
+       "_css_classes": "mts-hero-card"
+      },
+      "elements": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "95b7045",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "flex_direction": "column",
+   "css_classes": "mts mts-white",
+   "_title": "02 Forklift weighing"
+  },
+  "elements": [
+   {
+    "id": "eb6ee74",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+     "content_width": "full",
+     "flex_direction": "row",
+     "css_classes": "mts-chip-split"
+    },
+    "elements": [
+     {
+      "id": "d7f8feb",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mts-chip-text"
+      },
+      "elements": [
+       {
+        "id": "60ef2bf",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+         "title": "On board weighing",
+         "header_size": "div",
+         "_css_classes": "mts-kicker"
+        },
+        "elements": []
+       },
+       {
+        "id": "4f68a8f",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+         "editor": "<p>By having an accurate on board weighing system you can increase productivity and efficiency while reducing the risk of overload.</p>",
+         "_css_classes": "mts-chip-lead"
+        },
+        "elements": []
+       }
+      ]
+     },
+     {
+      "id": "9ebc83d",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mts-chip-card"
+      },
+      "elements": [
+       {
+        "id": "665b789",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "row",
+         "css_classes": "mts-bars"
+        },
+        "elements": [
+         {
+          "id": "1ab8fa7",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-bar"
+          },
+          "elements": []
+         },
+         {
+          "id": "cd46162",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-bar"
+          },
+          "elements": []
+         },
+         {
+          "id": "15ec83a",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-bar"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "e5705a7",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "row",
+         "css_classes": "mts-chips"
+        },
+        "elements": [
+         {
+          "id": "0d583e7",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Dynamic",
+           "header_size": "div",
+           "_css_classes": "mts-chip mts-chip-on"
+          },
+          "elements": []
+         },
+         {
+          "id": "7035ebe",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Static",
+           "header_size": "div",
+           "_css_classes": "mts-chip mts-chip-bd"
+          },
+          "elements": []
+         },
+         {
+          "id": "0988222",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Optional printer",
+           "header_size": "div",
+           "_css_classes": "mts-chip mts-chip-bd"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "d5a03b1",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+         "title": "Dynamic and static configurations are available with optional printer.",
+         "header_size": "div",
+         "_css_classes": "mts-chip-caption"
+        },
+        "elements": []
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "b6ba875",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "flex_direction": "column",
+   "css_classes": "mts mts-cta",
+   "_title": "CTA"
+  },
+  "elements": [
+   {
+    "id": "aa90a7b",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+     "content_width": "full",
+     "flex_direction": "column",
+     "css_classes": "mts-cta-wrap"
+    },
+    "elements": [
+     {
+      "id": "b9e3293",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "row",
+       "css_classes": "mts-cta-card"
+      },
+      "elements": [
+       {
+        "id": "14987f9",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "row",
+         "css_classes": "mts-cta-bars"
+        },
+        "elements": [
+         {
+          "id": "fe96837",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-cta-bar"
+          },
+          "elements": []
+         },
+         {
+          "id": "d7cffbb",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-cta-bar"
+          },
+          "elements": []
+         },
+         {
+          "id": "957c4c5",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-cta-bar"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "fa2969f",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mts-cta-text"
+        },
+        "elements": [
+         {
+          "id": "dc95346",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Talk to us about forklift weighing",
+           "header_size": "div",
+           "_css_classes": "mts-cta-title"
+          },
+          "elements": []
+         },
+         {
+          "id": "52d2bf1",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Feel free to contact our office for further information.",
+           "header_size": "div",
+           "_css_classes": "mts-cta-sub"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "0349b91",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "row",
+         "css_classes": "mts-cta-actions"
+        },
+        "elements": [
+         {
+          "id": "f65a35d",
+          "elType": "widget",
+          "widgetType": "button",
+          "settings": {
+           "text": "Contact Us →",
+           "link": {
+            "url": "/contact/",
+            "is_external": "",
+            "nofollow": ""
+           },
+           "_css_classes": "mts-cta-btn"
+          },
+          "elements": []
+         },
+         {
+          "id": "5dce02d",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "or call",
+           "header_size": "div",
+           "_css_classes": "mts-cta-or"
+          },
+          "elements": []
+         },
+         {
+          "id": "229f161",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "03 9792 2243",
+           "header_size": "div",
+           "link": {
+            "url": "tel:0397922243",
+            "is_external": "",
+            "nofollow": ""
+           },
+           "_css_classes": "mts-cta-phone"
+          },
+          "elements": []
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]

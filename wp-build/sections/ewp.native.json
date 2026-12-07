@@ -1,0 +1,841 @@
+[
+ {
+  "id": "b83449e",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "flex_direction": "column",
+   "css_classes": "mts mts-hero mtp-hero",
+   "_title": "01 Services Hero"
+  },
+  "elements": [
+   {
+    "id": "d21d553",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+     "content_width": "full",
+     "flex_direction": "row",
+     "css_classes": "mts-hero-bars"
+    },
+    "elements": [
+     {
+      "id": "8de93f9",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mts-hero-bar"
+      },
+      "elements": []
+     },
+     {
+      "id": "970b464",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mts-hero-bar"
+      },
+      "elements": []
+     },
+     {
+      "id": "00278ef",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mts-hero-bar"
+      },
+      "elements": []
+     }
+    ]
+   },
+   {
+    "id": "a7369aa",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+     "content_width": "full",
+     "flex_direction": "column",
+     "css_classes": "mts-hero-inner mts-hero-stack"
+    },
+    "elements": [
+     {
+      "id": "28666f2",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mts-hero-text"
+      },
+      "elements": [
+       {
+        "id": "f0ab23a",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+         "editor": "<p><a href=\"/\">Home</a><span>/</span><a href=\"/#services\">Our Services</a><span>/</span><strong>Elevated Work Platform Control Systems (EWP)</strong></p>",
+         "_css_classes": "mts-crumbs"
+        },
+        "elements": []
+       },
+       {
+        "id": "6275e25",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+         "title": "Elevated Work Platform Control Systems (EWP)",
+         "header_size": "h1",
+         "_css_classes": "mts-title"
+        },
+        "elements": []
+       },
+       {
+        "id": "d55be04",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+         "editor": "<p>Our EWP systems are EN280 compliant and fully customisable to suit your requirements.  Using CanBus technology minimises wiring, increases reliability and makes troubleshooting simpler.  Unlimited options and features are available such as radio control instead of fixed controls, data logging etc.</p>",
+         "_css_classes": "mts-intro"
+        },
+        "elements": []
+       }
+      ]
+     },
+     {
+      "id": "63a395f",
+      "elType": "widget",
+      "widgetType": "image",
+      "settings": {
+       "image": {
+        "id": 106,
+        "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/10/ewp-schematic.jpg",
+        "alt": "EWP control system layout: camera at platform, monitor in bucket, antenna / GPS unit, work lights, control valve unit and power unit"
+       },
+       "image_size": "full",
+       "_css_classes": "mts-hero-card"
+      },
+      "elements": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bf50398",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "flex_direction": "column",
+   "css_classes": "mts mts-dark",
+   "_title": "02 EWP"
+  },
+  "elements": [
+   {
+    "id": "4a4d3d8",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+     "content_width": "full",
+     "flex_direction": "column",
+     "css_classes": "mts-dark-grid"
+    },
+    "elements": []
+   },
+   {
+    "id": "7fa8f22",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+     "content_width": "full",
+     "flex_direction": "row",
+     "css_classes": "mts-dark-inner"
+    },
+    "elements": [
+     {
+      "id": "f4c3462",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mts-dark-media"
+      },
+      "elements": [
+       {
+        "id": "d817725",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mts-dark-accent"
+        },
+        "elements": []
+       },
+       {
+        "id": "855e2cb",
+        "elType": "widget",
+        "widgetType": "image",
+        "settings": {
+         "image": {
+          "id": 103,
+          "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/10/pexels-photo-33694019-scaled.jpeg",
+          "alt": "EWP control box or platform controls"
+         },
+         "image_size": "large",
+         "_css_classes": "mts-dark-img"
+        },
+        "elements": []
+       },
+       {
+        "id": "c5bca48",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "row",
+         "css_classes": "mts-badge"
+        },
+        "elements": [
+         {
+          "id": "336f148",
+          "elType": "widget",
+          "widgetType": "image",
+          "settings": {
+           "image": {
+            "id": 1291,
+            "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/12/svc-shield2.png",
+            "alt": ""
+           },
+           "image_size": "full",
+           "_css_classes": "mts-badge-ico"
+          },
+          "elements": []
+         },
+         {
+          "id": "d0f91c7",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "EN280 compliant",
+           "header_size": "div",
+           "_css_classes": "mts-badge-text"
+          },
+          "elements": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "287cfc6",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mts-dark-text"
+      },
+      "elements": [
+       {
+        "id": "720b1ac",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mts-head"
+        },
+        "elements": [
+         {
+          "id": "c928566",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "EWP control systems",
+           "header_size": "div",
+           "_css_classes": "mts-kicker mts-kicker-light"
+          },
+          "elements": []
+         },
+         {
+          "id": "0e3895e",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Unlimited options and features are available",
+           "header_size": "h2",
+           "_css_classes": "mts-h2 mts-h2-light"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "4355207",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mts-ewp mtp-ewp-list"
+        },
+        "elements": [
+         {
+          "id": "4b17cc4",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "row",
+           "css_classes": "mts-ewp-item mtp-ewp-item"
+          },
+          "elements": [
+           {
+            "id": "5f94049",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+             "content_width": "full",
+             "flex_direction": "column",
+             "css_classes": "mts-ewp-bar"
+            },
+            "elements": []
+           },
+           {
+            "id": "8cb1d30",
+            "elType": "widget",
+            "widgetType": "image",
+            "settings": {
+             "image": {
+              "id": 1291,
+              "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/12/svc-shield2.png",
+              "alt": ""
+             },
+             "image_size": "full",
+             "_css_classes": "mts-ewp-ico"
+            },
+            "elements": []
+           },
+           {
+            "id": "279685e",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+             "content_width": "full",
+             "flex_direction": "column",
+             "css_classes": "mts-ewp-text"
+            },
+            "elements": [
+             {
+              "id": "ff423b4",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+               "title": "EN280 compliant",
+               "header_size": "h3",
+               "_css_classes": "mts-ewp-title"
+              },
+              "elements": []
+             }
+            ]
+           },
+           {
+            "id": "54b79d7",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "01",
+             "header_size": "div",
+             "_css_classes": "mts-ewp-num"
+            },
+            "elements": []
+           }
+          ]
+         },
+         {
+          "id": "d7f619d",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "row",
+           "css_classes": "mts-ewp-item mtp-ewp-item"
+          },
+          "elements": [
+           {
+            "id": "e2aa3d2",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+             "content_width": "full",
+             "flex_direction": "column",
+             "css_classes": "mts-ewp-bar"
+            },
+            "elements": []
+           },
+           {
+            "id": "219e80b",
+            "elType": "widget",
+            "widgetType": "image",
+            "settings": {
+             "image": {
+              "id": 1282,
+              "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/12/svc-sliders.png",
+              "alt": ""
+             },
+             "image_size": "full",
+             "_css_classes": "mts-ewp-ico"
+            },
+            "elements": []
+           },
+           {
+            "id": "75b4671",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+             "content_width": "full",
+             "flex_direction": "column",
+             "css_classes": "mts-ewp-text"
+            },
+            "elements": [
+             {
+              "id": "d36b34b",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+               "title": "Fully customisable to suit your requirements",
+               "header_size": "h3",
+               "_css_classes": "mts-ewp-title"
+              },
+              "elements": []
+             }
+            ]
+           },
+           {
+            "id": "8338b3b",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "02",
+             "header_size": "div",
+             "_css_classes": "mts-ewp-num"
+            },
+            "elements": []
+           }
+          ]
+         },
+         {
+          "id": "5acbcc0",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "row",
+           "css_classes": "mts-ewp-item mtp-ewp-item"
+          },
+          "elements": [
+           {
+            "id": "fded38e",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+             "content_width": "full",
+             "flex_direction": "column",
+             "css_classes": "mts-ewp-bar"
+            },
+            "elements": []
+           },
+           {
+            "id": "dc86ac8",
+            "elType": "widget",
+            "widgetType": "image",
+            "settings": {
+             "image": {
+              "id": 1271,
+              "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/12/svc-canbus.png",
+              "alt": ""
+             },
+             "image_size": "full",
+             "_css_classes": "mts-ewp-ico"
+            },
+            "elements": []
+           },
+           {
+            "id": "63c8752",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+             "content_width": "full",
+             "flex_direction": "column",
+             "css_classes": "mts-ewp-text"
+            },
+            "elements": [
+             {
+              "id": "1031319",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+               "title": "CanBus technology",
+               "header_size": "h3",
+               "_css_classes": "mts-ewp-title"
+              },
+              "elements": []
+             },
+             {
+              "id": "40dd84f",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+               "title": "Minimises wiring, increases reliability and makes troubleshooting simpler.",
+               "header_size": "div",
+               "_css_classes": "mts-ewp-desc"
+              },
+              "elements": []
+             }
+            ]
+           },
+           {
+            "id": "228299a",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "03",
+             "header_size": "div",
+             "_css_classes": "mts-ewp-num"
+            },
+            "elements": []
+           }
+          ]
+         },
+         {
+          "id": "739d964",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "row",
+           "css_classes": "mts-ewp-item mtp-ewp-item"
+          },
+          "elements": [
+           {
+            "id": "bff0f0e",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+             "content_width": "full",
+             "flex_direction": "column",
+             "css_classes": "mts-ewp-bar"
+            },
+            "elements": []
+           },
+           {
+            "id": "bf1cb3e",
+            "elType": "widget",
+            "widgetType": "image",
+            "settings": {
+             "image": {
+              "id": 1290,
+              "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/12/svc-radio2.png",
+              "alt": ""
+             },
+             "image_size": "full",
+             "_css_classes": "mts-ewp-ico"
+            },
+            "elements": []
+           },
+           {
+            "id": "f6fd4b3",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+             "content_width": "full",
+             "flex_direction": "column",
+             "css_classes": "mts-ewp-text"
+            },
+            "elements": [
+             {
+              "id": "41fab3e",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+               "title": "Radio control instead of fixed controls",
+               "header_size": "h3",
+               "_css_classes": "mts-ewp-title"
+              },
+              "elements": []
+             }
+            ]
+           },
+           {
+            "id": "55aee03",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "04",
+             "header_size": "div",
+             "_css_classes": "mts-ewp-num"
+            },
+            "elements": []
+           }
+          ]
+         },
+         {
+          "id": "5414958",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "row",
+           "css_classes": "mts-ewp-item mtp-ewp-item"
+          },
+          "elements": [
+           {
+            "id": "abed5eb",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+             "content_width": "full",
+             "flex_direction": "column",
+             "css_classes": "mts-ewp-bar"
+            },
+            "elements": []
+           },
+           {
+            "id": "0985ae3",
+            "elType": "widget",
+            "widgetType": "image",
+            "settings": {
+             "image": {
+              "id": 1268,
+              "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/12/svc-bars.png",
+              "alt": ""
+             },
+             "image_size": "full",
+             "_css_classes": "mts-ewp-ico"
+            },
+            "elements": []
+           },
+           {
+            "id": "7be2cf6",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+             "content_width": "full",
+             "flex_direction": "column",
+             "css_classes": "mts-ewp-text"
+            },
+            "elements": [
+             {
+              "id": "5ba9c76",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+               "title": "Data logging",
+               "header_size": "h3",
+               "_css_classes": "mts-ewp-title"
+              },
+              "elements": []
+             }
+            ]
+           },
+           {
+            "id": "6fc1cd4",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "05",
+             "header_size": "div",
+             "_css_classes": "mts-ewp-num"
+            },
+            "elements": []
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a715300",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "flex_direction": "column",
+   "css_classes": "mts mts-cta",
+   "_title": "CTA"
+  },
+  "elements": [
+   {
+    "id": "b759a09",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+     "content_width": "full",
+     "flex_direction": "column",
+     "css_classes": "mts-cta-wrap"
+    },
+    "elements": [
+     {
+      "id": "79c22bb",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "row",
+       "css_classes": "mts-cta-card"
+      },
+      "elements": [
+       {
+        "id": "b70d785",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "row",
+         "css_classes": "mts-cta-bars"
+        },
+        "elements": [
+         {
+          "id": "8ff24e9",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-cta-bar"
+          },
+          "elements": []
+         },
+         {
+          "id": "1f1c617",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-cta-bar"
+          },
+          "elements": []
+         },
+         {
+          "id": "633481e",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-cta-bar"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "ca6c5b7",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mts-cta-text"
+        },
+        "elements": [
+         {
+          "id": "4610f3a",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Talk to us about an EWP control system",
+           "header_size": "div",
+           "_css_classes": "mts-cta-title"
+          },
+          "elements": []
+         },
+         {
+          "id": "b3f2b36",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Feel free to contact our office for further information.",
+           "header_size": "div",
+           "_css_classes": "mts-cta-sub"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "567bf37",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "row",
+         "css_classes": "mts-cta-actions"
+        },
+        "elements": [
+         {
+          "id": "3461e73",
+          "elType": "widget",
+          "widgetType": "button",
+          "settings": {
+           "text": "Contact Us →",
+           "link": {
+            "url": "/contact/",
+            "is_external": "",
+            "nofollow": ""
+           },
+           "_css_classes": "mts-cta-btn"
+          },
+          "elements": []
+         },
+         {
+          "id": "2858fba",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "or call",
+           "header_size": "div",
+           "_css_classes": "mts-cta-or"
+          },
+          "elements": []
+         },
+         {
+          "id": "34124d8",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "03 9792 2243",
+           "header_size": "div",
+           "link": {
+            "url": "tel:0397922243",
+            "is_external": "",
+            "nofollow": ""
+           },
+           "_css_classes": "mts-cta-phone"
+          },
+          "elements": []
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]
