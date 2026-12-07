@@ -34,8 +34,6 @@ add_action( 'wp_enqueue_scripts', function () {
 	// Contact Us: built from Elementor widgets too; styles keyed on mtc-* classes.
 	wp_enqueue_style( 'microtec-contact', $uri . '/assets/css/mt-contact.css', [ 'microtec-guides' ], filemtime( $dir . '/assets/css/mt-contact.css' ) );
 	wp_enqueue_script( 'microtec-contact', $uri . '/assets/js/mt-contact.js', [], filemtime( $dir . '/assets/js/mt-contact.js' ), true );
-	// Service pages: built from Elementor widgets too; styles keyed on mts-* classes.
-	wp_enqueue_style( 'microtec-services', $uri . '/assets/css/mt-services.css', [ 'microtec-contact' ], filemtime( $dir . '/assets/css/mt-services.css' ) );
 }, 30 );
 
 // Load the brand CSS inside the Elementor editor preview too, so editing matches the front end.
