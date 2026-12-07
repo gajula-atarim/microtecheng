@@ -1,0 +1,830 @@
+[
+ {
+  "id": "192453f",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "flex_direction": "column",
+   "css_classes": "mts mts-hero mtp-hero",
+   "_title": "01 Services Hero"
+  },
+  "elements": [
+   {
+    "id": "232abbd",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+     "content_width": "full",
+     "flex_direction": "row",
+     "css_classes": "mts-hero-bars"
+    },
+    "elements": [
+     {
+      "id": "6f365d1",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mts-hero-bar"
+      },
+      "elements": []
+     },
+     {
+      "id": "bbae652",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mts-hero-bar"
+      },
+      "elements": []
+     },
+     {
+      "id": "5e03e51",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mts-hero-bar"
+      },
+      "elements": []
+     }
+    ]
+   },
+   {
+    "id": "d3d9fa1",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+     "content_width": "full",
+     "flex_direction": "row",
+     "css_classes": "mts-hero-inner"
+    },
+    "elements": [
+     {
+      "id": "7513e81",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mts-hero-text"
+      },
+      "elements": [
+       {
+        "id": "215e533",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+         "editor": "<p><a href=\"/\">Home</a><span>/</span><a href=\"/#services\">Our Services</a><span>/</span><strong>Electronic Repair Services</strong></p>",
+         "_css_classes": "mts-crumbs"
+        },
+        "elements": []
+       },
+       {
+        "id": "427d537",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+         "title": "Electronic Repair Services",
+         "header_size": "h1",
+         "_css_classes": "mts-title"
+        },
+        "elements": []
+       },
+       {
+        "id": "36eca78",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+         "editor": "<p>Microtec Engineering has been providing professional electronic repair services for plant and equipment since 2000.  We regularly repair electronic parts in mobile cranes, forestry machinery, excavators, load systems and control systems.  We provide component level repairs to all types of electronic systems with through hole and surface mount repair capabilities.</p>",
+         "_css_classes": "mts-intro"
+        },
+        "elements": []
+       }
+      ]
+     },
+     {
+      "id": "7f2c3b4",
+      "elType": "widget",
+      "widgetType": "image",
+      "settings": {
+       "image": {
+        "id": 105,
+        "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/10/repairs-board-hd.jpg",
+        "alt": "Electronic Repairs photo"
+       },
+       "image_size": "full",
+       "_css_classes": "mts-hero-img"
+      },
+      "elements": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "f29362c",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "flex_direction": "column",
+   "css_classes": "mts mts-photos",
+   "_title": "02 Repair services"
+  },
+  "elements": [
+   {
+    "id": "218be09",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+     "content_width": "full",
+     "flex_direction": "column",
+     "css_classes": "mts-section-inner"
+    },
+    "elements": [
+     {
+      "id": "5e5e8d4",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mts-head"
+      },
+      "elements": [
+       {
+        "id": "080b45d",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+         "title": "What we repair",
+         "header_size": "div",
+         "_css_classes": "mts-kicker"
+        },
+        "elements": []
+       },
+       {
+        "id": "0216b46",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+         "title": "Some of the electronic services we provide include:",
+         "header_size": "h2",
+         "_css_classes": "mts-h2"
+        },
+        "elements": []
+       }
+      ]
+     },
+     {
+      "id": "028cbfa",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "row",
+       "css_classes": "mts-cards"
+      },
+      "elements": [
+       {
+        "id": "d97d91c",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mts-card"
+        },
+        "elements": [
+         {
+          "id": "0031744",
+          "elType": "widget",
+          "widgetType": "image",
+          "settings": {
+           "image": {
+            "id": 101,
+            "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/10/pexels-photo-2136243.jpeg",
+            "alt": "Component level board repairs"
+           },
+           "image_size": "large",
+           "_css_classes": "mts-card-img"
+          },
+          "elements": []
+         },
+         {
+          "id": "90a2047",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "row",
+           "css_classes": "mts-card-text"
+          },
+          "elements": [
+           {
+            "id": "95de28a",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "01",
+             "header_size": "div",
+             "_css_classes": "mts-card-num"
+            },
+            "elements": []
+           },
+           {
+            "id": "7a6bf23",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "Component level board repairs",
+             "header_size": "h3",
+             "_css_classes": "mts-card-title"
+            },
+            "elements": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": "cd83e0d",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mts-card"
+        },
+        "elements": [
+         {
+          "id": "79470ad",
+          "elType": "widget",
+          "widgetType": "image",
+          "settings": {
+           "image": {
+            "id": 99,
+            "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/10/pexels-photo-14319099.jpeg",
+            "alt": "On site troubleshooting"
+           },
+           "image_size": "large",
+           "_css_classes": "mts-card-img"
+          },
+          "elements": []
+         },
+         {
+          "id": "aa737b5",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "row",
+           "css_classes": "mts-card-text"
+          },
+          "elements": [
+           {
+            "id": "ca28821",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "02",
+             "header_size": "div",
+             "_css_classes": "mts-card-num"
+            },
+            "elements": []
+           },
+           {
+            "id": "db84afe",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "On site troubleshooting",
+             "header_size": "h3",
+             "_css_classes": "mts-card-title"
+            },
+            "elements": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": "f28c4a4",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mts-card"
+        },
+        "elements": [
+         {
+          "id": "fb6dda5",
+          "elType": "widget",
+          "widgetType": "image",
+          "settings": {
+           "image": {
+            "id": 102,
+            "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/10/pexels-photo-33488902.jpeg",
+            "alt": "Load system sales and calibrations"
+           },
+           "image_size": "large",
+           "_css_classes": "mts-card-img"
+          },
+          "elements": []
+         },
+         {
+          "id": "5eebd1c",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "row",
+           "css_classes": "mts-card-text"
+          },
+          "elements": [
+           {
+            "id": "4957098",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "03",
+             "header_size": "div",
+             "_css_classes": "mts-card-num"
+            },
+            "elements": []
+           },
+           {
+            "id": "5024c66",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "Load system sales and calibrations",
+             "header_size": "h3",
+             "_css_classes": "mts-card-title"
+            },
+            "elements": []
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "2248c10",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mts-tags-box"
+      },
+      "elements": [
+       {
+        "id": "e34538a",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+         "title": "We regularly repair electronic parts in",
+         "header_size": "div",
+         "_css_classes": "mts-label"
+        },
+        "elements": []
+       },
+       {
+        "id": "99e4926",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "row",
+         "css_classes": "mts-tags"
+        },
+        "elements": [
+         {
+          "id": "aaaa83f",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Mobile cranes",
+           "header_size": "div",
+           "_css_classes": "mts-tag"
+          },
+          "elements": []
+         },
+         {
+          "id": "9f49214",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Forestry machinery",
+           "header_size": "div",
+           "_css_classes": "mts-tag"
+          },
+          "elements": []
+         },
+         {
+          "id": "44e20c0",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Excavators",
+           "header_size": "div",
+           "_css_classes": "mts-tag"
+          },
+          "elements": []
+         },
+         {
+          "id": "5f83711",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Load systems",
+           "header_size": "div",
+           "_css_classes": "mts-tag"
+          },
+          "elements": []
+         },
+         {
+          "id": "974e690",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Control systems",
+           "header_size": "div",
+           "_css_classes": "mts-tag"
+          },
+          "elements": []
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "0376e5c",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "flex_direction": "column",
+   "css_classes": "mts mts-panel",
+   "_title": "03 Job sheet"
+  },
+  "elements": [
+   {
+    "id": "2a13a51",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+     "content_width": "full",
+     "flex_direction": "row",
+     "css_classes": "mts-panel-inner"
+    },
+    "elements": [
+     {
+      "id": "a01ad0d",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "column",
+       "css_classes": "mts-panel-text"
+      },
+      "elements": [
+       {
+        "id": "b9f7ace",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+         "title": "Sending a repair",
+         "header_size": "div",
+         "_css_classes": "mts-kicker"
+        },
+        "elements": []
+       },
+       {
+        "id": "395d8ef",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+         "title": "Job Information Sheet",
+         "header_size": "h2",
+         "_css_classes": "mts-h2"
+        },
+        "elements": []
+       },
+       {
+        "id": "427c08b",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+         "editor": "<p>When sending us a component for repair please print off and fill in the following Job Information Sheet to send with your unit.</p>",
+         "_css_classes": "mts-lead"
+        },
+        "elements": []
+       },
+       {
+        "id": "549339a",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "row",
+         "css_classes": "mts-btn-row"
+        },
+        "elements": [
+         {
+          "id": "7cf3c98",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "row",
+           "css_classes": "mts-dl-btn",
+           "html_tag": "a",
+           "link": {
+            "url": "/contact/",
+            "is_external": "",
+            "nofollow": ""
+           }
+          },
+          "elements": [
+           {
+            "id": "463c7ac",
+            "elType": "widget",
+            "widgetType": "image",
+            "settings": {
+             "image": {
+              "id": 1262,
+              "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/12/service-download.png",
+              "alt": ""
+             },
+             "image_size": "full",
+             "_css_classes": "mts-dl-icon"
+            },
+            "elements": []
+           },
+           {
+            "id": "d3d2933",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+             "title": "Job Information Sheet",
+             "header_size": "div",
+             "_css_classes": "mts-dl-label"
+            },
+            "elements": []
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "9d15300",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "row",
+       "css_classes": "mts-sendto"
+      },
+      "elements": [
+       {
+        "id": "f079892",
+        "elType": "widget",
+        "widgetType": "image",
+        "settings": {
+         "image": {
+          "id": 1263,
+          "url": "https://microteceng.wsdfy.com/wp-content/uploads/2026/12/service-pin.png",
+          "alt": ""
+         },
+         "image_size": "full",
+         "_css_classes": "mts-sendto-icon"
+        },
+        "elements": []
+       },
+       {
+        "id": "e1ea062",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mts-sendto-text"
+        },
+        "elements": [
+         {
+          "id": "c300823",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Send to:",
+           "header_size": "div",
+           "_css_classes": "mts-label"
+          },
+          "elements": []
+         },
+         {
+          "id": "53048d8",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "16-18 Maxwell St, Dandenong South VIC 3175",
+           "header_size": "div",
+           "_css_classes": "mts-sendto-addr"
+          },
+          "elements": []
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "8fd30b3",
+  "elType": "container",
+  "isInner": false,
+  "settings": {
+   "content_width": "full",
+   "flex_direction": "column",
+   "css_classes": "mts mts-cta",
+   "_title": "CTA"
+  },
+  "elements": [
+   {
+    "id": "31ba14c",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+     "content_width": "full",
+     "flex_direction": "column",
+     "css_classes": "mts-cta-wrap"
+    },
+    "elements": [
+     {
+      "id": "4bbba2d",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+       "content_width": "full",
+       "flex_direction": "row",
+       "css_classes": "mts-cta-card"
+      },
+      "elements": [
+       {
+        "id": "15d9e2f",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "row",
+         "css_classes": "mts-cta-bars"
+        },
+        "elements": [
+         {
+          "id": "8f91070",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-cta-bar"
+          },
+          "elements": []
+         },
+         {
+          "id": "32d6636",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-cta-bar"
+          },
+          "elements": []
+         },
+         {
+          "id": "02855c9",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+           "content_width": "full",
+           "flex_direction": "column",
+           "css_classes": "mts-cta-bar"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "598f441",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "column",
+         "css_classes": "mts-cta-text"
+        },
+        "elements": [
+         {
+          "id": "7aeb771",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Need a component repaired or troubleshooting on site?",
+           "header_size": "div",
+           "_css_classes": "mts-cta-title"
+          },
+          "elements": []
+         },
+         {
+          "id": "156d798",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "Feel free to contact our office for further information.",
+           "header_size": "div",
+           "_css_classes": "mts-cta-sub"
+          },
+          "elements": []
+         }
+        ]
+       },
+       {
+        "id": "9754006",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+         "content_width": "full",
+         "flex_direction": "row",
+         "css_classes": "mts-cta-actions"
+        },
+        "elements": [
+         {
+          "id": "93ddd4a",
+          "elType": "widget",
+          "widgetType": "button",
+          "settings": {
+           "text": "Contact Us →",
+           "link": {
+            "url": "/contact/",
+            "is_external": "",
+            "nofollow": ""
+           },
+           "_css_classes": "mts-cta-btn"
+          },
+          "elements": []
+         },
+         {
+          "id": "331265b",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "or call",
+           "header_size": "div",
+           "_css_classes": "mts-cta-or"
+          },
+          "elements": []
+         },
+         {
+          "id": "22d4a86",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+           "title": "03 9792 2243",
+           "header_size": "div",
+           "link": {
+            "url": "tel:0397922243",
+            "is_external": "",
+            "nofollow": ""
+           },
+           "_css_classes": "mts-cta-phone"
+          },
+          "elements": []
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]

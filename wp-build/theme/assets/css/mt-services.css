@@ -80,3 +80,43 @@
 .mts .mts-cta-or .elementor-heading-title { font-size: 15px; color: #CDD1EC; }
 .mts .mts-cta-phone .elementor-heading-title, .mts .mts-cta-phone .elementor-heading-title a { color: #fff; font-weight: 700; font-size: 20px; text-decoration: none; }
 .mts .mts-cta-phone .elementor-heading-title a:hover { color: #fff; text-decoration: underline; }
+
+/* ---- Shared: a section frame with a heading row (ma86f95 / m3a688e) ---- */
+.mts .e-con.mts-section-inner { width: 100%; max-width: 1280px; margin: 0 auto; padding: clamp(64px, 8vw, 104px) clamp(16px, 4vw, 48px); display: flex; flex-direction: column; gap: 40px; }
+.mts .e-con.mts-head { display: flex; flex-direction: column; gap: 10px; }
+.mts .mts-label .elementor-heading-title { font-size: 13px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: #5B6478; }
+
+/* Photo cards (Electronic Repairs: what we repair) */
+.mts .e-con.mts-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 16px; }
+.mts .e-con.mts-card { position: relative; overflow: hidden; display: flex; flex-direction: column; border-radius: 16px; border: 1px solid #E1E5EC; background: #fff; transition: transform .3s, box-shadow .3s; }
+.mts .e-con.mts-card:hover { transform: translateY(-4px); box-shadow: rgba(59, 71, 156, .14) 0 18px 36px; }
+.mts .elementor-widget.mts-card-img { position: relative; aspect-ratio: 16 / 10; }
+.mts .mts-card-img :is(.elementor-widget-container, figure, a) { position: absolute; inset: 0; margin: 0; }
+.mts .mts-card-img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.mts .e-con.mts-card-text { display: flex; flex-direction: row; flex-wrap: nowrap; align-items: center; gap: 14px; padding: 20px 22px; }
+.mts .mts-card-text > .elementor-widget { width: auto; }
+.mts .mts-card-num .elementor-heading-title { font-family: 'Barlow Semi Condensed', sans-serif; font-weight: 700; font-size: 18px; color: #A3ABDB; }
+.mts .mts-card-title .elementor-heading-title { font-family: 'Barlow Semi Condensed', sans-serif; font-weight: 700; font-size: 23px; line-height: 1.15; color: #1F2766; }
+
+/* Tag pills in a grey box ("We regularly repair electronic parts in") */
+.mts .e-con.mts-tags-box { display: flex; flex-direction: column; gap: 12px; padding: 22px 24px; border-radius: 14px; background: #F2F4F7; }
+.mts .e-con.mts-tags { display: flex; flex-direction: row; flex-wrap: wrap; gap: 8px; }
+.mts .mts-tags > .elementor-widget { width: auto; }
+.mts .mts-tag .elementor-heading-title { display: inline-block; background: #fff; border: 1px solid #E1E5EC; border-radius: 999px; padding: 8px 16px; font-weight: 600; font-size: 14px; color: #3B479C; }
+
+/* Grey panel with text + download button beside a "Send to" card (Job Information Sheet) */
+.e-con.mts-panel { background: #F2F4F7; }
+.mts .e-con.mts-panel-inner { width: 100%; max-width: 1280px; margin: 0 auto; padding: clamp(64px, 8vw, 104px) clamp(16px, 4vw, 48px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr)); gap: 40px; align-items: center; }
+.mts .e-con.mts-panel-text { display: flex; flex-direction: column; gap: 18px; }
+.mts .e-con.mts-btn-row { display: flex; flex-direction: row; flex-wrap: wrap; gap: 12px; margin-top: 4px; }
+.mts .e-con.mts-dl-btn { display: flex; flex-direction: row; flex-wrap: nowrap; align-items: center; gap: 10px; width: auto; background: #3B479C; color: #fff; border-radius: 999px; padding: 14px 24px; text-decoration: none; }
+.mts .e-con.mts-dl-btn:hover { background: #2E3880; color: #fff; text-decoration: none; }
+.mts .mts-dl-btn > .elementor-widget { width: auto; }
+.mts :is(.mts-dl-icon, .mts-sendto-icon) :is(.elementor-widget-container, figure, a) { display: flex; margin: 0; }
+.mts .mts-dl-icon img { width: 17px; height: 17px; }
+.mts .mts-dl-label .elementor-heading-title { font-weight: 600; font-size: 15px; color: #fff; }
+.mts .e-con.mts-sendto { display: flex; flex-direction: row; flex-wrap: nowrap; gap: 18px; align-items: flex-start; padding: 28px; border-radius: 16px; background: #fff; border: 1px solid #E1E5EC; box-shadow: rgba(59, 71, 156, .08) 0 14px 30px; }
+.mts .elementor-widget.mts-sendto-icon { flex: none; width: 48px; height: 48px; border-radius: 12px; background: linear-gradient(135deg, #5562B8 0%, #3B479C 100%); display: flex; align-items: center; justify-content: center; }
+.mts .mts-sendto-icon img { width: 22px; height: 22px; }
+.mts .e-con.mts-sendto-text { display: flex; flex-direction: column; gap: 6px; flex: 1 1 auto; width: auto; min-width: 0; }
+.mts .mts-sendto-addr .elementor-heading-title { font-family: 'Barlow Semi Condensed', sans-serif; font-weight: 700; font-size: 26px; line-height: 1.15; color: #1F2766; }

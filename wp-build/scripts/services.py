@@ -14,6 +14,8 @@ from guides import Ids, con, w, heading, text
 
 U = 'https://microteceng.wsdfy.com/wp-content/uploads/'
 SHIELD = {'id': 1257, 'url': U + '2026/12/service-shield.png', 'alt': ''}
+DOWNLOAD = {'id': 1262, 'url': U + '2026/12/service-download.png', 'alt': ''}
+PIN = {'id': 1263, 'url': U + '2026/12/service-pin.png', 'alt': ''}
 PHONE, TEL = '03 9792 2243', 'tel:0397922243'
 
 
@@ -110,7 +112,77 @@ def design(ids):
     ]
 
 
-PAGES = {'design': design}
+def head(ids, kicker, title):
+    return con(ids, 'mts-head', [heading(ids, 'mts-kicker', kicker, 'div'), heading(ids, 'mts-h2', title, 'h2')])
+
+
+def photo_cards(ids, kicker, title, cards, tags_label, tags, section_title):
+    grid = con(ids, 'mts-cards', [
+        con(ids, 'mts-card', [
+            w(ids, 'image', 'mts-card-img', image=img, image_size='large'),
+            con(ids, 'mts-card-text', [
+                heading(ids, 'mts-card-num', f'{n:02d}', 'div'),
+                heading(ids, 'mts-card-title', name, 'h3'),
+            ], direction='row'),
+        ])
+        for n, (name, img) in enumerate(cards, 1)
+    ], direction='row')
+    box = con(ids, 'mts-tags-box', [
+        heading(ids, 'mts-label', tags_label, 'div'),
+        con(ids, 'mts-tags', [heading(ids, 'mts-tag', t, 'div') for t in tags], direction='row'),
+    ])
+    inner = con(ids, 'mts-section-inner', [head(ids, kicker, title), grid, box])
+    return con(ids, 'mts mts-photos', [inner], _title=section_title)
+
+
+def panel(ids, kicker, title, body, button, button_url, label, address, section_title):
+    text_col = con(ids, 'mts-panel-text', [
+        heading(ids, 'mts-kicker', kicker, 'div'),
+        heading(ids, 'mts-h2', title, 'h2'),
+        text(ids, 'mts-lead', f'<p>{body}</p>'),
+        con(ids, 'mts-btn-row', [
+            con(ids, 'mts-dl-btn', [
+                w(ids, 'image', 'mts-dl-icon', image=DOWNLOAD, image_size='full'),
+                heading(ids, 'mts-dl-label', button, 'div'),
+            ], direction='row', html_tag='a', link=link(button_url)),
+        ], direction='row'),
+    ])
+    card = con(ids, 'mts-sendto', [
+        w(ids, 'image', 'mts-sendto-icon', image=PIN, image_size='full'),
+        con(ids, 'mts-sendto-text', [
+            heading(ids, 'mts-label', label, 'div'),
+            heading(ids, 'mts-sendto-addr', address, 'div'),
+        ]),
+    ], direction='row')
+    inner = con(ids, 'mts-panel-inner', [text_col, card], direction='row')
+    return con(ids, 'mts mts-panel', [inner], _title=section_title)
+
+
+def repairs(ids):
+    return [
+        hero(ids, 'Electronic Repair Services',
+             'Microtec Engineering has been providing professional electronic repair services for plant and equipment '
+             'since 2000.  We regularly repair electronic parts in mobile cranes, forestry machinery, excavators, load '
+             'systems and control systems.  We provide component level repairs to all types of electronic systems with '
+             'through hole and surface mount repair capabilities.',
+             {'id': 105, 'url': U + '2026/10/repairs-board-hd.jpg', 'alt': 'Electronic Repairs photo'},
+             [('Home', '/'), ('Our Services', '/#services')]),
+        photo_cards(ids, 'What we repair', 'Some of the electronic services we provide include:', [
+            ('Component level board repairs', {'id': 101, 'url': U + '2026/10/pexels-photo-2136243.jpeg', 'alt': 'Component level board repairs'}),
+            ('On site troubleshooting', {'id': 99, 'url': U + '2026/10/pexels-photo-14319099.jpeg', 'alt': 'On site troubleshooting'}),
+            ('Load system sales and calibrations', {'id': 102, 'url': U + '2026/10/pexels-photo-33488902.jpeg', 'alt': 'Load system sales and calibrations'}),
+        ], 'We regularly repair electronic parts in',
+            ['Mobile cranes', 'Forestry machinery', 'Excavators', 'Load systems', 'Control systems'], '02 Repair services'),
+        panel(ids, 'Sending a repair', 'Job Information Sheet',
+              'When sending us a component for repair please print off and fill in the following Job Information Sheet '
+              'to send with your unit.', 'Job Information Sheet', '/contact/',
+              'Send to:', '16-18 Maxwell St, Dandenong South VIC 3175', '03 Job sheet'),
+        cta(ids, 'Need a component repaired or troubleshooting on site?',
+            'Feel free to contact our office for further information.'),
+    ]
+
+
+PAGES = {'design': design, 'repairs': repairs}
 
 if __name__ == '__main__':
     key = sys.argv[1] if len(sys.argv) > 1 else 'design'
