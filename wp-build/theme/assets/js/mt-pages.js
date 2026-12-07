@@ -4,6 +4,8 @@
  * progress bar), pausing while the pointer is over the list.
  * Homepage: hero slides (5s), component categories (arrows + auto 5s), services slider (5s, 2-up from
  * 760px), "Why choose Microtec" highlight (3.5s) and industry tiles (3.5s), as in the design.
+ * Works on the design's HTML and on the native Elementor build (wp-build/scripts/home.py), where text
+ * and photos sit inside widget markup and the slide captions / categories are read from the page.
  */
 ( function () {
 	'use strict';
@@ -36,6 +38,14 @@
 		list.addEventListener( 'mouseleave', start );
 	}
 
+	// Native Elementor widgets wrap their text / image: work on the innermost element.
+	function leaf( el ) {
+		return el && ( el.querySelector( '.elementor-heading-title, p, img' ) || el );
+	}
+	function txt( el ) {
+		return el ? leaf( el ).textContent.trim() : '';
+	}
+
 	// Mark one item of a group active.
 	function activate( items, i ) {
 		items.forEach( function ( el, n ) { el.classList.toggle( 'is-active', n === i ); } );
@@ -51,7 +61,10 @@
 		var bgs = hero.querySelectorAll( '.mtp-cyc-hero-bg' ),
 			cards = hero.querySelectorAll( '.mtp-cyc-hero-card' ),
 			tabs = hero.querySelectorAll( '.mtp-cyc-hero-tab' ),
-			slides = JSON.parse( hero.getAttribute( 'data-slides' ) || '[]' ),
+			// Captions: the design's data-slides, or each tab's caption lines (native build).
+			slides = JSON.parse( hero.getAttribute( 'data-slides' ) || 'null' ) || [].map.call( tabs, function ( tab ) {
+				return { cap: txt( tab.querySelector( '.mtp-hero-tab-cap' ) ), link: txt( tab.querySelector( '.mtp-hero-tab-link' ) ) };
+			} ),
 			cap = hero.querySelector( '.mtp-hero-cap' ),
 			link = hero.querySelector( '.mtp-hero-link' ),
 			count = hero.querySelector( '.mtp-hero-count' ),
@@ -64,10 +77,10 @@
 			activate( [].slice.call( cards ), current );
 			activate( [].slice.call( tabs ), current );
 			if ( slides[ current ] ) {
-				if ( cap ) cap.textContent = slides[ current ].cap;
-				if ( link ) link.textContent = slides[ current ].link;
+				if ( cap ) leaf( cap ).textContent = slides[ current ].cap;
+				if ( link ) leaf( link ).textContent = slides[ current ].link;
 			}
-			if ( count ) count.textContent = '0' + ( current + 1 ) + ' / 0' + bgs.length;
+			if ( count ) leaf( count ).textContent = '0' + ( current + 1 ) + ' / 0' + bgs.length;
 		}
 		function start() {
 			if ( reduced ) return;
@@ -81,10 +94,25 @@
 	}
 
 	function initCategories( grid ) {
-		var cats = JSON.parse( grid.getAttribute( 'data-cats' ) || '[]' ),
-			cards = grid.querySelectorAll( '.mtp-cat-card' ),
+		var cats = JSON.parse( grid.getAttribute( 'data-cats' ) || 'null' ),
+			cards = [].slice.call( grid.querySelectorAll( '.mtp-cat-card' ) ),
 			dots = [].slice.call( grid.querySelectorAll( '.mtp-cyc-cat-dot' ) ),
 			start = 0;
+		if ( ! cats ) {
+			// Native build: every category is a card on the page; spare cards (.mtp-cat-spare) are
+			// hidden and only take their turn in the rotation.
+			cats = cards.map( function ( card ) {
+				var img = leaf( card.querySelector( '.mtp-cat-img' ) );
+				return {
+					name: txt( card.querySelector( '.mtp-cat-name' ) ),
+					desc: txt( card.querySelector( '.mtp-cat-desc' ) ),
+					url: card.getAttribute( 'href' ),
+					img: img && img.getAttribute( 'src' ),
+					srcset: img && img.getAttribute( 'srcset' )
+				};
+			} );
+			cards = cards.filter( function ( card ) { return ! card.classList.contains( 'mtp-cat-spare' ); } );
+		}
 		if ( ! cats.length || ! cards.length ) return;
 		// Arrows move two cards at a time; with an odd number of categories they move one, so
 		// every category gets its turn. One dot per stop.
@@ -104,13 +132,17 @@
 		function render() {
 			cards.forEach( function ( card, i ) {
 				var c = cats[ ( start + i ) % cats.length ],
-					img = card.querySelector( '.mtp-cat-img' ),
+					img = leaf( card.querySelector( '.mtp-cat-img' ) ),
 					name = card.querySelector( '.mtp-cat-name' ),
 					desc = card.querySelector( '.mtp-cat-desc' );
 				if ( c.url ) card.setAttribute( 'href', c.url );
-				if ( img ) { img.src = c.img; img.alt = c.name; }
-				if ( name ) name.textContent = c.name;
-				if ( desc ) desc.textContent = c.desc;
+				if ( img ) {
+					if ( c.srcset ) img.setAttribute( 'srcset', c.srcset ); else img.removeAttribute( 'srcset' );
+					img.src = c.img;
+					img.alt = c.name;
+				}
+				if ( name ) leaf( name ).textContent = c.name;
+				if ( desc ) leaf( desc ).textContent = c.desc;
 				card.classList.remove( 'is-swapping' );
 				void card.offsetWidth;
 				card.classList.add( 'is-swapping' );
