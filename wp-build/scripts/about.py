@@ -38,7 +38,7 @@ DETAILS = [  # label, text editor html, icon
     ('Email', '<p>Please fill in the form on the <a href="/contact/">contact us page</a><br>or<br>'
               '<a href="mailto:enquiries@microteceng.com.au">enquiries@microteceng.com.au</a></p>', icon(1248, 'mail')),
     ('Accounts', f'<p><a class="mta-strong" href="tel:0397922243">03 9792 2243</a></p><p>{INTL}</p>', icon(1249, 'accounts')),
-    ('Company', '<p>ACN: 103 309 253<br>ABN: 26 103 309 253</p>', icon(1250, 'company')),
+    ('Company', '<p>ABN: 26 103 309 253</p>', icon(1250, 'company')),
 ]
 
 

@@ -1417,7 +1417,7 @@
               "elType": "widget",
               "widgetType": "text-editor",
               "settings": {
-               "editor": "<p>ACN: 103 309 253<br>ABN: 26 103 309 253</p>",
+               "editor": "<p>ABN: 26 103 309 253</p>",
                "_css_classes": "mta-row-value"
               },
               "elements": []

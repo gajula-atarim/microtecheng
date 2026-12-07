@@ -103,7 +103,6 @@ def details(ids):
             for icon, label, value in rows
         ]),
         con(ids, 'mtc-pills', [
-            heading(ids, 'mtc-pill', 'ACN: 103 309 253', 'div'),
             heading(ids, 'mtc-pill', 'ABN: 26 103 309 253', 'div'),
         ], direction='row'),
     ])
