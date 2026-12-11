@@ -708,7 +708,7 @@ add_action( 'wp_footer', function () {
 		echo $link( wc_get_account_endpoint_url( 'edit-address' ), 'address', 'Addresses' );
 		echo $link( wc_get_account_endpoint_url( 'edit-account' ), 'account', 'Account details' );
 		echo '<hr>';
-		echo $link( wc_logout_url(), 'logout', 'Log out' );
+		echo $link( wc_get_account_endpoint_url( 'customer-logout' ), 'logout', 'Log out' );
 	} else {
 		echo $link( $acct, 'login', 'Log in' );
 		if ( 'yes' === get_option( 'woocommerce_enable_myaccount_registration' ) ) {
