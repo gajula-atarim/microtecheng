@@ -1,0 +1,46 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Archivo,Inter,sans-serif;color:#1E2433;background:#fff}
+.stage{position:relative;overflow:hidden}
+.stage>img.bg{display:block}
+.dd{position:absolute;background:#fff;border:1px solid #E1E5EC;border-radius:20px;box-shadow:0 14px 30px rgba(59,71,156,.12),0 2px 6px rgba(30,36,51,.08);padding:8px;font:400 15px/1.3 Archivo,sans-serif;z-index:5}
+.dd::before{content:'';position:absolute;top:-7px;width:12px;height:12px;background:#fff;border-left:1px solid #E1E5EC;border-top:1px solid #E1E5EC;transform:rotate(45deg)}
+.dd .who{padding:10px 12px 8px;font-size:13px;color:#4A5266}
+.dd .who b{display:block;font:700 16px/1.25 Archivo,sans-serif;color:#1F2766;margin-top:2px}
+.dd a{display:flex;align-items:center;gap:10px;padding:9px 12px;border-radius:12px;color:#1E2433;text-decoration:none}
+.dd a svg{width:18px;height:18px;flex:none;stroke:#3B479C;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.dd a.on{background:#F2F4F7;color:#3B479C}
+.dd hr{border:0;border-top:1px solid #E1E5EC;margin:6px 4px}
+.dd .btn{justify-content:center;background:#3B479C;color:#fff;font-weight:600;border-radius:999px;margin:4px 4px 2px}
+.dd .btn2{justify-content:center;border:1px solid #A3ABDB;color:#3B479C;font-weight:600;border-radius:999px;margin:6px 4px 4px}
+.tag{position:absolute;background:#FFE14D;color:#1E2433;font:700 13px/1.2 Inter,sans-serif;padding:6px 10px;border-radius:8px;box-shadow:0 4px 10px rgba(0,0,0,.15);z-index:6}
+/* account page */
+.page{background:#F2F4F7;padding:56px clamp(16px,4vw,48px) 80px}
+.wrap{max-width:1184px;margin:0 auto}
+.crumbs{font:400 14px Inter,sans-serif;color:#4A5266;margin-bottom:10px}
+.crumbs b{color:#1F2766;font-weight:600}
+h1{font:700 clamp(36px,4vw,52px)/1 'Barlow Semi Condensed',sans-serif;color:#1F2766;text-transform:uppercase;margin-bottom:28px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.card{background:#fff;border:1px solid #E1E5EC;border-radius:16px;padding:28px;box-shadow:0 12px 30px rgba(59,71,156,.06)}
+.card h2{font:700 26px/1.1 'Barlow Semi Condensed',sans-serif;color:#1F2766;margin-bottom:6px}
+.card p.s{font:400 14.5px/1.6 Inter,sans-serif;color:#4A5266;margin-bottom:18px}
+label{display:block;font:600 14px Inter,sans-serif;color:#1F2766;margin:14px 0 6px}
+label i{color:#C3271C;font-style:normal}
+.in{height:46px;border:1px solid #C9CEDB;border-radius:10px;background:#fff}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:18px;font:400 14px Inter,sans-serif;color:#4A5266}
+.pb{display:inline-flex;align-items:center;justify-content:center;height:48px;padding:0 28px;border-radius:999px;background:#3B479C;color:#fff;font:700 15px Inter,sans-serif}
+.lnk{color:#3B479C;font:600 14px Inter,sans-serif;text-decoration:underline}
+.note{font:400 13.5px/1.6 Inter,sans-serif;color:#4A5266;margin-top:14px}
+.acct{display:grid;grid-template-columns:270px 1fr;gap:24px;align-items:start}
+.nav{background:#fff;border:1px solid #E1E5EC;border-radius:16px;padding:10px}
+.nav a{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:12px;font:500 15px Inter,sans-serif;color:#1E2433;text-decoration:none}
+.nav a svg{width:18px;height:18px;stroke:#3B479C;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.nav a.on{background:#3B479C;color:#fff}.nav a.on svg{stroke:#fff}
+.nav a.new{box-shadow:inset 0 0 0 2px #FFE14D}
+.nav hr{border:0;border-top:1px solid #E1E5EC;margin:6px 8px}
+.dash p{font:400 15.5px/1.7 Inter,sans-serif;color:#1E2433;margin-bottom:14px}
+.dash p a{color:#3B479C;font-weight:600}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:8px}
+.tile{border:1px solid #E1E5EC;border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:6px}
+.tile b{font:700 18px 'Barlow Semi Condensed',sans-serif;color:#1F2766}
+.tile span{font:400 13.5px/1.5 Inter,sans-serif;color:#4A5266}
+@media(max-width:700px){.cols,.acct,.tiles{grid-template-columns:1fr}.page{padding:28px 16px 48px}.card{padding:20px}}
