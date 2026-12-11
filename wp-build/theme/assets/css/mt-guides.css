@@ -299,3 +299,33 @@ body:has(.mtg-hero) #masthead { margin-bottom: -98px; position: relative; z-inde
 	.mtb-step.is-done .mtb-stext p { color: #1F2766; }
 	.mtb-alldone { display: none !important; }
 }
+
+/* ---- Legal pages (Privacy, Terms of Use, Trading Terms, Returns, Security): wp-build/scripts/legal.py ----
+   Same hero, card and call to action as the guides; one Heading + Text Editor per section. */
+.mtl-hero .e-con.mtg-hero-text { flex-basis: 100%; max-width: 860px; }
+.e-con.mtg-wrap.mtl-wrap { max-width: 960px; }
+.e-con.mtl-body { --gap: 0px; --row-gap: 0px; --padding-top: clamp(8px, 2vw, 14px); --padding-bottom: clamp(8px, 2vw, 14px); }
+.e-con.mtl-sec { --gap: 12px; --row-gap: 12px; --padding-top: clamp(20px, 2.6vw, 28px); --padding-bottom: clamp(20px, 2.6vw, 28px); }
+.e-con.mtl-sec + .e-con.mtl-sec { border-top: 1px solid #EEF0F4; }
+.mtl-h .elementor-heading-title { margin: 0; font-size: clamp(20px, 2vw, 24px); line-height: 1.2; color: #1F2766; text-wrap: pretty; }
+.mtl-text :is(p, li) { font-size: 15.5px; line-height: 1.7; color: #1E2433; text-wrap: pretty; }
+.mtl-text :is(p, ul) + :is(p, ul) { margin-top: 12px; }
+.mtl-text ul { padding-left: 22px; list-style: disc; }
+.mtl-text li + li { margin-top: 6px; }
+.mtl-text li::marker { color: #3B479C; }
+.mtl-text a { color: #3B479C; font-weight: 600; }
+.mtl-text strong { color: #1F2766; }
+/* Numbered clauses (2.1) and sub-clauses ((a)) with a hanging indent */
+.mtl-text .mtl-n { display: inline-block; font-weight: 700; color: #3B479C; }
+.mtl-text p.mtl-cl { padding-left: 52px; text-indent: -52px; }
+.mtl-text p.mtl-cl .mtl-n { min-width: 52px; text-indent: 0; }
+.mtl-text p.mtl-sub { padding-left: 92px; text-indent: -40px; }
+.mtl-text p.mtl-sub .mtl-n { min-width: 40px; text-indent: 0; }
+.mtl-text p.mtl-cont { padding-left: 52px; }
+.mtl-text :is(p.mtl-sub, p.mtl-cont) + :is(p.mtl-sub, p.mtl-cont), .mtl-text p.mtl-cl + p.mtl-sub { margin-top: 8px; }
+@media (max-width: 600px) {
+	.mtl-text p.mtl-cl, .mtl-text p.mtl-sub, .mtl-text p.mtl-cont { text-indent: 0; }
+	.mtl-text p.mtl-cl { padding-left: 0; }
+	.mtl-text p.mtl-sub, .mtl-text p.mtl-cont { padding-left: 18px; }
+	.mtl-text p :is(.mtl-n) { min-width: 0 !important; margin-right: 6px; }
+}
