@@ -194,17 +194,35 @@ add_action( 'wp_loaded', function () {
 	mtf_back( $back, 'Thanks. We&rsquo;ll email ' . esc_html( $email ) . ' when ' . esc_html( $product->get_name() ) . ' is back in stock.' );
 }, 20 );
 
-// Back in stock: queue the emails (a variable product's own status follows its options).
-add_action( 'woocommerce_product_set_stock_status', function ( $product_id, $status ) {
-	if ( 'instock' !== $status || ! mtn_list( $product_id ) ) {
+// Back in stock: queue the emails, once per product.
+function mtn_queue( $product_id ) {
+	$product_id = (int) $product_id;
+	if ( ! $product_id || ! mtn_list( $product_id ) ) {
 		return;
 	}
 	if ( function_exists( 'as_enqueue_async_action' ) ) {
-		as_enqueue_async_action( 'mtn_send', [ (int) $product_id ], 'microtec' );
+		if ( ! function_exists( 'as_has_scheduled_action' ) || ! as_has_scheduled_action( 'mtn_send', [ $product_id ], 'microtec' ) ) {
+			as_enqueue_async_action( 'mtn_send', [ $product_id ], 'microtec' );
+		}
 	} else {
-		do_action( 'mtn_send', (int) $product_id );
+		do_action( 'mtn_send', $product_id );
+	}
+}
+add_action( 'woocommerce_product_set_stock_status', function ( $product_id, $status ) {
+	if ( 'instock' === $status ) {
+		mtn_queue( $product_id );
 	}
 }, 10, 2 );
+// An option of a variable product coming back: the list is kept on the parent product.
+add_action( 'woocommerce_variation_set_stock_status', function ( $variation_id, $status, $variation = null ) {
+	if ( 'instock' !== $status ) {
+		return;
+	}
+	$parent = $variation instanceof WC_Product ? $variation->get_parent_id() : wp_get_post_parent_id( $variation_id );
+	if ( $parent ) {
+		mtn_queue( $parent );
+	}
+}, 10, 3 );
 
 // Sends up to 40 emails a run; queues another run for the rest.
 add_action( 'mtn_send', function ( $product_id ) {
