@@ -267,7 +267,7 @@ add_action( 'mtn_send', function ( $product_id ) {
 	} else {
 		delete_post_meta( $product_id, '_mt_stock_notify' );
 	}
-	$sent = (array) get_post_meta( $product_id, '_mt_stock_notify_sent', true );
+	$sent = array_filter( (array) get_post_meta( $product_id, '_mt_stock_notify_sent', true ) );
 	$sent = array_slice( array_merge( $sent, [ time() . ':' . count( $batch ) ] ), -20 );
 	update_post_meta( $product_id, '_mt_stock_notify_sent', $sent );
 } );
