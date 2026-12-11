@@ -658,3 +658,138 @@ add_filter( 'woocommerce_add_to_cart_fragments', function ( $fragments ) {
 	$fragments['span.mt-cart-count'] = '<span class="mt-cart-count">' . (int) WC()->cart->get_cart_contents_count() . '</span>';
 	return $fragments;
 } );
+/* =====================================================================================
+ * My account: header dropdown, Wishlist in the account menu, and the account page layout.
+ * Styles in assets/css/mt-account.css, dropdown behaviour in assets/js/mt-account.js.
+ * ===================================================================================== */
+
+add_action( 'wp_enqueue_scripts', function () {
+	$dir = get_stylesheet_directory();
+	$uri = get_stylesheet_directory_uri();
+	wp_enqueue_style( 'microtec-account', $uri . '/assets/css/mt-account.css', [ 'microtec' ], filemtime( $dir . '/assets/css/mt-account.css' ) );
+	wp_enqueue_script( 'microtec-account', $uri . '/assets/js/mt-account.js', [], filemtime( $dir . '/assets/js/mt-account.js' ), true );
+}, 45 );
+
+// Line icons (24px viewBox, stroked) shared by the dropdown and the dashboard.
+function microtec_account_icon( $name ) {
+	$paths = [
+		'login'    => '<path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><path d="M10 17l5-5-5-5"/><path d="M15 12H3"/>',
+		'register' => '<circle cx="9" cy="8" r="4"/><path d="M2 21c1.2-3.6 3.8-5.5 7-5.5s5.8 1.9 7 5.5"/><path d="M19 8v6M16 11h6"/>',
+		'home'     => '<path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/>',
+		'orders'   => '<path d="M21 8l-9-5-9 5 9 5 9-5z"/><path d="M3 8v8l9 5 9-5V8"/><path d="M12 13v8"/>',
+		'wishlist' => '<path d="M12 20s-7.5-4.6-9.3-9.2C1.6 7.9 3.5 4.5 7 4.5c2.1 0 3.7 1.2 5 3 1.3-1.8 2.9-3 5-3 3.5 0 5.4 3.4 4.3 6.3C19.5 15.4 12 20 12 20z"/>',
+		'address'  => '<path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>',
+		'account'  => '<circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/>',
+		'track'    => '<path d="M2 6h11v10H2z"/><path d="M13 9h4l4 4v3h-8"/><circle cx="6.5" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/>',
+		'logout'   => '<path d="M9 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/>',
+	];
+	return '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">' . ( $paths[ $name ] ?? '' ) . '</svg>';
+}
+
+// The dropdown markup, printed once in the footer; mt-account.js moves it under the header
+// account icon (.mt-header-icon). Logged-in visitors see their account links, others log in /
+// register links.
+add_action( 'wp_footer', function () {
+	if ( ! function_exists( 'wc_get_page_permalink' ) ) {
+		return;
+	}
+	$acct = wc_get_page_permalink( 'myaccount' );
+	$link = function ( $url, $icon, $label ) {
+		return sprintf( '<a href="%s" role="menuitem">%s<span>%s</span></a>', esc_url( $url ), microtec_account_icon( $icon ), esc_html( $label ) );
+	};
+	echo '<div class="mt-acct-dd" id="mt-acct-dd" hidden><div class="mt-acct-dd__panel" role="menu" aria-label="My account">';
+	if ( is_user_logged_in() ) {
+		$user = wp_get_current_user();
+		$name = trim( $user->first_name . ' ' . $user->last_name );
+		echo '<div class="mt-acct-dd__who">Signed in as<b>' . esc_html( '' !== $name ? $name : $user->display_name ) . '</b></div><hr>';
+		echo $link( $acct, 'home', 'Account home' );
+		echo $link( wc_get_account_endpoint_url( 'orders' ), 'orders', 'Orders' );
+		echo $link( get_permalink( 1033 ), 'wishlist', 'Wishlist' );
+		echo $link( wc_get_account_endpoint_url( 'edit-address' ), 'address', 'Addresses' );
+		echo $link( wc_get_account_endpoint_url( 'edit-account' ), 'account', 'Account details' );
+		echo '<hr>';
+		echo $link( wc_logout_url(), 'logout', 'Log out' );
+	} else {
+		echo $link( $acct, 'login', 'Log in' );
+		if ( 'yes' === get_option( 'woocommerce_enable_myaccount_registration' ) ) {
+			echo $link( $acct . '#mt-register', 'register', 'Register' );
+		}
+		echo '<hr>';
+		echo $link( get_permalink( 1033 ), 'wishlist', 'Wishlist' );
+		echo $link( wc_get_account_endpoint_url( 'orders' ), 'track', 'Track order' );
+	}
+	echo '</div></div>';
+}, 5 );
+
+// Account menu: Wishlist after Orders, linking to the wishlist page.
+add_filter( 'woocommerce_account_menu_items', function ( $items ) {
+	$out = [];
+	foreach ( $items as $key => $label ) {
+		$out[ $key ] = $label;
+		if ( 'orders' === $key ) {
+			$out['wishlist'] = 'Wishlist';
+		}
+	}
+	if ( ! isset( $out['wishlist'] ) ) {
+		$out = array_slice( $out, 0, 1, true ) + [ 'wishlist' => 'Wishlist' ] + array_slice( $out, 1, null, true );
+	}
+	return $out;
+}, 20 );
+add_filter( 'woocommerce_get_endpoint_url', function ( $url, $endpoint ) {
+	return 'wishlist' === $endpoint ? get_permalink( 1033 ) : $url;
+}, 10, 2 );
+
+// Account page heading: breadcrumb + title printed inside the account area (the theme's plain
+// page title is hidden on account pages).
+add_filter( 'hello_elementor_page_title', function ( $show ) {
+	return ( function_exists( 'is_account_page' ) && is_account_page() ) ? false : $show;
+} );
+function microtec_account_heading() {
+	static $done = false;
+	if ( $done ) {
+		return;
+	}
+	$done  = true;
+	$acct  = wc_get_page_permalink( 'myaccount' );
+	$title = get_the_title();
+	$here  = ( is_wc_endpoint_url() && 'My account' !== $title ) ? $title : '';
+	echo '<div class="mt-acct-head"><nav class="mt-acct-crumbs" aria-label="Breadcrumb"><a href="' . esc_url( home_url( '/' ) ) . '">Home</a> / ';
+	echo $here ? '<a href="' . esc_url( $acct ) . '">My account</a> / <b>' . esc_html( $here ) . '</b>' : '<b>My account</b>';
+	echo '</nav><h1 class="mt-acct-title">' . esc_html( $here ? $here : 'My account' ) . '</h1></div>';
+}
+foreach ( [ 'woocommerce_before_customer_login_form', 'woocommerce_before_account_navigation', 'woocommerce_before_lost_password_form', 'woocommerce_before_reset_password_form' ] as $hook ) {
+	add_action( $hook, 'microtec_account_heading', 1 );
+}
+// Lost-password confirmation has no "before" hook of its own.
+add_action( 'woocommerce_before_lost_password_confirmation_message', 'microtec_account_heading', 1 );
+
+// Log in / Register cards: a short line under each heading, and an anchor for the dropdown's
+// Register link.
+add_action( 'woocommerce_login_form_start', function () {
+	if ( is_account_page() ) {
+		echo '<p class="mt-acct-sub">Already have an account? Log in to see your orders and details.</p>';
+	}
+} );
+add_action( 'woocommerce_register_form_start', function () {
+	echo '<span id="mt-register" class="mt-acct-anchor"></span><p class="mt-acct-sub">New customer? Create an account to track orders and check out faster.</p>';
+} );
+add_filter( 'gettext', function ( $text, $original, $domain ) {
+	if ( 'woocommerce' === $domain && 'Login' === $original && function_exists( 'is_account_page' ) && is_account_page() && ! is_user_logged_in() ) {
+		return 'Log in';
+	}
+	return $text;
+}, 10, 3 );
+
+// Dashboard: shortcut tiles under WooCommerce's welcome text.
+add_action( 'woocommerce_account_dashboard', function () {
+	$tiles = [
+		[ wc_get_account_endpoint_url( 'orders' ), 'orders', 'Orders', 'View and track your orders' ],
+		[ get_permalink( 1033 ), 'wishlist', 'Wishlist', 'Products you have saved' ],
+		[ wc_get_account_endpoint_url( 'edit-address' ), 'address', 'Addresses', 'Billing and shipping' ],
+	];
+	echo '<div class="mt-acct-tiles">';
+	foreach ( $tiles as $t ) {
+		printf( '<a class="mt-acct-tile" href="%s">%s<b>%s</b><span>%s</span></a>', esc_url( $t[0] ), microtec_account_icon( $t[1] ), esc_html( $t[2] ), esc_html( $t[3] ) );
+	}
+	echo '</div>';
+} );
