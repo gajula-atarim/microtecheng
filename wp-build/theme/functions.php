@@ -522,7 +522,7 @@ function microtec_old_site_target( $path ) {
 	];
 	$categories = [
 		'cobo' => 'cobo-components', 'cobo-components' => 'cobo-components', 'hetronic' => 'hetronic',
-		'hydraulic-parts' => 'hydraulic-parts', 'kato-parts' => 'kato-parts', 'lcds' => 'lcds',
+		'kato-parts' => 'kato-parts', 'lcds' => 'lcds',
 		'level-bubbles' => 'level-bubbles', 'miscellaneous-crane-parts' => 'misc-crane-parts',
 		'overlays' => 'overlays', 'tadano-parts' => 'tadano-parts',
 		'external-warning-lights-accessories' => 'warning-lights-accessories',
@@ -531,8 +531,20 @@ function microtec_old_site_target( $path ) {
 		'page/design-services' => 111, 'page/radio-control-systems' => 355, 'page/system-intergration' => 354,
 		'page/system-integration' => 354, 'page/bronto-lcd-display-keypad-overlay-replacement' => 757,
 		'page/tadano-cranes-technical-information' => 756, 'page/job-information-sheet' => 52,
-		'page/external-warning-light-and-light-control-module-mk' => 51, 'page/about-us' => 49,
+		'page/external-warning-light-and-light-control-module-mk' => 759, 'page/about-us' => 49,
+		'page/external-warning-light-and-light-control-module-mk/~-118' => 758,
 		'page/contact-us' => 52,
+		'page/electronic-repair-services' => 112, 'page/forklift-weighing-system' => 115,
+		'page/front-end-loader-and-excavator-weighing-systems' => 114,
+		// Services the client no longer offers (Elevated Work Platform, crane hire): the home page.
+		'page/elevated-work-platform-control-systems' => 48, 'page/hire-maeda-crawler-crane' => 48,
+		// Hydraulic parts were dropped from the range: the products page.
+		'hydraulic-parts' => 8,
+		'about_us' => 49, 'contact-us' => 52, 'contact_us' => 52,
+		'page' => 52, 'page/map' => 52, // old "Company Details" and "Map" links
+		'_mycart' => 9,
+		'assets/files/2025_1 microtec new job checklist.pdf' => 52,
+		'assets/files/new job check list pdf.pdf' => 52,
 	];
 	if ( isset( $products[ $path ] ) ) {
 		return get_permalink( $products[ $path ] );
@@ -548,6 +560,10 @@ function microtec_old_site_target( $path ) {
 	}
 	if ( isset( $pages[ $path ] ) ) {
 		return get_permalink( $pages[ $path ] );
+	}
+	// Old account area (/_myacct, /_myacct/login, /_myacct/nr_track_order …): My account, or the wishlist.
+	if ( '_myacct' === $path || 0 === strpos( $path, '_myacct/' ) ) {
+		return get_permalink( false !== strpos( $path, 'wishlist' ) ? 1033 : 11 );
 	}
 	// Neto's short product addresses: /~266 or /some-name~266 (266 = the product's SKU).
 	if ( preg_match( '/~(\d+)$/', $path, $m ) ) {
