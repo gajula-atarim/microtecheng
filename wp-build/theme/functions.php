@@ -543,6 +543,9 @@ function microtec_old_site_target( $path ) {
 		'about_us' => 49, 'contact-us' => 52, 'contact_us' => 52,
 		'page' => 52, 'page/map' => 52, // old "Company Details" and "Map" links
 		'_mycart' => 9,
+		// Legal pages
+		'privacy_policy' => 3, 'terms_of_use' => 1364, 'page/trading-terms-conditions' => 1366,
+		'returns_policy' => 12, 'security_policy' => 1370,
 		'assets/files/2025_1 microtec new job checklist.pdf' => 52,
 		'assets/files/new job check list pdf.pdf' => 52,
 	];
