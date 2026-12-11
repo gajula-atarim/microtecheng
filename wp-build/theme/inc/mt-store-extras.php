@@ -287,3 +287,11 @@ add_action( 'add_meta_boxes_product', function () {
 		echo '</ul>';
 	}, 'product', 'side', 'default' );
 } );
+
+// PDF invoices (PDF Invoices & Packing Slips plugin): Australian GST law needs the words "Tax Invoice" on the document.
+add_filter( 'wpo_wcpdf_document_title', function ( $title, $document = null ) {
+	if ( is_object( $document ) && is_callable( [ $document, 'get_type' ] ) && 'invoice' === $document->get_type() ) {
+		return 'Tax Invoice';
+	}
+	return $title;
+}, 10, 2 );
