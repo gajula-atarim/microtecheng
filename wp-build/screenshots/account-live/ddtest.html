@@ -1,0 +1,334 @@
+<html><head><style>body{margin:0}.e-con.mt-header-bar{position:relative;display:flex;justify-content:flex-end;padding:20px 100px;background:#eee}.mt-header-actions{display:flex;gap:10px}.elementor-widget{position:relative}.mt-header-icon .elementor-icon{display:flex;width:42px;height:42px}/*
+ * Microtec Engineering — My account: the header account dropdown (every page) and the
+ * My account pages (log in / register, dashboard, menu). Markup from functions.php and
+ * WooCommerce's own account templates.
+ */
+
+/* ---------- Header dropdown ---------- */
+.mt-acct-dd { display: none; }
+.mt-header-icon.mt-has-dd { position: relative; }
+.mt-header-icon.mt-has-dd .mt-acct-dd {
+	position: absolute;
+	top: 100%;
+	left: 50%;
+	width: 270px;
+	margin-left: -135px;
+	padding-top: 14px; /* hover bridge between the icon and the panel */
+	z-index: 40;
+}
+.mt-header-icon.is-open .mt-acct-dd { display: block; }
+.mt-acct-dd__panel {
+	position: relative;
+	padding: 8px;
+	background: #fff;
+	border: 1px solid #E1E5EC;
+	border-radius: 20px;
+	box-shadow: 0 14px 30px rgba(59, 71, 156, .12), 0 2px 6px rgba(30, 36, 51, .08);
+	font-family: "Archivo", sans-serif;
+	font-size: 15px;
+	line-height: 1.3;
+	text-align: left;
+}
+.mt-acct-dd__panel::before {
+	content: "";
+	position: absolute;
+	top: -7px;
+	left: calc(var(--mt-dd-arrow, 50%) - 6px);
+	width: 12px;
+	height: 12px;
+	background: #fff;
+	border-left: 1px solid #E1E5EC;
+	border-top: 1px solid #E1E5EC;
+	transform: rotate(45deg);
+}
+.mt-acct-dd__who { padding: 10px 12px 8px; font-size: 13px; color: #4A5266; }
+.mt-acct-dd__who b { display: block; margin-top: 2px; font-size: 16px; font-weight: 700; line-height: 1.25; color: #1F2766; }
+.mt-acct-dd__panel a {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	padding: 9px 12px;
+	border-radius: 12px;
+	color: #1E2433 !important;
+	font-weight: 400;
+	text-decoration: none !important;
+	transition: background-color .15s, color .15s;
+}
+.mt-acct-dd__panel a:hover,
+.mt-acct-dd__panel a:focus-visible { background: #F2F4F7; color: #3B479C !important; outline: none; }
+.mt-acct-dd__panel svg,
+.mt-acct-tile svg {
+	width: 18px;
+	height: 18px;
+	flex: none;
+	fill: none;
+	stroke: #3B479C;
+	stroke-width: 1.8;
+	stroke-linecap: round;
+	stroke-linejoin: round;
+}
+.mt-acct-dd__panel hr { margin: 6px 4px; border: 0; border-top: 1px solid #E1E5EC; }
+
+/* Phones and tablets: the panel opens full width under the header bar, like the mobile menu. */
+@media (max-width: 767px) {
+	.mt-header-icon.mt-has-dd { position: static !important; }
+	.mt-header-icon.mt-has-dd .mt-acct-dd { left: 12px; right: 12px; width: auto; margin-left: 0; padding-top: 10px; }
+}
+
+/* ---------- My account pages ---------- */
+body.woocommerce-account .site-main {
+	/* grey band edge to edge, content stays in the 1280px column */
+	background: #F2F4F7;
+	box-shadow: 0 0 0 100vmax #F2F4F7;
+	clip-path: inset(0 -100vmax);
+}
+.woocommerce-account .mt-acct-head { grid-column: 1 / -1; margin-bottom: 28px; }
+.woocommerce-account .mt-acct-crumbs { margin-bottom: 10px; font-size: 14px; color: #4A5266; }
+.woocommerce-account .mt-acct-crumbs a { color: #4A5266; text-decoration: none; }
+.woocommerce-account .mt-acct-crumbs a:hover { color: #3B479C; text-decoration: underline; }
+.woocommerce-account .mt-acct-crumbs b { font-weight: 600; color: #1F2766; }
+.woocommerce-account .mt-acct-title {
+	margin: 0;
+	font-family: "Barlow Semi Condensed", sans-serif;
+	font-weight: 700;
+	font-size: clamp(36px, 4vw, 52px);
+	line-height: 1;
+	text-transform: uppercase;
+	color: #1F2766;
+}
+
+/* Cards */
+.woocommerce-account #customer_login > div,
+.woocommerce-account .woocommerce > form.lost_reset_password,
+.woocommerce-account .woocommerce-MyAccount-content,
+.woocommerce-account .woocommerce-MyAccount-navigation {
+	background: #fff;
+	border: 1px solid #E1E5EC;
+	border-radius: 16px;
+	box-shadow: 0 12px 30px rgba(59, 71, 156, .06);
+}
+
+/* Log in / Register side by side */
+.woocommerce-account #customer_login {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 24px;
+	align-items: start;
+}
+.woocommerce-account #customer_login::before,
+.woocommerce-account #customer_login::after { display: none; }
+.woocommerce-account #customer_login > div { float: none; width: auto; max-width: none; padding: 28px; }
+.woocommerce-account .woocommerce > form.lost_reset_password { max-width: 620px; padding: 28px; }
+.woocommerce-account #customer_login h2,
+.woocommerce-account .woocommerce-MyAccount-content h2,
+.woocommerce-account .woocommerce-MyAccount-content h3 {
+	margin: 0 0 6px;
+	font-family: "Barlow Semi Condensed", sans-serif;
+	font-weight: 700;
+	font-size: 26px;
+	line-height: 1.1;
+	color: #1F2766;
+}
+.woocommerce-account .woocommerce form.login,
+.woocommerce-account .woocommerce form.register { margin: 0; padding: 0; border: 0; border-radius: 0; }
+.woocommerce-account .mt-acct-sub { margin: 0 0 18px; font-size: 14.5px; line-height: 1.6; color: #4A5266; }
+.woocommerce-account .mt-acct-anchor { display: block; position: relative; top: -140px; visibility: hidden; }
+.woocommerce-account .woocommerce form .form-row { margin: 0 0 14px; padding: 0; }
+.woocommerce-account .woocommerce form .form-row label:not(.woocommerce-form__label-for-checkbox) {
+	display: block;
+	margin: 0 0 6px;
+	font-size: 14px;
+	font-weight: 600;
+	line-height: 1.4;
+	color: #1F2766;
+}
+.woocommerce-account .woocommerce form .required { color: #C3271C; text-decoration: none; }
+.woocommerce-account .woocommerce form .input-text,
+.woocommerce-account .woocommerce form select {
+	width: 100%;
+	height: 46px;
+	padding: 0 14px;
+	border: 1px solid #C9CEDB;
+	border-radius: 10px;
+	background: #fff;
+	font-family: "Inter", sans-serif;
+	font-size: 15px;
+	color: #1E2433;
+	box-shadow: none;
+}
+.woocommerce-account .woocommerce form textarea.input-text { height: auto; padding: 12px 14px; }
+.woocommerce-account .woocommerce form .input-text:focus,
+.woocommerce-account .woocommerce form select:focus { border-color: #3B479C; box-shadow: 0 0 0 1px #3B479C; outline: none; }
+.woocommerce-account .woocommerce-form-login__rememberme { display: inline-flex; align-items: center; gap: 8px; margin: 0 16px 14px 0; font-size: 14px; color: #4A5266; }
+.woocommerce-account .woocommerce-privacy-policy-text p { margin: 0 0 16px; font-size: 13.5px; line-height: 1.6; color: #4A5266; }
+.woocommerce-account .woocommerce .lost_password { margin: 14px 0 0; font-size: 14px; }
+.woocommerce-account .woocommerce .lost_password a,
+.woocommerce-account .woocommerce-privacy-policy-text a { color: #3B479C; font-weight: 600; }
+.woocommerce-account .woocommerce .button,
+.woocommerce-account .woocommerce button[type="submit"] { min-height: 48px; }
+
+/* Logged in: menu on the left, content on the right */
+.woocommerce-account .woocommerce:has(> .woocommerce-MyAccount-navigation) {
+	display: grid;
+	grid-template-columns: 270px minmax(0, 1fr);
+	gap: 24px;
+	align-items: start;
+}
+.woocommerce-account .woocommerce:has(> .woocommerce-MyAccount-navigation) > :not(.woocommerce-MyAccount-navigation, .woocommerce-MyAccount-content) { grid-column: 1 / -1; }
+.woocommerce-account .woocommerce-MyAccount-navigation,
+.woocommerce-account .woocommerce-MyAccount-content { float: none; width: auto; margin: 0; }
+.woocommerce-account .woocommerce-MyAccount-navigation { padding: 10px; }
+.woocommerce-account .woocommerce-MyAccount-navigation ul { margin: 0; padding: 0; list-style: none; }
+.woocommerce-account .woocommerce-MyAccount-navigation li { margin: 0; padding: 0; }
+.woocommerce-account .woocommerce-MyAccount-navigation li a {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	padding: 12px 14px;
+	border-radius: 12px;
+	font-size: 15px;
+	font-weight: 500;
+	color: #1E2433;
+	text-decoration: none;
+	transition: background-color .15s, color .15s;
+}
+.woocommerce-account .woocommerce-MyAccount-navigation li a::before {
+	content: "";
+	width: 18px;
+	height: 18px;
+	flex: none;
+	background: #3B479C;
+	-webkit-mask: var(--mt-i) center / contain no-repeat;
+	mask: var(--mt-i) center / contain no-repeat;
+}
+.woocommerce-account .woocommerce-MyAccount-navigation li a:hover { background: #F2F4F7; color: #3B479C; }
+.woocommerce-account .woocommerce-MyAccount-navigation li.is-active a { background: #3B479C; color: #fff; }
+.woocommerce-account .woocommerce-MyAccount-navigation li.is-active a::before { background: #fff; }
+.woocommerce-account .woocommerce-MyAccount-navigation-link--customer-logout { margin-top: 6px; padding-top: 6px; border-top: 1px solid #E1E5EC; }
+
+.woocommerce-MyAccount-navigation li { --mt-i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='8'/%3E%3C/svg%3E"); }
+.woocommerce-MyAccount-navigation-link--dashboard { --mt-i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 11l9-7 9 7'/%3E%3Cpath d='M5 10v10h14V10'/%3E%3Cpath d='M10 20v-6h4v6'/%3E%3C/svg%3E") !important; }
+.woocommerce-MyAccount-navigation-link--orders { --mt-i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21 8l-9-5-9 5 9 5 9-5z'/%3E%3Cpath d='M3 8v8l9 5 9-5V8'/%3E%3Cpath d='M12 13v8'/%3E%3C/svg%3E") !important; }
+.woocommerce-MyAccount-navigation-link--wishlist { --mt-i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 20s-7.5-4.6-9.3-9.2C1.6 7.9 3.5 4.5 7 4.5c2.1 0 3.7 1.2 5 3 1.3-1.8 2.9-3 5-3 3.5 0 5.4 3.4 4.3 6.3C19.5 15.4 12 20 12 20z'/%3E%3C/svg%3E") !important; }
+.woocommerce-MyAccount-navigation-link--downloads { --mt-i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3v12'/%3E%3Cpath d='M7 10l5 5 5-5'/%3E%3Cpath d='M4 20h16'/%3E%3C/svg%3E") !important; }
+.woocommerce-MyAccount-navigation-link--edit-address { --mt-i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z'/%3E%3Ccircle cx='12' cy='9.5' r='2.5'/%3E%3C/svg%3E") !important; }
+.woocommerce-MyAccount-navigation-link--edit-account { --mt-i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='8' r='4'/%3E%3Cpath d='M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6'/%3E%3C/svg%3E") !important; }
+.woocommerce-MyAccount-navigation-link--customer-logout { --mt-i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h4'/%3E%3Cpath d='M16 17l5-5-5-5'/%3E%3Cpath d='M21 12H9'/%3E%3C/svg%3E") !important; }
+
+.woocommerce-account .woocommerce-MyAccount-content { padding: 28px; font-size: 15.5px; line-height: 1.7; color: #1E2433; }
+.woocommerce-account .woocommerce-MyAccount-content > p { margin: 0 0 14px; }
+.woocommerce-account .woocommerce-MyAccount-content a:not(.button) { color: #3B479C; font-weight: 600; }
+
+/* Dashboard tiles */
+.mt-acct-tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 8px; }
+.woocommerce-account .woocommerce-MyAccount-content a.mt-acct-tile {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	padding: 18px;
+	border: 1px solid #E1E5EC;
+	border-radius: 14px;
+	text-decoration: none;
+	transition: border-color .15s, box-shadow .15s, transform .15s;
+}
+.woocommerce-account .woocommerce-MyAccount-content a.mt-acct-tile:hover { border-color: #A3ABDB; box-shadow: 0 8px 20px rgba(59, 71, 156, .08); transform: translateY(-1px); }
+.mt-acct-tile svg { width: 22px; height: 22px; margin-bottom: 2px; }
+.mt-acct-tile b { font-family: "Barlow Semi Condensed", sans-serif; font-size: 18px; font-weight: 700; line-height: 1.2; color: #1F2766; }
+.mt-acct-tile span { font-size: 13.5px; font-weight: 400; line-height: 1.5; color: #4A5266; }
+
+/* Tables (orders, downloads) */
+.woocommerce-account .woocommerce-MyAccount-content table.shop_table { border-radius: 12px; border-color: #E1E5EC; }
+
+@media (max-width: 900px) {
+	.woocommerce-account .woocommerce:has(> .woocommerce-MyAccount-navigation) { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 700px) {
+	.woocommerce-account #customer_login,
+	.mt-acct-tiles { grid-template-columns: 1fr; }
+	.woocommerce-account #customer_login > div,
+	.woocommerce-account .woocommerce > form.lost_reset_password,
+	.woocommerce-account .woocommerce-MyAccount-content { padding: 20px; }
+}
+</style></head><body><div class="e-con mt-header-bar"><div class="e-con mt-header-actions"><div class="elementor-widget mt-header-icon"><div class="elementor-icon-wrapper"><a class="elementor-icon" href="/my-account/">ICON</a></div></div><div class="elementor-widget mt-header-icon"><div class="elementor-icon-wrapper"><a class="elementor-icon" href="/cart/">CART</a></div></div></div></div><div style="height:600px"></div><a id="out" href="#">outside</a><div class="mt-acct-dd" id="mt-acct-dd" hidden><div class="mt-acct-dd__panel" role="menu"><a href="/my-account/" role="menuitem"><span>Log in</span></a><a href="/my-account/#mt-register" role="menuitem"><span>Register</span></a><hr><a href="/wishlist/" role="menuitem"><span>Wishlist</span></a><a href="/my-account/orders/" role="menuitem"><span>Track order</span></a></div></div><script>/**
+ * Microtec Engineering — My account dropdown on the header account icon.
+ *
+ * functions.php prints the menu (#mt-acct-dd) in the footer; this moves it under the account
+ * icon widget (.mt-header-icon) and opens it on hover / keyboard focus, or on tap on touch
+ * screens (the first tap opens the menu instead of following the icon link). Without this
+ * script the icon is a plain link to My account, as before.
+ */
+( function () {
+	'use strict';
+
+	var dd = document.getElementById( 'mt-acct-dd' );
+	if ( ! dd || document.body.classList.contains( 'elementor-editor-active' ) ) return;
+
+	var icons = Array.prototype.filter.call( document.querySelectorAll( '.mt-header-icon' ), function ( el ) {
+		return el.querySelector( 'a[href*="my-account"]' );
+	} );
+	if ( ! icons.length ) return;
+
+	var widget = icons[ 0 ];
+	var link = widget.querySelector( 'a' );
+	var touch = window.matchMedia && window.matchMedia( '(hover: none)' ).matches;
+	var timer;
+
+	widget.classList.add( 'mt-has-dd' );
+	widget.appendChild( dd );
+	dd.hidden = false;
+	link.setAttribute( 'aria-haspopup', 'true' );
+	link.setAttribute( 'aria-expanded', 'false' );
+
+	// Point the little arrow at the icon, wherever the panel sits (centred on desktop, full width
+	// on phones).
+	function placeArrow() {
+		var panel = dd.firstElementChild;
+		var i = link.getBoundingClientRect();
+		var p = panel.getBoundingClientRect();
+		panel.style.setProperty( '--mt-dd-arrow', Math.round( i.left + i.width / 2 - p.left ) + 'px' );
+	}
+	function open() {
+		clearTimeout( timer );
+		if ( widget.classList.contains( 'is-open' ) ) return;
+		widget.classList.add( 'is-open' );
+		link.setAttribute( 'aria-expanded', 'true' );
+		placeArrow();
+	}
+	function close() {
+		clearTimeout( timer );
+		widget.classList.remove( 'is-open' );
+		link.setAttribute( 'aria-expanded', 'false' );
+	}
+
+	if ( ! touch ) {
+		widget.addEventListener( 'mouseenter', open );
+		widget.addEventListener( 'mouseleave', function () { timer = setTimeout( close, 180 ); } );
+		// Keyboard. (Not on touch screens: a tap focuses the link just before its click.)
+		widget.addEventListener( 'focusin', open );
+	}
+	widget.addEventListener( 'focusout', function ( e ) {
+		if ( ! widget.contains( e.relatedTarget ) ) close();
+	} );
+	link.addEventListener( 'click', function ( e ) {
+		if ( touch && ! widget.classList.contains( 'is-open' ) ) {
+			e.preventDefault();
+			open();
+		} else if ( touch ) {
+			e.preventDefault();
+			close();
+		}
+	} );
+	document.addEventListener( 'click', function ( e ) {
+		if ( ! widget.contains( e.target ) ) close();
+	} );
+	document.addEventListener( 'keydown', function ( e ) {
+		if ( 'Escape' === e.key && widget.classList.contains( 'is-open' ) ) {
+			close();
+			link.focus();
+		}
+	} );
+	window.addEventListener( 'resize', function () {
+		if ( widget.classList.contains( 'is-open' ) ) placeArrow();
+	} );
+}() );
+</script></body></html>
