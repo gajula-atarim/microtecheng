@@ -751,8 +751,8 @@ function microtec_account_heading() {
 	}
 	$done  = true;
 	$acct  = wc_get_page_permalink( 'myaccount' );
-	$title = get_the_title();
-	$here  = ( is_wc_endpoint_url() && 'My account' !== $title ) ? $title : '';
+	$ep    = WC()->query->get_current_endpoint();
+	$here  = ( $ep && 'customer-logout' !== $ep ) ? (string) WC()->query->get_endpoint_title( $ep ) : '';
 	echo '<div class="mt-acct-head"><nav class="mt-acct-crumbs" aria-label="Breadcrumb"><a href="' . esc_url( home_url( '/' ) ) . '">Home</a> / ';
 	echo $here ? '<a href="' . esc_url( $acct ) . '">My account</a> / <b>' . esc_html( $here ) . '</b>' : '<b>My account</b>';
 	echo '</nav><h1 class="mt-acct-title">' . esc_html( $here ? $here : 'My account' ) . '</h1></div>';
