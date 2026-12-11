@@ -358,3 +358,43 @@ body.woocommerce-account .site-main {
 	body.woocommerce-account .site-main { box-shadow: none !important; background: #fff !important; padding: 0 !important; }
 	.woocommerce-account .woocommerce-MyAccount-content { border: 0 !important; box-shadow: none !important; padding: 0 !important; }
 }
+
+/* ---------- Track order (inc/mt-store-extras.php) ---------- */
+.mt-track .mt-track-alt { margin: -14px 0 22px; font-size: 15px; color: #4A5266; }
+.mt-track .mt-track-alt a { color: #3B479C; font-weight: 600; }
+.woocommerce-account .woocommerce > form.track_order,
+.mt-track .woocommerce:has(> .order-info) {
+	background: #fff;
+	border: 1px solid #E1E5EC;
+	border-radius: 16px;
+	box-shadow: 0 12px 30px rgba(59, 71, 156, .06);
+}
+.woocommerce-account .woocommerce > form.track_order { max-width: 620px; margin: 0; padding: 28px; font-size: 15px; line-height: 1.6; }
+.woocommerce-account .woocommerce > form.track_order > p:first-child { margin: 0 0 18px; color: #4A5266; }
+.woocommerce-account .woocommerce > form.track_order .form-row-first,
+.woocommerce-account .woocommerce > form.track_order .form-row-last { float: none; width: auto; }
+.woocommerce-account .woocommerce > form.track_order .button { padding: 0 26px; border-radius: 999px; background: #3B479C; color: #fff; font-weight: 600; }
+.woocommerce-account .woocommerce > form.track_order .button:hover { background: #262E6B; }
+.mt-track .woocommerce:has(> .order-info) { max-width: 860px; padding: 28px; font-size: 15px; line-height: 1.6; }
+.mt-track .order-info { margin: 0 0 18px; padding: 14px 16px; border-radius: 12px; background: #F2F4F7; }
+.mt-track .order-info mark { padding: 0; background: none; font-weight: 700; color: #1F2766; }
+.mt-track .woocommerce h2 { font-family: "Barlow Semi Condensed", sans-serif; font-size: 24px; font-weight: 700; color: #1F2766; }
+.mt-track .woocommerce table.shop_table { border-radius: 12px; border-color: #E1E5EC; }
+.woocommerce-account .mt-track-link { margin: 14px 0 0; }
+.woocommerce-account .mt-track-link a { color: #3B479C; font-weight: 600; }
+@media (max-width: 700px) {
+	.woocommerce-account .woocommerce > form.track_order,
+	.mt-track .woocommerce:has(> .order-info) { padding: 20px; }
+}
+
+/* ---------- Notify me when back in stock ---------- */
+.mtn-box { margin: 18px 0; padding: 20px; border-radius: 16px; background: #F2F4F7; font-family: "Inter", sans-serif; }
+.mtn-box .mtf-quote-title { margin-bottom: 12px; }
+.mtn-form .mtn-email { flex: 1 1 220px; min-width: 0; height: 46px; padding: 0 14px; border: 1px solid #C9CEDB; border-radius: 10px; background: #fff; font-size: 15px; color: #1E2433; }
+.mtn-form .mtn-email:focus { border-color: #3B479C; box-shadow: 0 0 0 1px #3B479C; outline: none; }
+.mtn-hp { position: absolute !important; left: -9999px !important; width: 1px; height: 1px; overflow: hidden; }
+.mtn-on { margin: 0; font-size: 15px; line-height: 1.6; color: #1D6B36; }
+
+/* Wishlist page: where the list is kept */
+.mt-wishlist-note { margin: 0 0 16px; font-size: 14.5px; line-height: 1.6; color: #4A5266; }
+.mt-wishlist-note a { color: #3B479C; font-weight: 600; }

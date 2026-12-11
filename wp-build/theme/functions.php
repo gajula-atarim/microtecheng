@@ -566,6 +566,9 @@ function microtec_old_site_target( $path ) {
 	}
 	// Old account area (/_myacct, /_myacct/login, /_myacct/nr_track_order …): My account, or the wishlist.
 	if ( '_myacct' === $path || 0 === strpos( $path, '_myacct/' ) ) {
+		if ( false !== strpos( $path, 'track_order' ) && function_exists( 'mt_track_url' ) ) {
+			return mt_track_url();
+		}
 		return get_permalink( false !== strpos( $path, 'wishlist' ) ? 1033 : 11 );
 	}
 	// Neto's short product addresses: /~266 or /some-name~266 (266 = the product's SKU).
@@ -601,8 +604,12 @@ add_action( 'template_redirect', function () {
 }, 1 );
 
 // [mt_wishlist]: the wishlist page; mt-product.js fills it from the visitor's saved products.
+// Logged in, the list is saved to the customer's account (inc/mt-store-extras.php).
 add_shortcode( 'mt_wishlist', function () {
-	return '<div class="mt-wishlist" aria-live="polite"><p class="mt-wishlist-empty">Loading your wishlist&hellip;</p></div>';
+	$note = is_user_logged_in()
+		? 'Saved to your account, so it&rsquo;s here on any device you log in on.'
+		: 'Saved in this browser. <a href="' . esc_url( add_query_arg( 'mt_back', rawurlencode( get_permalink() ), wc_get_page_permalink( 'myaccount' ) ) ) . '">Log in</a> to keep it with your account on any device.';
+	return '<p class="mt-wishlist-note">' . $note . '</p><div class="mt-wishlist" aria-live="polite"><p class="mt-wishlist-empty">Loading your wishlist&hellip;</p></div>';
 } );
 
 // Products sold on enquiry (no price set) show "Call for price" instead of an empty price.
@@ -722,7 +729,7 @@ add_action( 'wp_footer', function () {
 		}
 		echo '<hr>';
 		echo $link( get_permalink( 1033 ), 'wishlist', 'Wishlist' );
-		echo $link( wc_get_account_endpoint_url( 'orders' ), 'track', 'Track order' );
+		echo $link( mt_track_url(), 'track', 'Track order' );
 	}
 	echo '</div></div>';
 }, 5 );
@@ -805,3 +812,4 @@ add_action( 'woocommerce_account_dashboard', function () {
 
 // Quotes, Pay invoices and Resolution Centre (the old site's account features).
 require_once get_stylesheet_directory() . '/inc/mt-account-features.php';
+require_once get_stylesheet_directory() . '/inc/mt-store-extras.php';

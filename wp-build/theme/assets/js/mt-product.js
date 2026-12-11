@@ -5,7 +5,9 @@
  *   covered the digits).
  * - Wishlist: "Add to wishlist" saves the product id in this browser (localStorage); the
  *   /wishlist/ page ([mt_wishlist]) lists the saved products from the WooCommerce Store API,
- *   with Add to cart / View product and Remove.
+ *   with Add to cart / View product and Remove. Logged in (mtProduct.account), the browser's
+ *   list and the account's are merged and every change is saved to the account
+ *   (?wc-ajax=mt_wishlist_save); after logging out the account's list is cleared from the browser.
  * - Share: "Copy link" copies the product address.
  * - Shipping: "Calculate shipping" quotes the product to a post code (?wc-ajax=mt_shipping_quote).
  */
@@ -14,6 +16,8 @@
 
 	var cfg = window.mtProduct || { rest: '/wp-json/', wishlist: '/wishlist/', shop: '/products/' };
 	var KEY = 'mtWishlist';
+	var OWNER = 'mtWishlistAccount';
+	var acct = cfg.account || null;
 
 	/* ---- Wishlist storage ---- */
 	function readList() {
@@ -22,9 +26,35 @@
 			return Array.isArray( v ) ? v.map( Number ).filter( Boolean ) : [];
 		} catch ( e ) { return []; }
 	}
+	function saveToAccount( list ) {
+		if ( ! acct || ! acct.save ) return;
+		var body = new URLSearchParams();
+		body.append( 'nonce', acct.nonce );
+		body.append( 'ids', list.join( ',' ) );
+		fetch( acct.save, { method: 'POST', credentials: 'same-origin', body: body } ).catch( function () {} );
+		acct.saved = list.slice();
+	}
 	function writeList( list ) {
 		try { window.localStorage.setItem( KEY, JSON.stringify( list ) ); } catch ( e ) {}
+		saveToAccount( list );
 	}
+	// Logged in: the account's list plus anything saved in this browser before logging in.
+	// Logged out after using an account: that account's list leaves this browser.
+	( function syncAccount() {
+		try {
+			if ( acct ) {
+				var saved = ( acct.saved || [] ).map( Number ).filter( Boolean );
+				var merged = saved.slice();
+				readList().forEach( function ( id ) { if ( merged.indexOf( id ) === -1 ) merged.push( id ); } );
+				window.localStorage.setItem( KEY, JSON.stringify( merged ) );
+				window.localStorage.setItem( OWNER, '1' );
+				if ( merged.join() !== saved.join() ) saveToAccount( merged );
+			} else if ( window.localStorage.getItem( OWNER ) ) {
+				window.localStorage.removeItem( KEY );
+				window.localStorage.removeItem( OWNER );
+			}
+		} catch ( e ) {}
+	}() );
 
 	/* ---- Quantity buttons ---- */
 	function initQuantity( root ) {
