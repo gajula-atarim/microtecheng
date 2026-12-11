@@ -229,7 +229,21 @@ add_action( 'woocommerce_variation_set_stock_status', function ( $variation_id, 
 add_action( 'mtn_send', function ( $product_id ) {
 	$product = wc_get_product( $product_id );
 	$list    = mtn_list( $product_id );
-	if ( ! $product || ! $list || ! $product->is_in_stock() ) {
+	if ( ! $product || ! $list ) {
+		return;
+	}
+	// A variable product's own status can lag behind its options, so look at the options too.
+	$back = $product->is_in_stock();
+	if ( ! $back && $product->is_type( 'variable' ) ) {
+		foreach ( $product->get_children() as $child_id ) {
+			$child = wc_get_product( $child_id );
+			if ( $child && $child->is_in_stock() ) {
+				$back = true;
+				break;
+			}
+		}
+	}
+	if ( ! $back ) {
 		return;
 	}
 	$batch = array_slice( $list, 0, 40, true );
