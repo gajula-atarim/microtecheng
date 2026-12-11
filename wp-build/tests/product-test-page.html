@@ -1,4 +1,4 @@
-<html><head><style>body{margin:0}.e-con.mt-header-bar{position:relative;display:flex;justify-content:flex-end;padding:20px 100px;background:#eee}.mt-header-actions{display:flex;gap:10px}.elementor-widget{position:relative}.mt-header-icon .elementor-icon{display:flex;width:42px;height:42px}/*
+<html><head><meta name="viewport" content="width=device-width,initial-scale=1"><style>body{margin:0}.e-con.mt-header-bar{position:relative;display:flex;justify-content:flex-end;padding:20px 100px;background:#eee}.mt-header-actions{display:flex;gap:10px}.elementor-widget{position:relative}.mt-header-icon .elementor-icon{display:flex;width:42px;height:42px}/*
  * Microtec Engineering — My account: the header account dropdown (every page) and the
  * My account pages (log in / register, dashboard, menu). Markup from functions.php and
  * WooCommerce's own account templates.
@@ -249,86 +249,16 @@ body.woocommerce-account .site-main {
 	.woocommerce-account .woocommerce > form.lost_reset_password,
 	.woocommerce-account .woocommerce-MyAccount-content { padding: 20px; }
 }
-</style></head><body><div class="e-con mt-header-bar"><div class="e-con mt-header-actions"><div class="elementor-widget mt-header-icon"><div class="elementor-icon-wrapper"><a class="elementor-icon" href="/my-account/">ICON</a></div></div><div class="elementor-widget mt-header-icon"><div class="elementor-icon-wrapper"><a class="elementor-icon" href="/cart/">CART</a></div></div></div></div><div style="height:600px"></div><a id="out" href="#">outside</a><div class="mt-acct-dd" id="mt-acct-dd" hidden><div class="mt-acct-dd__panel" role="menu"><a href="/my-account/" role="menuitem"><span>Log in</span></a><a href="/my-account/#mt-register" role="menuitem"><span>Register</span></a><hr><a href="/wishlist/" role="menuitem"><span>Wishlist</span></a><a href="/my-account/orders/" role="menuitem"><span>Track order</span></a></div></div><script>/**
- * Microtec Engineering — My account dropdown on the header account icon.
- *
- * functions.php prints the menu (#mt-acct-dd) in the footer; this moves it under the account
- * icon widget (.mt-header-icon) and opens it on hover / keyboard focus, or on tap on touch
- * screens (the first tap opens the menu instead of following the icon link). Without this
- * script the icon is a plain link to My account, as before.
- */
-( function () {
-	'use strict';
-
-	var dd = document.getElementById( 'mt-acct-dd' );
-	if ( ! dd || document.body.classList.contains( 'elementor-editor-active' ) ) return;
-
-	var icons = Array.prototype.filter.call( document.querySelectorAll( '.mt-header-icon' ), function ( el ) {
-		return el.querySelector( 'a[href*="my-account"]' );
-	} );
-	if ( ! icons.length ) return;
-
-	var widget = icons[ 0 ];
-	var link = widget.querySelector( 'a' );
-	var touch = window.matchMedia && window.matchMedia( '(hover: none)' ).matches;
-	var timer;
-
-	widget.classList.add( 'mt-has-dd' );
-	widget.appendChild( dd );
-	dd.hidden = false;
-	link.setAttribute( 'aria-haspopup', 'true' );
-	link.setAttribute( 'aria-expanded', 'false' );
-
-	// Point the little arrow at the icon, wherever the panel sits (centred on desktop, full width
-	// on phones).
-	function placeArrow() {
-		var panel = dd.firstElementChild;
-		var i = link.getBoundingClientRect();
-		var p = panel.getBoundingClientRect();
-		panel.style.setProperty( '--mt-dd-arrow', Math.round( i.left + i.width / 2 - p.left ) + 'px' );
-	}
-	function open() {
-		clearTimeout( timer );
-		if ( widget.classList.contains( 'is-open' ) ) return;
-		widget.classList.add( 'is-open' );
-		link.setAttribute( 'aria-expanded', 'true' );
-		placeArrow();
-	}
-	function close() {
-		clearTimeout( timer );
-		widget.classList.remove( 'is-open' );
-		link.setAttribute( 'aria-expanded', 'false' );
-	}
-
-	if ( ! touch ) {
-		widget.addEventListener( 'mouseenter', open );
-		widget.addEventListener( 'mouseleave', function () { timer = setTimeout( close, 180 ); } );
-		// Keyboard. (Not on touch screens: a tap focuses the link just before its click.)
-		widget.addEventListener( 'focusin', open );
-	}
-	widget.addEventListener( 'focusout', function ( e ) {
-		if ( ! widget.contains( e.relatedTarget ) ) close();
-	} );
-	link.addEventListener( 'click', function ( e ) {
-		if ( touch && ! widget.classList.contains( 'is-open' ) ) {
-			e.preventDefault();
-			open();
-		} else if ( touch ) {
-			e.preventDefault();
-			close();
-		}
-	} );
-	document.addEventListener( 'click', function ( e ) {
-		if ( ! widget.contains( e.target ) ) close();
-	} );
-	document.addEventListener( 'keydown', function ( e ) {
-		if ( 'Escape' === e.key && widget.classList.contains( 'is-open' ) ) {
-			close();
-			link.focus();
-		}
-	} );
-	window.addEventListener( 'resize', function () {
-		if ( widget.classList.contains( 'is-open' ) ) placeArrow();
-	} );
-}() );
-</script></body></html>
+</style></head><body><div class="e-con mt-header-bar"><div class="e-con mt-header-actions"><div class="elementor-widget mt-header-icon"><div class="elementor-icon-wrapper"><a class="elementor-icon" href="/my-account/">ICON</a></div></div><div class="elementor-widget mt-header-icon"><div class="elementor-icon-wrapper"><a class="elementor-icon" href="/cart/">CART</a></div></div></div></div><div class="summary entry-summary">
+		<h1 class="product_title entry-title">Tadano Length Cable (price per meter)</h1><p class="price"><span class="woocommerce-Price-amount amount"><bdi>$13.60</bdi></span></p>
+<div class="mt-price-meta"><span class="mt-stock is-in">In stock</span></div>
+	<form class="cart" action="/product/x/" method="post">
+		<div class="quantity">
+		<label class="screen-reader-text" for="quantity_6b1bb29bb41fb">qty</label>
+	<input type="number" id="quantity_6b1bb29bb41fb" class="input-text qty text" name="quantity" value="1" aria-label="Product quantity" min="1" step="1" placeholder="" inputmode="numeric" autocomplete="off" />
+	</div>
+		<button type="submit" name="add-to-cart" value="708" class="single_add_to_cart_button button alt">Add to cart</button>
+	</form>
+<div class="mt-ship" data-product="708"><h3 class="mt-ship-title">Calculate shipping</h3><form class="mt-ship-form" novalidate><input id="mt-ship-qty" class="mt-ship-qty" type="number" name="qty" min="1" step="1" value="1"><select id="mt-ship-country" class="mt-ship-country" name="country"><option value="AU" selected='selected'>Australia</option></select><input id="mt-ship-postcode" class="mt-ship-postcode" type="text" name="postcode" maxlength="12"><button type="submit" class="mt-ship-btn">Calculate</button></form><div class="mt-ship-result" aria-live="polite"></div></div>
+<div class="mt-product-extras"><button type="button" class="mt-wish" data-id="708" aria-pressed="false"><span class="mt-wish-heart" aria-hidden="true"></span><span class="mt-wish-label">Add to wishlist</span></button></div></div>
+<div class="mt-acct-dd" id="mt-acct-dd" hidden><div class="mt-acct-dd__panel" role="menu"><a href="/my-account/" role="menuitem"><span>Log in</span></a><a href="/my-account/#mt-register" role="menuitem"><span>Register</span></a><hr><a href="/wishlist/" role="menuitem"><span>Wishlist</span></a><a href="/my-account/orders/" role="menuitem"><span>Track order</span></a></div></div><script>var mtProduct={"rest":"http://127.0.0.1:8765/wp-json/","wishlist":"http://127.0.0.1:8765/wishlist/","shop":"/products/","ship":"http://127.0.0.1:8765/?wc-ajax=mt_shipping_quote"};</script><script src="mt-product.js"></script><script src="mt-account.js"></script></body></html>
