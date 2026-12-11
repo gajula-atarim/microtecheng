@@ -680,6 +680,9 @@ function microtec_account_icon( $name ) {
 		'wishlist' => '<path d="M12 20s-7.5-4.6-9.3-9.2C1.6 7.9 3.5 4.5 7 4.5c2.1 0 3.7 1.2 5 3 1.3-1.8 2.9-3 5-3 3.5 0 5.4 3.4 4.3 6.3C19.5 15.4 12 20 12 20z"/>',
 		'address'  => '<path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>',
 		'account'  => '<circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/>',
+		'quote'    => '<path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/>',
+		'invoice'  => '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h4"/>',
+		'claim'    => '<path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/>',
 		'track'    => '<path d="M2 6h11v10H2z"/><path d="M13 9h4l4 4v3h-8"/><circle cx="6.5" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/>',
 		'logout'   => '<path d="M9 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/>',
 	];
@@ -704,6 +707,9 @@ add_action( 'wp_footer', function () {
 		echo '<div class="mt-acct-dd__who">Signed in as<b>' . esc_html( '' !== $name ? $name : $user->display_name ) . '</b></div><hr>';
 		echo $link( $acct, 'home', 'Account home' );
 		echo $link( wc_get_account_endpoint_url( 'orders' ), 'orders', 'Orders' );
+		echo $link( wc_get_account_endpoint_url( 'quotes' ), 'quote', 'Quotes' );
+		echo $link( wc_get_account_endpoint_url( 'pay-invoices' ), 'invoice', 'Pay invoices' );
+		echo $link( wc_get_account_endpoint_url( 'resolution-centre' ), 'claim', 'Resolution Centre' );
 		echo $link( get_permalink( 1033 ), 'wishlist', 'Wishlist' );
 		echo $link( wc_get_account_endpoint_url( 'edit-address' ), 'address', 'Addresses' );
 		echo $link( wc_get_account_endpoint_url( 'edit-account' ), 'account', 'Account details' );
@@ -727,7 +733,10 @@ add_filter( 'woocommerce_account_menu_items', function ( $items ) {
 	foreach ( $items as $key => $label ) {
 		$out[ $key ] = $label;
 		if ( 'orders' === $key ) {
-			$out['wishlist'] = 'Wishlist';
+			$out['quotes']            = 'Quotes';
+			$out['pay-invoices']      = 'Pay invoices';
+			$out['resolution-centre'] = 'Resolution Centre';
+			$out['wishlist']          = 'Wishlist';
 		}
 	}
 	if ( ! isset( $out['wishlist'] ) ) {
@@ -793,3 +802,6 @@ add_action( 'woocommerce_account_dashboard', function () {
 	}
 	echo '</div>';
 } );
+
+// Quotes, Pay invoices and Resolution Centre (the old site's account features).
+require_once get_stylesheet_directory() . '/inc/mt-account-features.php';

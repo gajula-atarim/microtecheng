@@ -80,3 +80,61 @@
 		if ( widget.classList.contains( 'is-open' ) ) placeArrow();
 	} );
 }() );
+
+/**
+ * Account features: claim form (show the chosen order's items), quote print button and
+ * confirm-before-decline, and the cart's "Request a quote" box moved under the checkout button.
+ */
+( function () {
+	'use strict';
+
+	// Resolution Centre: only the chosen order's items are shown and sent.
+	var sel = document.getElementById( 'mtc-order' );
+	if ( sel ) {
+		var groups = document.querySelectorAll( '.mtf-items' );
+		var sync = function () {
+			Array.prototype.forEach.call( groups, function ( g ) {
+				var on = g.getAttribute( 'data-order' ) === sel.value;
+				g.hidden = ! on;
+				Array.prototype.forEach.call( g.querySelectorAll( 'input' ), function ( i ) { i.disabled = ! on; } );
+			} );
+		};
+		sel.addEventListener( 'change', sync );
+		sync();
+	}
+
+	document.addEventListener( 'click', function ( e ) {
+		if ( e.target.closest && e.target.closest( '.mtf-print' ) ) window.print();
+	} );
+	document.addEventListener( 'submit', function ( e ) {
+		var f = e.target;
+		if ( f.classList && f.classList.contains( 'mtf-confirm' ) && ! window.confirm( f.getAttribute( 'data-confirm' ) || 'Are you sure?' ) ) e.preventDefault();
+	} );
+
+	// Cart: the block renders after page load; put the quote box under "Proceed to checkout",
+	// and hide it if the cart is emptied.
+	var box = document.getElementById( 'mtf-quote-box' );
+	if ( box ) {
+		var place = function () {
+			var submit = document.querySelector( '.wc-block-cart__submit-container' );
+			var empty = document.querySelector( '.wp-block-woocommerce-empty-cart-block' );
+			if ( empty && empty.offsetParent !== null ) { box.hidden = true; return false; }
+			box.hidden = false;
+			if ( submit && submit.parentNode && box.previousElementSibling !== submit ) {
+				submit.parentNode.insertBefore( box, submit.nextSibling );
+			} else if ( ! submit && ! document.body.contains( box ) ) {
+				document.querySelector( '.wp-block-woocommerce-cart' ).insertAdjacentElement( 'afterend', box );
+			}
+		};
+		place();
+		// The cart re-renders when quantities change; keep the box in place.
+		if ( window.MutationObserver ) {
+			var queued = false;
+			new MutationObserver( function () {
+				if ( queued ) return;
+				queued = true;
+				window.requestAnimationFrame( function () { queued = false; place(); } );
+			} ).observe( document.body, { childList: true, subtree: true } );
+		}
+	}
+}() );
