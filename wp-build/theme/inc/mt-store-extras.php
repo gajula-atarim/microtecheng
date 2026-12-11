@@ -295,3 +295,14 @@ add_filter( 'wpo_wcpdf_document_title', function ( $title, $document = null ) {
 	}
 	return $title;
 }, 10, 2 );
+
+// Australian store: call the tax GST everywhere WooCommerce names it ("includes $x GST", "(incl. GST)"), including PDF invoices and emails.
+add_filter( 'woocommerce_countries_tax_or_vat', function () {
+	return 'GST';
+} );
+add_filter( 'woocommerce_countries_inc_tax_or_vat', function () {
+	return '(incl. GST)';
+} );
+add_filter( 'woocommerce_countries_ex_tax_or_vat', function () {
+	return '(ex. GST)';
+} );
