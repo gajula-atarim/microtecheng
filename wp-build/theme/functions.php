@@ -60,6 +60,8 @@ add_action( 'wp_enqueue_scripts', function () {
 
 	wp_enqueue_style( 'microtec-pages-fonts', 'https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap', [], null );
 	wp_enqueue_style( 'microtec-shop', $uri . '/assets/css/mt-shop.css', [ 'microtec' ], filemtime( $dir . '/assets/css/mt-shop.css' ) );
+	// Metres box on listings for products sold by the metre (see mt_sold_per_metre()).
+	wp_enqueue_script( 'microtec-loop-qty', $uri . '/assets/js/mt-loop-qty.js', [], filemtime( $dir . '/assets/js/mt-loop-qty.js' ), true );
 	// Product page and wishlist page: quantity buttons, wishlist, copy-link sharing.
 	if ( is_product() || is_page( 'wishlist' ) ) {
 		wp_enqueue_script( 'microtec-product', $uri . '/assets/js/mt-product.js', [], filemtime( $dir . '/assets/js/mt-product.js' ), true );
@@ -619,6 +621,28 @@ add_filter( 'woocommerce_get_price_html', function ( $html, $product ) {
 	}
 	return $html;
 }, 10, 2 );
+
+// Products sold by the metre ("per meter" / "per metre" in the name) get a Metres box next to
+// Add to cart in product listings, so a customer can add 20 m without opening the product.
+// mt-loop-qty.js adds − / + and keeps the button's quantity in step with the box.
+function mt_sold_per_metre( $product ) {
+	$yes = $product instanceof WC_Product && $product->is_type( 'simple' ) && $product->is_purchasable()
+		&& $product->is_in_stock() && ! $product->is_sold_individually()
+		&& preg_match( '/\bper\s+met(er|re)\b/i', $product->get_name() );
+	return (bool) apply_filters( 'mt_sold_per_metre', $yes, $product );
+}
+add_filter( 'woocommerce_loop_add_to_cart_link', function ( $html, $product ) {
+	if ( ! mt_sold_per_metre( $product ) ) {
+		return $html;
+	}
+	static $n = 0;
+	$id  = 'mt-metres-' . $product->get_id() . '-' . ( ++$n );
+	$min = max( 1, (int) $product->get_min_purchase_quantity() );
+	$max = (int) $product->get_max_purchase_quantity();
+	return '<div class="mt-loop-buy"><div class="mt-loop-qty"><label for="' . esc_attr( $id ) . '">Metres</label>'
+		. '<div class="quantity mt-qty"><input type="number" id="' . esc_attr( $id ) . '" class="input-text qty text" value="' . $min . '" min="' . $min . '"'
+		. ( $max > 0 ? ' max="' . $max . '"' : '' ) . ' step="1" inputmode="numeric"></div></div>' . $html . '</div>';
+}, 20, 2 );
 
 // Category intros: category-intros/<slug>.html in this theme replaces the plain category
 // description, so a range page can carry a list, an image and a call to action.

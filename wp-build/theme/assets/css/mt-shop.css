@@ -562,6 +562,42 @@ body.mt-catalog .mt-shop ul.products li.product {
 	color: var(--mt-blue);
 }
 
+/* Products sold by the metre: "Metres − [1] +" above Add to cart (functions.php, mt-loop-qty.js).
+   Not scoped to .mt-shop, so related products on a product page get it too. */
+ul.products li.product .mt-loop-buy { margin-top: auto; display: flex; flex-direction: column; gap: 10px; }
+ul.products li.product .mt-loop-buy .button { margin-top: 0 !important; }
+.mt-loop-qty { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.mt-loop-qty label { margin: 0; font: 500 14px "Inter", sans-serif; color: var(--mt-muted); }
+.mt-loop-qty .quantity.mt-qty {
+	display: inline-flex;
+	align-items: stretch;
+	height: 40px;
+	margin: 0;
+	border: 1px solid var(--mt-line);
+	border-radius: 999px;
+	background: #fff;
+	overflow: hidden;
+}
+.mt-loop-qty .mt-qty input.qty {
+	width: 44px;
+	height: 100%;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	border-radius: 0;
+	background: transparent;
+	text-align: center;
+	font: 600 16px "Inter", sans-serif; /* 16px stops phones zooming in on tap */
+	color: var(--mt-ink);
+	-moz-appearance: textfield;
+	appearance: textfield;
+}
+.mt-loop-qty .mt-qty input.qty::-webkit-inner-spin-button,
+.mt-loop-qty .mt-qty input.qty::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+.mt-loop-qty .mt-qty input.qty:focus { outline: none; }
+.mt-loop-qty .mt-qty:focus-within { border-color: var(--mt-blue); box-shadow: 0 0 0 3px rgba(59, 71, 156, .14); }
+.mt-loop-qty .mt-qty-btn { width: 36px; font-size: 20px; }
+
 .mt-shop ul.products li.product .onsale,
 .mt-shop span.onsale {
 	top: 22px;
