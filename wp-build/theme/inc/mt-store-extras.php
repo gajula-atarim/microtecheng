@@ -176,9 +176,10 @@ add_action( 'wp_loaded', function () {
 	if ( $product->is_in_stock() ) {
 		mtf_back( $back, 'Good news: this product is in stock now.' );
 	}
-	// At most 10 requests an hour from one address.
-	$ip  = 'mtn_' . md5( (string) ( $_SERVER['REMOTE_ADDR'] ?? '' ) );
-	$hit = (int) get_transient( $ip );
+	// At most 10 requests an hour from one visitor address (also behind a proxy or CDN).
+	$addr = class_exists( 'WC_Geolocation' ) ? WC_Geolocation::get_ip_address() : (string) ( $_SERVER['REMOTE_ADDR'] ?? '' );
+	$ip   = 'mtn_' . md5( (string) $addr );
+	$hit  = (int) get_transient( $ip );
 	if ( $hit >= 10 ) {
 		mtf_back( $back, 'Too many requests. Please try again later, or call 03 9792 2243.', 'error' );
 	}
